@@ -1,0 +1,22 @@
+# Datasets and model weights (large files; share via Drive, not git)
+data/
+models/
+
+# Secrets & credentials
+kaggle.json
+.kaggle/
+.env
+.env.*
+*.pem
+*.key
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
