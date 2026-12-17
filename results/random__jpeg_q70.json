@@ -1,0 +1,24 @@
+{
+  "method": "random",
+  "dataset": "jpeg_q70",
+  "split": "C:\\Users\\Blu-Ray\\Desktop\\FOE\\Sem. 7\\Computer Vision\\Fake-vs.-real-images\\splits\\jpeg_q70.csv",
+  "num_samples": 20000,
+  "accuracy": 0.49805,
+  "precision": 0.49806490026793687,
+  "recall": 0.5019,
+  "f1": 0.4999750958808587,
+  "roc_auc": 0.50189008,
+  "confusion_matrix": [
+    [
+      4942,
+      5058
+    ],
+    [
+      4981,
+      5019
+    ]
+  ],
+  "inference_time_sec": 0.021267800009809434,
+  "inference_time_per_image_sec": 1.0633900004904717e-06,
+  "inference_time_per_image_ms": 0.0010633900004904716
+}
