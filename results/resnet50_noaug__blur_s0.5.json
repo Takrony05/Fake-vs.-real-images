@@ -1,0 +1,24 @@
+{
+  "method": "resnet50_noaug",
+  "dataset": "blur_s0.5",
+  "split": "splits/blur_s0.5.csv",
+  "num_samples": 20000,
+  "accuracy": 0.83135,
+  "precision": 0.9981957600360848,
+  "recall": 0.6639,
+  "f1": 0.7974295838087803,
+  "roc_auc": 0.99277451,
+  "confusion_matrix": [
+    [
+      9988,
+      12
+    ],
+    [
+      3361,
+      6639
+    ]
+  ],
+  "inference_time_sec": 92.5188757997239,
+  "inference_time_per_image_sec": 0.004625943789986195,
+  "inference_time_per_image_ms": 4.625943789986195
+}

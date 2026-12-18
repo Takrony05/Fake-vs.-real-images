@@ -1,0 +1,24 @@
+{
+  "method": "resnet50_noaug",
+  "dataset": "jpeg_q70",
+  "split": "splits/jpeg_q70.csv",
+  "num_samples": 20000,
+  "accuracy": 0.97455,
+  "precision": 0.9820213306246826,
+  "recall": 0.9668,
+  "f1": 0.9743512219702696,
+  "roc_auc": 0.99693647,
+  "confusion_matrix": [
+    [
+      9823,
+      177
+    ],
+    [
+      332,
+      9668
+    ]
+  ],
+  "inference_time_sec": 99.74925969998003,
+  "inference_time_per_image_sec": 0.004987462984999001,
+  "inference_time_per_image_ms": 4.987462984999001
+}

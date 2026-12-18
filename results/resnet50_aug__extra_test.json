@@ -1,0 +1,24 @@
+{
+  "method": "resnet50_aug",
+  "dataset": "extra_test",
+  "split": "splits/extra_test.csv",
+  "num_samples": 200,
+  "accuracy": 0.6,
+  "precision": 0.8846153846153846,
+  "recall": 0.23,
+  "f1": 0.36507936507936506,
+  "roc_auc": 0.7902,
+  "confusion_matrix": [
+    [
+      97,
+      3
+    ],
+    [
+      77,
+      23
+    ]
+  ],
+  "inference_time_sec": 0.8734002999844961,
+  "inference_time_per_image_sec": 0.004367001499922481,
+  "inference_time_per_image_ms": 4.36700149992248
+}

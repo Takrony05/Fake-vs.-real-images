@@ -26,14 +26,29 @@ All methods implement `load_model`, `predict`, and `predict_batch` in `<folder>/
 
 ## 4. Implementation and Deviations from Wang et al.
 
-- **Architecture & training (`wang_resnet/train.py`):** ImageNet-pretrained ResNet-50 with a 1-logit linear head (`BCEWithLogitsLoss`), fine-tuned for 3 epochs at `64x64` resolution (`AdamW`, `lr=1e-4`, batch size `64`).
+- **Architecture & training (`wang_resnet/train.py`):** ImageNet-pretrained ResNet-50 (`ResNet50_Weights.IMAGENET1K_V2`) with a 1-logit linear head (`BCEWithLogitsLoss`), fine-tuned for **2 epochs** at `64x64` resolution (`AdamW`, `lr=1e-4`, `weight_decay=1e-4`, batch size `64`, seed `42`) on **50,000** training images sampled from `splits/train.csv` (using the `AGENTS.md` 50k policy because 100k CPU training exceeds 1 hour; `resnet50_noaug` took 25m39s with `val_acc=0.9748`, `resnet50_aug` took 39m52s with `val_acc=0.9714`).
   - `resnet50_noaug`: resize + random horizontal flip + ImageNet normalization.
   - `resnet50_aug`: Wang et al. recipe adding random Gaussian blur (`p=0.5`, `sigma ~ U[0.1, 2.0]`) and random JPEG compression (`p=0.5`, `quality ~ U[30, 100]`) before resizing.
 - **Key deviations (honest notes):**
   1. **Training data:** Wang et al. trained on ProGAN/LSUN images (GANs); we train on CIFAKE (Stable Diffusion v1.4, a latent diffusion model).
-  2. **Resolution:** CIFAKE images are `32x32`, upscaled internally to `64x64` for ResNet-50 (vs. `224x224` crops of higher-resolution images in Wang et al.).
-  3. **Extra test set:** `extra_test` images are resized to `32x32` to match CIFAKE's resolution.
+  2. **Training subset & epochs:** Trained on 50,000 images for 2 epochs on CPU (following the `AGENTS.md` 50k fallback when 100k takes >1 hour).
+  3. **Resolution:** CIFAKE images are `32x32`, upscaled internally to `64x64` for ResNet-50 (vs. `224x224` crops of higher-resolution images in Wang et al.).
+  4. **Extra test set:** `extra_test` images are resized to `32x32` to match CIFAKE's resolution.
 
 ## 5. Robustness and Generalization Results
 
-*Pending GPU training of `resnet50_noaug` and `resnet50_aug` via `wang_resnet/train_colab.ipynb` and running `python common/run_all.py`. Numbers will be populated strictly from `results/*.json` and `results/summary.csv`.*
+Measured accuracy from `results/summary.csv` and `results/*.json`:
+
+| Method | `cifake_test` | `extra_test` | `jpeg_q90` | `jpeg_q70` | `jpeg_q50` | `blur_s0.5` | `blur_s1.0` | `blur_s1.5` | CPU ms/img |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `random` | 49.54% | 51.00% | 49.54% | 49.54% | 49.54% | 49.54% | 49.54% | 49.54% | 0.0006 |
+| `resnet50_noaug` | **97.32%** | **62.00%** | **97.02%** | **97.46%** | **95.58%** | 83.14% | 52.55% | 51.71% | 4.65 |
+| `resnet50_aug` | 96.98% | 60.00% | 96.72% | 96.91% | 95.26% | **94.51%** | **94.42%** | **92.94%** | 4.33 |
+
+Additional metrics on `cifake_test` and `extra_test`:
+- `resnet50_noaug`: `cifake_test` ROC-AUC `0.9972` (F1 `0.9728`), `extra_test` ROC-AUC `0.8083` (recall `26.0%`, precision `92.86%`).
+- `resnet50_aug`: `cifake_test` ROC-AUC `0.9964` (F1 `0.9694`), `extra_test` ROC-AUC `0.7902` (recall `23.0%`, precision `88.46%`).
+
+**Key findings:**
+1. **Distortion robustness:** Blur/JPEG augmentation (`resnet50_aug`) preserves high accuracy under Gaussian blur (`92.94%` at `σ=1.5`), whereas `resnet50_noaug` collapses to near-chance (`51.71%` at `σ=1.5`). Both stay above `95%` under JPEG compression down to `Q=50`.
+2. **Cross-generator generalization (`extra_test`):** Both models drop to `60–62%` accuracy (low fake recall `23–26%`) on Midjourney images resized to 32x32, showing that Wang's blur/JPEG augmentation alone did not bridge the gap from Stable Diffusion v1.4 to Midjourney at 32x32.
