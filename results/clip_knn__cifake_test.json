@@ -1,0 +1,24 @@
+{
+  "method": "clip_knn",
+  "dataset": "cifake_test",
+  "split": "splits/test.csv",
+  "num_samples": 20000,
+  "accuracy": 0.91315,
+  "precision": 0.9051681867215848,
+  "recall": 0.923,
+  "f1": 0.9139971282863791,
+  "roc_auc": 0.970126375,
+  "confusion_matrix": [
+    [
+      9033,
+      967
+    ],
+    [
+      770,
+      9230
+    ]
+  ],
+  "inference_time_sec": 163.1061551994644,
+  "inference_time_per_image_sec": 0.00815530775997322,
+  "inference_time_per_image_ms": 8.15530775997322
+}

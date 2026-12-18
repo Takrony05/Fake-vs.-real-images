@@ -69,7 +69,8 @@ python clip/extract_embeddings.py --name train      --csv splits/train.csv
 
 - Every ~20 batches a shard is written to `models/clip_shards/<tag>_<name>/`. If Colab disconnects, re-run the **same command**; it resumes from the first missing row. When all rows are done the shards are merged and deleted.
 - `--overwrite` re-extracts from scratch; `--keep-shards` keeps shard files after finalising.
-- `--model ViT-B-32` uses the faster fallback (512-d cache files with tag `vit_b32`).
+- `--model ViT-B-32` uses the faster fallback (512-d cache files with tag `vit_b32`). On our local GTX 1650 (4 GB), ViT-B-32 fp32 ran at ~80–115 img/s per split versus ~8.8 img/s for ViT-L-14 fp32, so the reported run uses ViT-B-32 and the full 90k train split (see `report/person4_ojha.md`, deviations).
+- CUDA runs use **fp32** by default: fp16 on the GTX 1650 was ~4× slower than fp32 (35 vs 137 img/s for ViT-B-32 in a 500-image benchmark) because the fp16 path did not use tensor cores. Set `CLIP_HALF=1` only on GPUs where fp16 is actually faster (e.g. Colab T4), and use the same setting for extraction and prediction.
 
 Distorted sets (each ~20k images = 120k extra images, ~as costly as `train`); queue last or agree on a fixed shared subset with Person 1:
 
@@ -105,10 +106,11 @@ python clip/run_ablations.py --model ViT-L-14
 #    figures/clip_knn_k_sweep.png, figures/clip_data_size.png
 ```
 
-If the k sweep picks `k > 1` on val, rebuild the final card with that `k` (and note it):
+If the k sweep picks `k > 1` on val, rebuild the final card with that `k` (and note it). Keep a k=1 copy separately if you want the bank-extremes failure figure, which is defined for the paper's k=1 rule:
 
 ```bash
 python clip/fit_knn.py --model ViT-L-14 --k <best_k>
+python clip/fit_knn.py --model ViT-L-14 --k 1 --out models/clip_knn_k1.joblib
 ```
 
 ### 4. Evaluate with the shared script
@@ -129,7 +131,7 @@ Outputs go to `results/<method>__<dataset>.json` and `results/<method>__<dataset
 python common/run_all.py          # or --skip-existing if results already exist
 python common/plot_results.py
 python clip/summarize_results.py  # -> results/metrics_extended.csv, figures/clip_real_vs_fake_extra.png
-python clip/failure_analysis.py --method clip_linear --dataset extra_test --k 10
+python clip/failure_analysis.py --method clip_linear --dataset extra_test --k 10 --knn-model models/clip_knn_k1.joblib
 # -> figures/clip_failures.png, results/clip_failures_clip_linear_extra_test.csv,
 #    results/clip_fake_bank_scores_extra_test.csv, figures/clip_fake_bank_extremes.png
 ```

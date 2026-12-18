@@ -10,6 +10,7 @@ model's input size (224x224 for ViT-L-14 and ViT-B-32) before normalisation.
 
 from __future__ import annotations
 
+import os
 from typing import Any, Sequence
 
 import numpy as np
@@ -25,6 +26,16 @@ EMBED_BATCH_SIZE = 256
 _ENCODER_CACHE: dict[tuple[str, str, str], dict[str, Any]] = {}
 
 
+def _use_half(device: torch.device) -> bool:
+    """Use fp16 on CUDA only when explicitly requested via CLIP_HALF=1.
+
+    fp32 is the default because it is faster on some consumer GPUs (e.g. the
+    GTX 1650: fp32 ~8.8 img/s vs fp16 ~2.1 img/s for ViT-L-14) and keeps the
+    cached features identical to the inference path.
+    """
+    return device.type == "cuda" and os.environ.get("CLIP_HALF", "0") == "1"
+
+
 def load_encoder(
     model_name: str = DEFAULT_MODEL_NAME,
     pretrained: str = DEFAULT_PRETRAINED,
@@ -38,7 +49,7 @@ def load_encoder(
     )
     model, _, preprocess = open_clip.create_model_and_transforms(model_name, pretrained=pretrained)
     model = model.to(resolved_device).eval()
-    use_half = resolved_device.type == "cuda"
+    use_half = _use_half(resolved_device)
     if use_half:
         model = model.half()
 

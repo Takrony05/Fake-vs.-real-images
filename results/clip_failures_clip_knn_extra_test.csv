@@ -1,0 +1,11 @@
+path,label,prob_fake,margin,pred,source
+extra_test/fake/fake_011.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_006.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_008.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_001.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_000.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_092.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_068.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_094.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_095.jpg,1,0.0,0.5,0,Midjourney
+extra_test/fake/fake_099.jpg,1,0.0,0.5,0,Midjourney

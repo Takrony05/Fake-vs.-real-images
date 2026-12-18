@@ -92,13 +92,23 @@ def _plot_grid(
 
 
 def _extra_test_sources(splits_dir: Path) -> dict[str, str]:
+    """Map extra_test paths to a short readable source label (CIFAR-100 class or generator)."""
     path = splits_dir / "extra_test_sources.csv"
     if not path.exists():
         return {}
     df = pd.read_csv(path)
     if "source" not in df.columns:
         return {}
-    return {str(r["path"]): str(r.get("source", "")) for _, r in df.iterrows()}
+    labels: dict[str, str] = {}
+    for _, r in df.iterrows():
+        raw = str(r.get("source", ""))
+        if "CIFAR100" in raw and "(" in raw:
+            label = raw.split("(")[-1].rstrip(")")
+        else:
+            gen = str(r.get("generator", ""))
+            label = gen.split(" (")[0] if gen and gen != "nan" else raw.split("[")[0]
+        labels[str(r["path"])] = label
+    return labels
 
 
 def misclassification_analysis(
@@ -140,7 +150,7 @@ def misclassification_analysis(
         )
     titles = []
     for _, row in err.iterrows():
-        src = f"\n{row['source'].split('(')[-1].rstrip(')')}" if row["source"] else ""
+        src = f"\n{row['source']}" if row["source"] else ""
         titles.append(f"true {label_name(row['label'])} -> {label_name(row['pred'])}\np={float(row['prob_fake']):.3f}{src}")
     saved = _plot_grid(err["path"].tolist(), titles, data_dir, ncols, out_path,
                        f"Most confident mistakes: {method} on {dataset}")
