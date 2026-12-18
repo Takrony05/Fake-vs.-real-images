@@ -14,8 +14,9 @@ Implements fine-tuned ResNet-50 following Wang et al. (*CNN-generated images are
 
 ## Pretrained Weights (Google Drive)
 
-- `models/resnet50_noaug.pt`: *(Pending Colab GPU run — add Drive link after running `train_colab.ipynb`)*
-- `models/resnet50_aug.pt`: *(Pending Colab GPU run — add Drive link after running `train_colab.ipynb`)*
+Download `resnet50_noaug.pt` and `resnet50_aug.pt` into `models/`:
+- **Google Drive folder:** https://drive.google.com/drive/folders/1UM_C8bbuGAd8HFD2O4tEfx2d5k7tw0MQ?usp=sharing
+- Trained on 50,000 CIFAKE images for 2 epochs at `64x64` (`--max-train-samples 50000 --epochs 2 --img-size 64 --batch-size 64`).
 
 ## 1. Quick Local Prototype (CPU-friendly)
 
