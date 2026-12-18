@@ -1,0 +1,24 @@
+{
+  "method": "random",
+  "dataset": "jpeg_q90",
+  "split": "splits/jpeg_q90.csv",
+  "num_samples": 20000,
+  "accuracy": 0.4954,
+  "precision": 0.49542834426555354,
+  "recall": 0.4985,
+  "f1": 0.49695942578008173,
+  "roc_auc": 0.49416340000000003,
+  "confusion_matrix": [
+    [
+      4923,
+      5077
+    ],
+    [
+      5015,
+      4985
+    ]
+  ],
+  "inference_time_sec": 0.012744999898131937,
+  "inference_time_per_image_sec": 6.372499949065968e-07,
+  "inference_time_per_image_ms": 0.0006372499949065969
+}

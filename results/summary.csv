@@ -1,0 +1,9 @@
+method,cifake_test,extra_test,jpeg_q90,jpeg_q70,jpeg_q50,blur_s0.5,blur_s1.0,blur_s1.5
+random,0.4954,0.51,0.4954,0.4954,0.4954,0.4954,0.4954,0.4954
+resnet50_noaug,0.9731,0.62,0.9702,0.9746,0.9558,0.8314,0.5255,0.5171
+resnet50_aug,0.9698,0.6,0.9672,0.9691,0.9526,0.9451,0.9442,0.9294
+handcrafted_lgbm,,,,,,,,
+handcrafted_svm,,,,,,,,
+cnn,,,,,,,,
+clip_linear,,,,,,,,
+clip_knn,,,,,,,,

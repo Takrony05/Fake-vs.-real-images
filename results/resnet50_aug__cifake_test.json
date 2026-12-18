@@ -1,0 +1,24 @@
+{
+  "method": "resnet50_aug",
+  "dataset": "cifake_test",
+  "split": "splits/test.csv",
+  "num_samples": 20000,
+  "accuracy": 0.9698,
+  "precision": 0.9821428571428571,
+  "recall": 0.957,
+  "f1": 0.9694084278768234,
+  "roc_auc": 0.99643933,
+  "confusion_matrix": [
+    [
+      9826,
+      174
+    ],
+    [
+      430,
+      9570
+    ]
+  ],
+  "inference_time_sec": 86.68568750005215,
+  "inference_time_per_image_sec": 0.004334284375002608,
+  "inference_time_per_image_ms": 4.334284375002608
+}

@@ -1,0 +1,201 @@
+path,label,source,generator,license
+extra_test/real/real_000.jpg,0,torchvision.datasets.CIFAR100(train=False)[3771] (caterpillar),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_001.jpg,0,torchvision.datasets.CIFAR100(train=False)[6672] (boy),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_002.jpg,0,torchvision.datasets.CIFAR100(train=False)[7261] (orchid),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_003.jpg,0,torchvision.datasets.CIFAR100(train=False)[760] (tank),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_004.jpg,0,torchvision.datasets.CIFAR100(train=False)[3779] (butterfly),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_005.jpg,0,torchvision.datasets.CIFAR100(train=False)[1772] (lizard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_006.jpg,0,torchvision.datasets.CIFAR100(train=False)[7509] (tank),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_007.jpg,0,torchvision.datasets.CIFAR100(train=False)[2679] (lamp),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_008.jpg,0,torchvision.datasets.CIFAR100(train=False)[2305] (boy),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_009.jpg,0,torchvision.datasets.CIFAR100(train=False)[9215] (ray),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_010.jpg,0,torchvision.datasets.CIFAR100(train=False)[3625] (tulip),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_011.jpg,0,torchvision.datasets.CIFAR100(train=False)[4236] (rabbit),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_012.jpg,0,torchvision.datasets.CIFAR100(train=False)[9005] (caterpillar),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_013.jpg,0,torchvision.datasets.CIFAR100(train=False)[5924] (squirrel),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_014.jpg,0,torchvision.datasets.CIFAR100(train=False)[3093] (poppy),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_015.jpg,0,torchvision.datasets.CIFAR100(train=False)[7590] (tractor),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_016.jpg,0,torchvision.datasets.CIFAR100(train=False)[4736] (camel),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_017.jpg,0,torchvision.datasets.CIFAR100(train=False)[4366] (train),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_018.jpg,0,torchvision.datasets.CIFAR100(train=False)[4056] (baby),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_019.jpg,0,torchvision.datasets.CIFAR100(train=False)[4178] (girl),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_020.jpg,0,torchvision.datasets.CIFAR100(train=False)[1287] (girl),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_021.jpg,0,torchvision.datasets.CIFAR100(train=False)[8343] (baby),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_022.jpg,0,torchvision.datasets.CIFAR100(train=False)[4623] (boy),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_023.jpg,0,torchvision.datasets.CIFAR100(train=False)[2066] (motorcycle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_024.jpg,0,torchvision.datasets.CIFAR100(train=False)[9099] (maple_tree),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_025.jpg,0,torchvision.datasets.CIFAR100(train=False)[5950] (table),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_026.jpg,0,torchvision.datasets.CIFAR100(train=False)[1547] (spider),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_027.jpg,0,torchvision.datasets.CIFAR100(train=False)[7599] (dolphin),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_028.jpg,0,torchvision.datasets.CIFAR100(train=False)[313] (leopard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_029.jpg,0,torchvision.datasets.CIFAR100(train=False)[8321] (skunk),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_030.jpg,0,torchvision.datasets.CIFAR100(train=False)[3916] (beaver),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_031.jpg,0,torchvision.datasets.CIFAR100(train=False)[5943] (bee),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_032.jpg,0,torchvision.datasets.CIFAR100(train=False)[3162] (hamster),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_033.jpg,0,torchvision.datasets.CIFAR100(train=False)[2010] (porcupine),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_034.jpg,0,torchvision.datasets.CIFAR100(train=False)[7296] (possum),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_035.jpg,0,torchvision.datasets.CIFAR100(train=False)[4163] (crab),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_036.jpg,0,torchvision.datasets.CIFAR100(train=False)[8426] (lawn_mower),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_037.jpg,0,torchvision.datasets.CIFAR100(train=False)[4080] (television),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_038.jpg,0,torchvision.datasets.CIFAR100(train=False)[4026] (plate),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_039.jpg,0,torchvision.datasets.CIFAR100(train=False)[2345] (rabbit),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_040.jpg,0,torchvision.datasets.CIFAR100(train=False)[324] (bridge),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_041.jpg,0,torchvision.datasets.CIFAR100(train=False)[2733] (possum),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_042.jpg,0,torchvision.datasets.CIFAR100(train=False)[704] (rabbit),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_043.jpg,0,torchvision.datasets.CIFAR100(train=False)[5877] (bicycle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_044.jpg,0,torchvision.datasets.CIFAR100(train=False)[7875] (wolf),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_045.jpg,0,torchvision.datasets.CIFAR100(train=False)[1651] (tiger),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_046.jpg,0,torchvision.datasets.CIFAR100(train=False)[585] (lawn_mower),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_047.jpg,0,torchvision.datasets.CIFAR100(train=False)[4625] (dinosaur),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_048.jpg,0,torchvision.datasets.CIFAR100(train=False)[3939] (cattle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_049.jpg,0,torchvision.datasets.CIFAR100(train=False)[1603] (crocodile),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_050.jpg,0,torchvision.datasets.CIFAR100(train=False)[5581] (castle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_051.jpg,0,torchvision.datasets.CIFAR100(train=False)[5459] (plain),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_052.jpg,0,torchvision.datasets.CIFAR100(train=False)[4165] (spider),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_053.jpg,0,torchvision.datasets.CIFAR100(train=False)[7796] (orange),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_054.jpg,0,torchvision.datasets.CIFAR100(train=False)[5112] (motorcycle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_055.jpg,0,torchvision.datasets.CIFAR100(train=False)[6700] (lobster),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_056.jpg,0,torchvision.datasets.CIFAR100(train=False)[4531] (butterfly),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_057.jpg,0,torchvision.datasets.CIFAR100(train=False)[9223] (otter),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_058.jpg,0,torchvision.datasets.CIFAR100(train=False)[1241] (train),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_059.jpg,0,torchvision.datasets.CIFAR100(train=False)[5250] (keyboard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_060.jpg,0,torchvision.datasets.CIFAR100(train=False)[5045] (mountain),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_061.jpg,0,torchvision.datasets.CIFAR100(train=False)[147] (keyboard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_062.jpg,0,torchvision.datasets.CIFAR100(train=False)[2263] (worm),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_063.jpg,0,torchvision.datasets.CIFAR100(train=False)[5451] (shark),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_064.jpg,0,torchvision.datasets.CIFAR100(train=False)[5346] (plate),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_065.jpg,0,torchvision.datasets.CIFAR100(train=False)[4259] (chair),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_066.jpg,0,torchvision.datasets.CIFAR100(train=False)[5360] (lizard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_067.jpg,0,torchvision.datasets.CIFAR100(train=False)[1721] (streetcar),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_068.jpg,0,torchvision.datasets.CIFAR100(train=False)[3229] (lamp),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_069.jpg,0,torchvision.datasets.CIFAR100(train=False)[8478] (palm_tree),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_070.jpg,0,torchvision.datasets.CIFAR100(train=False)[8262] (poppy),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_071.jpg,0,torchvision.datasets.CIFAR100(train=False)[3462] (flatfish),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_072.jpg,0,torchvision.datasets.CIFAR100(train=False)[9136] (bridge),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_073.jpg,0,torchvision.datasets.CIFAR100(train=False)[1995] (beetle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_074.jpg,0,torchvision.datasets.CIFAR100(train=False)[3286] (chair),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_075.jpg,0,torchvision.datasets.CIFAR100(train=False)[3463] (couch),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_076.jpg,0,torchvision.datasets.CIFAR100(train=False)[8498] (chair),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_077.jpg,0,torchvision.datasets.CIFAR100(train=False)[7617] (man),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_078.jpg,0,torchvision.datasets.CIFAR100(train=False)[7675] (mouse),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_079.jpg,0,torchvision.datasets.CIFAR100(train=False)[6028] (hamster),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_080.jpg,0,torchvision.datasets.CIFAR100(train=False)[7190] (pear),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_081.jpg,0,torchvision.datasets.CIFAR100(train=False)[8589] (woman),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_082.jpg,0,torchvision.datasets.CIFAR100(train=False)[5136] (road),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_083.jpg,0,torchvision.datasets.CIFAR100(train=False)[4958] (streetcar),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_084.jpg,0,torchvision.datasets.CIFAR100(train=False)[7093] (bottle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_085.jpg,0,torchvision.datasets.CIFAR100(train=False)[3035] (bicycle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_086.jpg,0,torchvision.datasets.CIFAR100(train=False)[6293] (leopard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_087.jpg,0,torchvision.datasets.CIFAR100(train=False)[6488] (worm),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_088.jpg,0,torchvision.datasets.CIFAR100(train=False)[1185] (mountain),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_089.jpg,0,torchvision.datasets.CIFAR100(train=False)[516] (dolphin),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_090.jpg,0,torchvision.datasets.CIFAR100(train=False)[4749] (beaver),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_091.jpg,0,torchvision.datasets.CIFAR100(train=False)[1062] (pear),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_092.jpg,0,torchvision.datasets.CIFAR100(train=False)[2919] (bear),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_093.jpg,0,torchvision.datasets.CIFAR100(train=False)[1400] (caterpillar),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_094.jpg,0,torchvision.datasets.CIFAR100(train=False)[8487] (bee),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_095.jpg,0,torchvision.datasets.CIFAR100(train=False)[8310] (leopard),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_096.jpg,0,torchvision.datasets.CIFAR100(train=False)[3002] (lamp),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_097.jpg,0,torchvision.datasets.CIFAR100(train=False)[5002] (sunflower),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_098.jpg,0,torchvision.datasets.CIFAR100(train=False)[3205] (cloud),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/real/real_099.jpg,0,torchvision.datasets.CIFAR100(train=False)[5880] (castle),real_photo,MIT / CIFAR-100 academic benchmark
+extra_test/fake/fake_000.jpg,1,hf:ehristoforu/midjourney-images[train][0],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_001.jpg,1,hf:ehristoforu/midjourney-images[train][1],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_002.jpg,1,hf:ehristoforu/midjourney-images[train][2],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_003.jpg,1,hf:ehristoforu/midjourney-images[train][3],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_004.jpg,1,hf:ehristoforu/midjourney-images[train][4],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_005.jpg,1,hf:ehristoforu/midjourney-images[train][5],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_006.jpg,1,hf:ehristoforu/midjourney-images[train][6],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_007.jpg,1,hf:ehristoforu/midjourney-images[train][7],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_008.jpg,1,hf:ehristoforu/midjourney-images[train][8],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_009.jpg,1,hf:ehristoforu/midjourney-images[train][9],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_010.jpg,1,hf:ehristoforu/midjourney-images[train][10],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_011.jpg,1,hf:ehristoforu/midjourney-images[train][11],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_012.jpg,1,hf:ehristoforu/midjourney-images[train][12],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_013.jpg,1,hf:ehristoforu/midjourney-images[train][13],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_014.jpg,1,hf:ehristoforu/midjourney-images[train][14],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_015.jpg,1,hf:ehristoforu/midjourney-images[train][15],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_016.jpg,1,hf:ehristoforu/midjourney-images[train][16],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_017.jpg,1,hf:ehristoforu/midjourney-images[train][17],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_018.jpg,1,hf:ehristoforu/midjourney-images[train][18],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_019.jpg,1,hf:ehristoforu/midjourney-images[train][19],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_020.jpg,1,hf:ehristoforu/midjourney-images[train][20],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_021.jpg,1,hf:ehristoforu/midjourney-images[train][21],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_022.jpg,1,hf:ehristoforu/midjourney-images[train][22],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_023.jpg,1,hf:ehristoforu/midjourney-images[train][23],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_024.jpg,1,hf:ehristoforu/midjourney-images[train][24],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_025.jpg,1,hf:ehristoforu/midjourney-images[train][25],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_026.jpg,1,hf:ehristoforu/midjourney-images[train][26],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_027.jpg,1,hf:ehristoforu/midjourney-images[train][27],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_028.jpg,1,hf:ehristoforu/midjourney-images[train][28],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_029.jpg,1,hf:ehristoforu/midjourney-images[train][29],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_030.jpg,1,hf:ehristoforu/midjourney-images[train][30],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_031.jpg,1,hf:ehristoforu/midjourney-images[train][31],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_032.jpg,1,hf:ehristoforu/midjourney-images[train][32],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_033.jpg,1,hf:ehristoforu/midjourney-images[train][33],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_034.jpg,1,hf:ehristoforu/midjourney-images[train][34],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_035.jpg,1,hf:ehristoforu/midjourney-images[train][35],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_036.jpg,1,hf:ehristoforu/midjourney-images[train][36],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_037.jpg,1,hf:ehristoforu/midjourney-images[train][37],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_038.jpg,1,hf:ehristoforu/midjourney-images[train][38],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_039.jpg,1,hf:ehristoforu/midjourney-images[train][39],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_040.jpg,1,hf:ehristoforu/midjourney-images[train][40],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_041.jpg,1,hf:ehristoforu/midjourney-images[train][41],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_042.jpg,1,hf:ehristoforu/midjourney-images[train][42],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_043.jpg,1,hf:ehristoforu/midjourney-images[train][43],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_044.jpg,1,hf:ehristoforu/midjourney-images[train][44],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_045.jpg,1,hf:ehristoforu/midjourney-images[train][45],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_046.jpg,1,hf:ehristoforu/midjourney-images[train][46],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_047.jpg,1,hf:ehristoforu/midjourney-images[train][47],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_048.jpg,1,hf:ehristoforu/midjourney-images[train][48],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_049.jpg,1,hf:ehristoforu/midjourney-images[train][49],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_050.jpg,1,hf:ehristoforu/midjourney-images[train][50],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_051.jpg,1,hf:ehristoforu/midjourney-images[train][51],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_052.jpg,1,hf:ehristoforu/midjourney-images[train][52],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_053.jpg,1,hf:ehristoforu/midjourney-images[train][53],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_054.jpg,1,hf:ehristoforu/midjourney-images[train][54],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_055.jpg,1,hf:ehristoforu/midjourney-images[train][55],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_056.jpg,1,hf:ehristoforu/midjourney-images[train][56],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_057.jpg,1,hf:ehristoforu/midjourney-images[train][57],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_058.jpg,1,hf:ehristoforu/midjourney-images[train][58],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_059.jpg,1,hf:ehristoforu/midjourney-images[train][59],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_060.jpg,1,hf:ehristoforu/midjourney-images[train][60],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_061.jpg,1,hf:ehristoforu/midjourney-images[train][61],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_062.jpg,1,hf:ehristoforu/midjourney-images[train][62],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_063.jpg,1,hf:ehristoforu/midjourney-images[train][63],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_064.jpg,1,hf:ehristoforu/midjourney-images[train][64],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_065.jpg,1,hf:ehristoforu/midjourney-images[train][65],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_066.jpg,1,hf:ehristoforu/midjourney-images[train][66],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_067.jpg,1,hf:ehristoforu/midjourney-images[train][67],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_068.jpg,1,hf:ehristoforu/midjourney-images[train][68],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_069.jpg,1,hf:ehristoforu/midjourney-images[train][69],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_070.jpg,1,hf:ehristoforu/midjourney-images[train][70],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_071.jpg,1,hf:ehristoforu/midjourney-images[train][71],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_072.jpg,1,hf:ehristoforu/midjourney-images[train][72],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_073.jpg,1,hf:ehristoforu/midjourney-images[train][73],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_074.jpg,1,hf:ehristoforu/midjourney-images[train][74],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_075.jpg,1,hf:ehristoforu/midjourney-images[train][75],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_076.jpg,1,hf:ehristoforu/midjourney-images[train][76],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_077.jpg,1,hf:ehristoforu/midjourney-images[train][77],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_078.jpg,1,hf:ehristoforu/midjourney-images[train][78],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_079.jpg,1,hf:ehristoforu/midjourney-images[train][79],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_080.jpg,1,hf:ehristoforu/midjourney-images[train][80],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_081.jpg,1,hf:ehristoforu/midjourney-images[train][81],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_082.jpg,1,hf:ehristoforu/midjourney-images[train][82],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_083.jpg,1,hf:ehristoforu/midjourney-images[train][83],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_084.jpg,1,hf:ehristoforu/midjourney-images[train][84],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_085.jpg,1,hf:ehristoforu/midjourney-images[train][85],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_086.jpg,1,hf:ehristoforu/midjourney-images[train][86],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_087.jpg,1,hf:ehristoforu/midjourney-images[train][87],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_088.jpg,1,hf:ehristoforu/midjourney-images[train][88],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_089.jpg,1,hf:ehristoforu/midjourney-images[train][89],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_090.jpg,1,hf:ehristoforu/midjourney-images[train][90],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_091.jpg,1,hf:ehristoforu/midjourney-images[train][91],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_092.jpg,1,hf:ehristoforu/midjourney-images[train][92],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_093.jpg,1,hf:ehristoforu/midjourney-images[train][93],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_094.jpg,1,hf:ehristoforu/midjourney-images[train][94],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_095.jpg,1,hf:ehristoforu/midjourney-images[train][95],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_096.jpg,1,hf:ehristoforu/midjourney-images[train][96],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_097.jpg,1,hf:ehristoforu/midjourney-images[train][97],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_098.jpg,1,hf:ehristoforu/midjourney-images[train][98],Midjourney (non-CIFAKE),mit
+extra_test/fake/fake_099.jpg,1,hf:ehristoforu/midjourney-images[train][99],Midjourney (non-CIFAKE),mit
