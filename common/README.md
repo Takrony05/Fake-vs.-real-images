@@ -63,9 +63,17 @@ Outputs are written to:
 - `results/<method>__<dataset>.json`
 - `results/<method>__<dataset>_preds.csv`
 
-Note: `evaluate.py` loads `<method>/predict.py` by file path so a local `clip/` folder never shadows an installed `clip` package.
+Note: `evaluate.py` loads `<method>/predict.py` by file path so a local `clip/` folder never shadows an installed `clip` package. The `random` baseline resets its `np.random.default_rng(42)` generator per dataset in `run_all.py`, so running `evaluate.py --method random --split <csv>` standalone reproduces the exact same numbers.
 
-## 5. Dummy `predict.py` Template for Teammates
+## 5. Run All Available Methods & Generate Figures
+
+```bash
+python common/run_all.py
+python common/plot_results.py
+python common/verify_data.py
+```
+
+## 6. Dummy `predict.py` Template for Teammates
 
 Copy this into `<your_folder>/predict.py` and replace the internals with your model:
 

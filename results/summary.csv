@@ -1,5 +1,5 @@
 method,cifake_test,extra_test,jpeg_q90,jpeg_q70,jpeg_q50,blur_s0.5,blur_s1.0,blur_s1.5
-random,0.4954,0.51,0.4954,0.498,0.5031,0.4963,0.4981,0.5018
+random,0.4954,0.51,0.4954,0.4954,0.4954,0.4954,0.4954,0.4954
 resnet50_noaug,,,,,,,,
 resnet50_aug,,,,,,,,
 handcrafted_lgbm,,,,,,,,

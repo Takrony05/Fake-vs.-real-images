@@ -104,6 +104,8 @@ def run_all(
             if skip_existing and json_path.exists():
                 print(f"[skip existing] {method} @ {ds_name}")
                 continue
+            if method == "random":
+                model = module.load_model(None)
             evaluate_method(
                 method_name=method,
                 split_csv=csv_path,

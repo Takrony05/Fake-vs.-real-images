@@ -3,8 +3,19 @@
 Owner: **Person 1**
 
 Implements fine-tuned ResNet-50 following Wang et al. (*CNN-generated images are surprisingly easy to spot... for now*, CVPR 2020):
-- `resnet50_noaug`: Pretrained ResNet-50 fine-tuned on CIFAKE at 64x64 without blur/JPEG augmentation.
-- `resnet50_aug`: Pretrained ResNet-50 fine-tuned on CIFAKE at 64x64 with random Gaussian blur (`p=0.5`) and random JPEG compression (`p=0.5`) during training.
+- `resnet50_noaug`: Pretrained ResNet-50 (`ResNet50_Weights.IMAGENET1K_V2`) fine-tuned on CIFAKE at `64x64` without blur/JPEG augmentation.
+- `resnet50_aug`: Pretrained ResNet-50 (`ResNet50_Weights.IMAGENET1K_V2`) fine-tuned on CIFAKE at `64x64` with random Gaussian blur (`p=0.5`, `sigma ~ U[0.1, 2.0]`) and random JPEG compression (`p=0.5`, `quality ~ U[30, 100]`) during training.
+
+**Training hyperparameters (defaults in `train.py`):**
+- Optimizer: `AdamW` (`lr=1e-4`, `weight_decay=1e-4`)
+- Loss: `BCEWithLogitsLoss`
+- Seed: `42`
+- Epochs: `3`, Batch size: `64`, Image size: `64x64`
+
+## Pretrained Weights (Google Drive)
+
+- `models/resnet50_noaug.pt`: *(Pending Colab GPU run — add Drive link after running `train_colab.ipynb`)*
+- `models/resnet50_aug.pt`: *(Pending Colab GPU run — add Drive link after running `train_colab.ipynb`)*
 
 ## 1. Quick Local Prototype (CPU-friendly)
 

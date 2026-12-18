@@ -58,9 +58,9 @@ def build_extra_test(
     for i, idx in enumerate(tqdm(selected_real, desc="Saving extra_test real")):
         img, class_id = cifar100[idx]
         class_name = cifar100.classes[class_id]
-        rel_path = Path("extra_test") / "real" / f"real_{i:03d}.png"
+        rel_path = Path("extra_test") / "real" / f"real_{i:03d}.jpg"
         dst_path = data_dir / rel_path
-        img.convert("RGB").resize((32, 32), Image.Resampling.BICUBIC).save(dst_path, format="PNG")
+        img.convert("RGB").resize((32, 32), Image.Resampling.BICUBIC).save(dst_path, format="JPEG", quality=95)
         rows.append({"path": rel_path.as_posix(), "label": 0})
         source_rows.append(
             {
@@ -105,8 +105,8 @@ def build_extra_test(
                 img_resp.raise_for_status()
                 with Image.open(io.BytesIO(img_resp.content)) as im:
                     resized = im.convert("RGB").resize((32, 32), Image.Resampling.BICUBIC)
-                rel_path = Path("extra_test") / "fake" / f"fake_{collected:03d}.png"
-                resized.save(data_dir / rel_path, format="PNG")
+                rel_path = Path("extra_test") / "fake" / f"fake_{collected:03d}.jpg"
+                resized.save(data_dir / rel_path, format="JPEG", quality=95)
                 rows.append({"path": rel_path.as_posix(), "label": 1})
                 source_rows.append(
                     {

@@ -1,7 +1,7 @@
 {
   "method": "random",
   "dataset": "cifake_test",
-  "split": "splits\\test.csv",
+  "split": "splits/test.csv",
   "num_samples": 20000,
   "accuracy": 0.4954,
   "precision": 0.49542834426555354,
@@ -18,7 +18,7 @@
       4985
     ]
   ],
-  "inference_time_sec": 0.014737799952854402,
-  "inference_time_per_image_sec": 7.368899976427201e-07,
-  "inference_time_per_image_ms": 0.0007368899976427202
+  "inference_time_sec": 0.008701100188773125,
+  "inference_time_per_image_sec": 4.3505500943865627e-07,
+  "inference_time_per_image_ms": 0.0004350550094386563
 }

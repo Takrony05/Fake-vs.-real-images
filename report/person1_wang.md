@@ -12,10 +12,10 @@
   - `splits/train.csv`: 90,000 images (45,000 REAL, 45,000 FAKE) — 90% stratified split of the official CIFAKE train set (seed `42`).
   - `splits/val.csv`: 10,000 images (5,000 REAL, 5,000 FAKE) — 10% stratified split of the official CIFAKE train set (seed `42`).
   - `splits/test.csv` (`cifake_test`): 20,000 images (10,000 REAL, 10,000 FAKE) — official CIFAKE test set.
-- **Extra test set (`splits/extra_test.csv`):** 200 images resized to 32x32:
+- **Extra test set (`splits/extra_test.csv`):** 200 images resized to 32x32 and saved as JPEG (`quality=95`) to match CIFAKE's `.jpg` format (avoiding PNG-vs-JPEG compression shortcuts):
   - 100 real photos sampled from `CIFAR100` test set (seed `42`, disjoint from CIFAR-10 used in CIFAKE).
-  - 100 AI-generated images from Midjourney (`ehristoforu/midjourney-images`, a non-CIFAKE generator), resized to 32x32.
-  - Per-image sources and licenses are recorded in `splits/extra_test_sources.csv`.
+  - 100 AI-generated images from Midjourney (`ehristoforu/midjourney-images`, a non-CIFAKE generator), downscaled to 32x32.
+  - Per-image sources and licenses are recorded in `splits/extra_test_sources.csv`. Note: Midjourney images are downscaled from higher-resolution originals, whereas CIFAKE fakes were generated directly at 32x32.
 - **Distorted test sets:** Generated from `cifake_test` using `common/distortions.py`:
   - JPEG compression: `jpeg_q90`, `jpeg_q70`, `jpeg_q50`.
   - Gaussian blur: `blur_s0.5`, `blur_s1.0`, `blur_s1.5`.

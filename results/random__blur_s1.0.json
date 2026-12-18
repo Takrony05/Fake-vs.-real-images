@@ -1,24 +1,24 @@
 {
   "method": "random",
   "dataset": "blur_s1.0",
-  "split": "C:\\Users\\Blu-Ray\\Desktop\\FOE\\Sem. 7\\Computer Vision\\Fake-vs.-real-images\\splits\\blur_s1.0.csv",
+  "split": "splits/blur_s1.0.csv",
   "num_samples": 20000,
-  "accuracy": 0.49815,
-  "precision": 0.49815203276395964,
-  "recall": 0.4987,
-  "f1": 0.4984258657738244,
-  "roc_auc": 0.49656849999999997,
+  "accuracy": 0.4954,
+  "precision": 0.49542834426555354,
+  "recall": 0.4985,
+  "f1": 0.49695942578008173,
+  "roc_auc": 0.49416340000000003,
   "confusion_matrix": [
     [
-      4976,
-      5024
+      4923,
+      5077
     ],
     [
-      5013,
-      4987
+      5015,
+      4985
     ]
   ],
-  "inference_time_sec": 0.014933300146367401,
-  "inference_time_per_image_sec": 7.4666500731837e-07,
-  "inference_time_per_image_ms": 0.0007466650073183701
+  "inference_time_sec": 0.01275950000854209,
+  "inference_time_per_image_sec": 6.379750004271045e-07,
+  "inference_time_per_image_ms": 0.0006379750004271046
 }

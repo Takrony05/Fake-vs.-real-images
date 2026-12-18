@@ -117,10 +117,15 @@ def evaluate_method(
     if len(np.unique(labels)) == 2:
         roc_auc = float(roc_auc_score(labels, probs))
 
+    try:
+        split_display = split_path.resolve().relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        split_display = split_path.as_posix()
+
     metrics: dict[str, Any] = {
         "method": method_name,
         "dataset": resolved_dataset,
-        "split": str(split_path),
+        "split": split_display,
         "num_samples": int(n_samples),
         "accuracy": float(accuracy_score(labels, preds)),
         "precision": float(precision_score(labels, preds, zero_division=0)),

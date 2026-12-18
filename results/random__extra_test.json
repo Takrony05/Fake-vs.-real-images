@@ -1,7 +1,7 @@
 {
   "method": "random",
   "dataset": "extra_test",
-  "split": "C:\\Users\\Blu-Ray\\Desktop\\FOE\\Sem. 7\\Computer Vision\\Fake-vs.-real-images\\splits\\extra_test.csv",
+  "split": "splits/extra_test.csv",
   "num_samples": 200,
   "accuracy": 0.51,
   "precision": 0.5104166666666666,
@@ -18,7 +18,7 @@
       49
     ]
   ],
-  "inference_time_sec": 0.00018289999570697546,
-  "inference_time_per_image_sec": 9.144999785348773e-07,
-  "inference_time_per_image_ms": 0.0009144999785348773
+  "inference_time_sec": 0.00010209999163635075,
+  "inference_time_per_image_sec": 5.104999581817538e-07,
+  "inference_time_per_image_ms": 0.0005104999581817538
 }
