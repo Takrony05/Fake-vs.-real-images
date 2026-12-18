@@ -8,3 +8,4 @@ scipy==1.18.1
 tqdm==4.67.3
 kagglehub==1.0.3
 requests==2.32.5
+matplotlib==3.11.2
