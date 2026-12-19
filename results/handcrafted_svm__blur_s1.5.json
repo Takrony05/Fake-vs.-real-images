@@ -1,0 +1,24 @@
+{
+  "method": "handcrafted_svm",
+  "dataset": "blur_s1.5",
+  "split": "splits/blur_s1.5.csv",
+  "num_samples": 20000,
+  "accuracy": 0.6437,
+  "precision": 0.5918797953964194,
+  "recall": 0.9257,
+  "f1": 0.7220748829953199,
+  "roc_auc": 0.80721452,
+  "confusion_matrix": [
+    [
+      3617,
+      6383
+    ],
+    [
+      743,
+      9257
+    ]
+  ],
+  "inference_time_sec": 27.76834479952231,
+  "inference_time_per_image_sec": 0.0013884172399761154,
+  "inference_time_per_image_ms": 1.3884172399761154
+}
