@@ -1,0 +1,24 @@
+{
+  "method": "handcrafted_svm",
+  "dataset": "jpeg_q90",
+  "split": "splits/jpeg_q90.csv",
+  "num_samples": 20000,
+  "accuracy": 0.8131,
+  "precision": 0.815816017752673,
+  "recall": 0.8088,
+  "f1": 0.8122928592949684,
+  "roc_auc": 0.8941921,
+  "confusion_matrix": [
+    [
+      8174,
+      1826
+    ],
+    [
+      1912,
+      8088
+    ]
+  ],
+  "inference_time_sec": 28.1563034002902,
+  "inference_time_per_image_sec": 0.0014078151700145098,
+  "inference_time_per_image_ms": 1.4078151700145098
+}

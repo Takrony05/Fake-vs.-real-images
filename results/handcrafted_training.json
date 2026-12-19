@@ -1,0 +1,108 @@
+{
+  "handcrafted_lgbm": {
+    "chosen": {
+      "num_leaves": 127,
+      "best_iteration": 808,
+      "val_accuracy": 0.9088,
+      "val_roc_auc": 0.9701089600000001,
+      "train_seconds": 240.0
+    },
+    "trials": [
+      {
+        "num_leaves": 31,
+        "best_iteration": 1000,
+        "val_accuracy": 0.9026,
+        "val_roc_auc": 0.96598672,
+        "train_seconds": 100.8
+      },
+      {
+        "num_leaves": 63,
+        "best_iteration": 1000,
+        "val_accuracy": 0.9069,
+        "val_roc_auc": 0.96926272,
+        "train_seconds": 165.96
+      },
+      {
+        "num_leaves": 127,
+        "best_iteration": 808,
+        "val_accuracy": 0.9088,
+        "val_roc_auc": 0.9701089600000001,
+        "train_seconds": 240.0
+      }
+    ],
+    "total_tuning_seconds": 507.96,
+    "final_fit_seconds": 240.0,
+    "n_train": 90000,
+    "n_val": 10000,
+    "feature_config": {
+      "use_hog": true,
+      "use_lbp": true,
+      "use_dct": true,
+      "hog_cell": 8,
+      "hog_orientations": 9,
+      "lbp_points": 8,
+      "lbp_radius": 1,
+      "dct_k": 8
+    },
+    "inference": {
+      "n_images": 1000,
+      "feature_ms_per_image": 1.4937,
+      "classifier_ms_per_image": 0.0384,
+      "total_ms_per_image": 1.5321
+    }
+  },
+  "handcrafted_svm": {
+    "chosen": {
+      "C": 0.1,
+      "val_accuracy": 0.8155,
+      "val_roc_auc": 0.89378084,
+      "train_seconds": 62.28
+    },
+    "trials": [
+      {
+        "C": 0.001,
+        "val_accuracy": 0.8139,
+        "val_roc_auc": 0.8936699600000001,
+        "train_seconds": 56.4
+      },
+      {
+        "C": 0.01,
+        "val_accuracy": 0.8154,
+        "val_roc_auc": 0.8938292400000001,
+        "train_seconds": 69.22
+      },
+      {
+        "C": 0.1,
+        "val_accuracy": 0.8155,
+        "val_roc_auc": 0.89378084,
+        "train_seconds": 62.28
+      },
+      {
+        "C": 1.0,
+        "val_accuracy": 0.8152,
+        "val_roc_auc": 0.8937731600000001,
+        "train_seconds": 65.98
+      }
+    ],
+    "total_tuning_seconds": 254.89,
+    "final_fit_seconds": 62.28,
+    "n_train": 90000,
+    "n_val": 10000,
+    "feature_config": {
+      "use_hog": true,
+      "use_lbp": true,
+      "use_dct": true,
+      "hog_cell": 8,
+      "hog_orientations": 9,
+      "lbp_points": 8,
+      "lbp_radius": 1,
+      "dct_k": 8
+    },
+    "inference": {
+      "n_images": 1000,
+      "feature_ms_per_image": 1.4514,
+      "classifier_ms_per_image": 0.0187,
+      "total_ms_per_image": 1.4701
+    }
+  }
+}

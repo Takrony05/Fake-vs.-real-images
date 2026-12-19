@@ -1,0 +1,24 @@
+{
+  "method": "handcrafted_lgbm",
+  "dataset": "jpeg_q90",
+  "split": "splits/jpeg_q90.csv",
+  "num_samples": 20000,
+  "accuracy": 0.90205,
+  "precision": 0.9041109659262238,
+  "recall": 0.8995,
+  "f1": 0.9017995889518272,
+  "roc_auc": 0.9679391000000002,
+  "confusion_matrix": [
+    [
+      9046,
+      954
+    ],
+    [
+      1005,
+      8995
+    ]
+  ],
+  "inference_time_sec": 28.668298399774358,
+  "inference_time_per_image_sec": 0.0014334149199887178,
+  "inference_time_per_image_ms": 1.4334149199887178
+}

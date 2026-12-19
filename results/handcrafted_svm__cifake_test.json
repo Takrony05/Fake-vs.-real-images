@@ -1,0 +1,24 @@
+{
+  "method": "handcrafted_svm",
+  "dataset": "cifake_test",
+  "split": "splits/test.csv",
+  "num_samples": 20000,
+  "accuracy": 0.81195,
+  "precision": 0.8166040799756419,
+  "recall": 0.8046,
+  "f1": 0.8105575983478568,
+  "roc_auc": 0.8952609100000001,
+  "confusion_matrix": [
+    [
+      8193,
+      1807
+    ],
+    [
+      1954,
+      8046
+    ]
+  ],
+  "inference_time_sec": 28.09838709962787,
+  "inference_time_per_image_sec": 0.0014049193549813936,
+  "inference_time_per_image_ms": 1.4049193549813936
+}
