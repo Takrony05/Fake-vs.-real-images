@@ -5,7 +5,7 @@
       "best_iteration": 808,
       "val_accuracy": 0.9088,
       "val_roc_auc": 0.9701089600000001,
-      "train_seconds": 240.0
+      "train_seconds": 225.8
     },
     "trials": [
       {
@@ -13,25 +13,25 @@
         "best_iteration": 1000,
         "val_accuracy": 0.9026,
         "val_roc_auc": 0.96598672,
-        "train_seconds": 100.8
+        "train_seconds": 91.35
       },
       {
         "num_leaves": 63,
         "best_iteration": 1000,
         "val_accuracy": 0.9069,
         "val_roc_auc": 0.96926272,
-        "train_seconds": 165.96
+        "train_seconds": 150.35
       },
       {
         "num_leaves": 127,
         "best_iteration": 808,
         "val_accuracy": 0.9088,
         "val_roc_auc": 0.9701089600000001,
-        "train_seconds": 240.0
+        "train_seconds": 225.8
       }
     ],
-    "total_tuning_seconds": 507.96,
-    "final_fit_seconds": 240.0,
+    "total_tuning_seconds": 468.56,
+    "final_fit_seconds": 225.8,
     "n_train": 90000,
     "n_val": 10000,
     "feature_config": {
@@ -46,9 +46,9 @@
     },
     "inference": {
       "n_images": 1000,
-      "feature_ms_per_image": 1.4937,
-      "classifier_ms_per_image": 0.0384,
-      "total_ms_per_image": 1.5321
+      "feature_ms_per_image": 1.3559,
+      "classifier_ms_per_image": 0.0373,
+      "total_ms_per_image": 1.3932
     }
   },
   "handcrafted_svm": {
@@ -56,36 +56,36 @@
       "C": 0.1,
       "val_accuracy": 0.8155,
       "val_roc_auc": 0.89378084,
-      "train_seconds": 62.28
+      "train_seconds": 52.67
     },
     "trials": [
       {
         "C": 0.001,
         "val_accuracy": 0.8139,
         "val_roc_auc": 0.8936699600000001,
-        "train_seconds": 56.4
+        "train_seconds": 49.79
       },
       {
         "C": 0.01,
         "val_accuracy": 0.8154,
         "val_roc_auc": 0.8938292400000001,
-        "train_seconds": 69.22
+        "train_seconds": 54.79
       },
       {
         "C": 0.1,
         "val_accuracy": 0.8155,
         "val_roc_auc": 0.89378084,
-        "train_seconds": 62.28
+        "train_seconds": 52.67
       },
       {
         "C": 1.0,
         "val_accuracy": 0.8152,
         "val_roc_auc": 0.8937731600000001,
-        "train_seconds": 65.98
+        "train_seconds": 52.21
       }
     ],
-    "total_tuning_seconds": 254.89,
-    "final_fit_seconds": 62.28,
+    "total_tuning_seconds": 210.1,
+    "final_fit_seconds": 52.67,
     "n_train": 90000,
     "n_val": 10000,
     "feature_config": {
@@ -100,9 +100,9 @@
     },
     "inference": {
       "n_images": 1000,
-      "feature_ms_per_image": 1.4514,
-      "classifier_ms_per_image": 0.0187,
-      "total_ms_per_image": 1.4701
+      "feature_ms_per_image": 1.3459,
+      "classifier_ms_per_image": 0.0133,
+      "total_ms_per_image": 1.3592
     }
   }
 }

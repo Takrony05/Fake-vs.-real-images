@@ -40,7 +40,7 @@ All features are computed at CIFAKE's native 32x32 resolution with no resizing. 
 - The DCT's first coefficient equals 32 x the channel mean, and the full DCT preserves image energy.
 - No NaN values appear, and repeated or multi-process extraction gives identical vectors.
 
-**Feature extraction.** We extracted features once for the full train (90,000) and val (10,000) splits using 12 processes. It took 131 s for train and 21 s for val. The features are cached in `models/handcrafted_features_*.npy`. Test images are never cached: they only pass through `predict.py` during evaluation.
+**Feature extraction.** We extracted features once for the full train (90,000) and val (10,000) splits using 12 processes. The main 526-value features took 50.74 s for train and 9.45 s for val (the extra 4x4-cell HOG block for the parameter study took another 52.30 s and 10.05 s; `results/handcrafted_extraction_timing.json`). The features are cached in `models/handcrafted_features_*.npy`. Test images are never cached: they only pass through `predict.py` during evaluation.
 
 ## 3. Classifiers and training
 
@@ -53,8 +53,8 @@ Both final models are fitted on the train split only. Only the val split is used
 
 | Model | Chosen setting | Val accuracy | Val ROC-AUC | Fit time of final model | Total tuning time |
 |---|---|---|---|---|---|
-| `handcrafted_lgbm` | 127 leaves, 808 trees (early stopped) | 90.88% | 0.9701 | 240 s | 508 s |
-| `handcrafted_svm` | C = 0.1 | 81.55% | 0.8938 | 62 s | 255 s |
+| `handcrafted_lgbm` | 127 leaves, 808 trees (early stopped) | 90.88% | 0.9701 | 226 s | 469 s |
+| `handcrafted_svm` | C = 0.1 | 81.55% | 0.8938 | 53 s | 210 s |
 
 Training ran on a 12-core laptop CPU, no GPU. With 31 and 63 leaves, LightGBM used all 1,000 trees without stopping early, so those two settings might improve slightly with more trees. The SVM was insensitive to `C`: all four values were within 0.2 points.
 
@@ -94,14 +94,14 @@ We tested all 8 combinations of HOG cell size {8x8, 4x4} x LBP {on, off} x DCT {
 
 | Setting | Features | LightGBM val acc | SVM val acc | LightGBM train time |
 |---|---|---|---|---|
-| **HOG8 + LBP + DCT** | 526 | **88.49%** | **81.30%** | 71.6 s |
-| HOG8 + DCT | 516 | 87.82% | 78.41% | 66.9 s |
-| HOG8 + LBP | 334 | 81.87% | 76.47% | 37.9 s |
-| HOG8 | 324 | 78.95% | 71.47% | 32.5 s |
-| HOG4 + LBP + DCT | 1,966 | 87.12% | 81.13% | 272.0 s |
-| HOG4 + DCT | 1,956 | 86.35% | 79.14% | 276.4 s |
-| HOG4 + LBP | 1,774 | 80.34% | 76.43% | 252.6 s |
-| HOG4 | 1,764 | 77.26% | 73.20% | 233.2 s |
+| **HOG8 + LBP + DCT** | 526 | **88.49%** | **81.30%** | 72.2 s |
+| HOG8 + DCT | 516 | 87.82% | 78.41% | 68.1 s |
+| HOG8 + LBP | 334 | 81.87% | 76.47% | 37.6 s |
+| HOG8 | 324 | 78.95% | 71.47% | 33.5 s |
+| HOG4 + LBP + DCT | 1,966 | 87.12% | 81.13% | 274.6 s |
+| HOG4 + DCT | 1,956 | 86.35% | 79.14% | 288.1 s |
+| HOG4 + LBP | 1,774 | 80.34% | 76.43% | 248.4 s |
+| HOG4 | 1,764 | 77.26% | 73.20% | 233.0 s |
 
 - **DCT is the most useful feature.** Adding it to HOG raises LightGBM from 78.95% to 87.82% (+8.9 points). Frequency content is the strongest real-vs-fake cue in our feature set.
 - **LBP helps, but less.** It adds +2.9 points on top of HOG alone, and only +0.7 once DCT is already there. Part of the texture information LBP captures seems to overlap with DCT.
@@ -115,13 +115,13 @@ Source: `inference_time_per_image_ms` in `results/<method>__cifake_test.json` (m
 
 | Method | cifake_test accuracy | ROC-AUC | Inference time per image |
 |---|---|---|---|
-| `handcrafted_lgbm` | 90.35% | 0.9686 | 1.57 ms |
-| `handcrafted_svm` | 81.19% | 0.8953 | 1.41 ms |
+| `handcrafted_lgbm` | 90.35% | 0.9686 | 1.44 ms |
+| `handcrafted_svm` | 81.19% | 0.8953 | 1.40 ms |
 | `resnet50_noaug` (Person 1) | 97.31% | 0.9972 | 4.65 ms |
 | `resnet50_aug` (Person 1) | 96.98% | 0.9964 | 4.33 ms |
 
-- Almost all of our inference time is feature extraction: about 1.5 ms per image, single core. The classifiers themselves take only 0.04 ms (LightGBM) and 0.02 ms (SVM) per image (`results/handcrafted_training.json`).
-- The handcrafted models are about 3x faster than ResNet-50, need no GPU, and train in minutes on a laptop CPU. The cost is about 7 points of clean accuracy.
+- Almost all of our inference time is feature extraction: about 1.35 ms per image, single core. The classifiers themselves take only 0.04 ms (LightGBM) and 0.01 ms (SVM) per image (`results/handcrafted_training.json`).
+- The handcrafted models are about 3x faster than ResNet-50, need no GPU, and train in minutes on a laptop CPU. The cost is about 7 points of clean accuracy for LightGBM vs. ResNet-50 (90.35% vs. 97.31% for `resnet50_noaug` and 96.98% for `resnet50_aug`); the linear SVM is about 16 points behind.
 - **Caveat:** the ResNet times were measured by Person 1, possibly on different hardware. Re-time all methods on one machine before drawing a firm speed conclusion.
 
 ## 7. Paper claims vs. our results
@@ -130,7 +130,7 @@ Source: `inference_time_per_image_ms` in `results/<method>__cifake_test.json` (m
 |---|---|---|
 | Handcrafted features + LightGBM reach ROC-AUC 0.9878 and F1 0.9447 on CIFAKE (mixed features) | ROC-AUC 0.9686, F1 0.9033 with only HOG + LBP + DCT | **Partly reproduced.** Close, but below the paper. We use 3 of their 7 feature families and a fixed 0.5 threshold instead of an F1-tuned one. |
 | Fusing feature families beats any single family | Every feature we add improves val accuracy; the full HOG + LBP + DCT combination is best (88.49% vs. 78.95% for HOG alone) | **Reproduced** (within our 3 families) |
-| Handcrafted features are competitive and cheap | 90.35% at 1.57 ms/image on CPU vs. about 97% at about 4.5 ms/image for ResNet-50; robust to JPEG; weak on a new generator | **Partly reproduced.** Cheap and reasonably accurate on CIFAKE, but clearly below a CNN, and LightGBM does not generalise to Midjourney fakes. |
+| Handcrafted features are competitive and cheap | 90.35% at 1.44 ms/image on CPU vs. about 97% at about 4.5 ms/image for ResNet-50; robust to JPEG; weak on a new generator | **Partly reproduced.** Cheap and reasonably accurate on CIFAKE, but clearly below a CNN, and LightGBM does not generalise to Midjourney fakes. |
 
 ## 8. Deviations from the paper (honest notes)
 
