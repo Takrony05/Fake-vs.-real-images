@@ -142,3 +142,4 @@ Because `data/` is gitignored and was not present locally, `data/extra_test/` wa
 
 12. **What are the main limits of this model?**
     First, it only trains on `32x32` CIFAKE images (one diffusion generator family), so it loses accuracy on unseen generators like Midjourney (`60.00%`). Second, it breaks under Gaussian blur (`64.18%` at `sigma=1.0`) without blur augmentation. Third, its `blur_s1.5` accuracy (`70.97%`) slightly rebounds over `blur_s1.0` (`64.18%`) even though ROC-AUC falls (`0.8156 -> 0.8082`), showing threshold sensitivity under heavy blur.
+
