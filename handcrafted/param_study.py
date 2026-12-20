@@ -4,7 +4,7 @@ Full grid: HOG cell size {8, 4} x LBP {on, off} x DCT {on, off} = 8 feature sett
 For each setting we train LightGBM and the linear SVM with fixed hyperparameters
 (the ones chosen in step 3) and score them on splits/val.csv. Test sets are not used.
 
-To keep the study under ~20 minutes on a laptop it trains on a stratified
+To keep the study to about 30 minutes on a laptop it trains on a stratified
 30,000-image subset of the train split (seed 42); use --max-train 0 for all 90,000.
 
 Outputs:
