@@ -4,9 +4,9 @@
 
 **Paper:** Jordan J. Bird and Ahmad Lotfi, *CIFAKE: Image Classification and Explainable Identification of AI-Generated Synthetic Images*, IEEE Access, 2024 (`arXiv:2303.14126`).
 
-**Problem & Dataset:** The paper introduces **CIFAKE**, a balanced binary classification dataset of 120,000 `32x32` RGB images spanning the 10 CIFAR-10 classes (airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck). Half of the images are real CIFAR-10 photographs (`label = 0`), and the other half are synthetic images generated with a latent diffusion model (`label = 1`).
+**Problem & Dataset:** The paper introduces **CIFAKE**, which reportedly contains 120,000 balanced `32x32` RGB images spanning the 10 CIFAR-10 classes (airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck). Half of the images are real CIFAR-10 photographs (`label = 0`), and the other half are reported as synthetic images generated with a latent diffusion model (`label = 1`).
 
-**Method & Main Claim:** Bird & Lotfi train standard Convolutional Neural Networks (CNNs) composed of `Conv2D`, `MaxPooling2D`, `Flatten`, and `Dense` layers to classify real vs. AI-generated images. After tuning across 36 network topologies, their best CNN achieves **92.98% accuracy** (commonly summarized as ~93%) on the CIFAKE test set. They also use Grad-CAM to highlight which regions of the image drive predictions (covered in detail by Person 5 in `report/person5_cifake_explainability.md`).
+**Method & Main Claim:** Bird & Lotfi train standard Convolutional Neural Networks (CNNs) described as using `Conv2D`, `MaxPooling2D`, `Flatten`, and `Dense` layers to classify real vs. AI-generated images. After tuning across a reported 36 network topologies, the paper reports a peak CNN accuracy of about **92.98%** (summarized as ~93% in `AGENTS.md`) on the CIFAKE test set. The paper also reports using Grad-CAM to highlight which regions of the image drive predictions (covered by Person 5 in `report/person5_cifake_explainability.md`).
 
 > **Note:** We did not reproduce the full 36-topology grid search; exact filter counts, optimizer defaults, and epoch budget for the winning topology should be verified directly against the published PDF if needed for the final report.
 
@@ -43,7 +43,7 @@ Hyperparameters:
 - Seed: `42` (Python, NumPy, PyTorch)
 - Hardware: CPU (`torch 2.11.0+cpu`), images preloaded into RAM (`--preload`) to avoid repeated NTFS disk reads.
 
-Before full training, we ran a 5,000-image prototype (1,000 val, 3 epochs) which reached **88.60%** validation accuracy in **12.8 seconds** of training (~4.2 s/epoch). This confirmed the pipeline was fast enough to train on the **full 90,000-image training split** well under the 1-hour guideline.
+Before full training, we ran a 5,000-image prototype (1,000 val, 3 epochs) which reached **88.60%** validation accuracy in **12.8 seconds** of training (~4.2 s/epoch) `[no source file]`. This confirmed the pipeline was fast enough to train on the **full 90,000-image training split** well under the 1-hour guideline.
 
 ---
 
@@ -54,7 +54,7 @@ Full 12-epoch training on all 90,000 images took **1,006.2 seconds (~16.8 minute
 ![CifakeCNN training loss and accuracy curves](../figures/cnn_training.png)
 
 Key observations from `results/cnn_training_history.json`:
-- Validation accuracy crossed the paper's 92.98% mark by **epoch 3** (93.69%).
+- Validation accuracy crossed the paper's reported ~92.98% mark by **epoch 3** (93.69%).
 - Transient validation spikes occurred at epoch 2 (90.19%) and epoch 8 (93.08%) while the learning rate was still relatively high, before smoothing out as the cosine schedule decayed the learning rate below `2e-4` (epochs 9–12: 96.24% -> 96.27% -> 96.46% -> 96.58%).
 
 ---
@@ -93,7 +93,7 @@ On `cifake_test`, errors are almost perfectly symmetric (349 false positives vs.
 
 | Claim (`cifake`, Bird & Lotfi 2024) | Our Result | Verdict | Reason |
 |---|---|---|---|
-| A CNN classifies real vs. latent-diffusion fakes on CIFAKE at ~93% accuracy (92.98% reported). | **96.48%** accuracy (**0.9950** ROC-AUC) on `cifake_test` (`n = 20,000`), at **0.259 ms/image** CPU inference. | **Reproduced** | Our compact 3-block CNN exceeds the reported 92.98% figure by +3.50 percentage points on the same official test set. |
+| A CNN classifies real vs. latent-diffusion fakes on CIFAKE at about 93% accuracy (the paper reports ~92.98%). | **96.48%** accuracy (**0.9950** ROC-AUC) on `cifake_test` (`n = 20,000`), at **0.259 ms/image** CPU inference. | **Reproduced** | Our compact 3-block CNN exceeds the reported ~92.98% figure by +3.50 percentage points on the same official test set. |
 
 ---
 
@@ -101,9 +101,9 @@ On `cifake_test`, errors are almost perfectly symmetric (349 false positives vs.
 
 - **Why our accuracy is higher (96.48% vs. 92.98%):** Our `CifakeCNN` adds `BatchNorm2d` after each convolution, `Dropout(0.5)` in the classifier head, random horizontal flip augmentation, and cosine learning-rate decay in PyTorch. Any one of these regularizers improves generalization and optimization stability on `32x32` images.
 - **Optional MobileNet skipped:** The Day 3 brief lists fine-tuning MobileNet as *optional*. Because this environment is CPU-only (`torch 2.11.0+cpu`), we prioritized delivering a complete, well-validated full 90k `CifakeCNN` run evaluated across all 8 datasets instead of adding a slow optional model.
-- **Windows disk I/O during data loading:** Reading 90,000 small JPEGs from NTFS ran at ~110–135 images/s. Using `--preload` cached the dataset into a compact `uint8` RAM array (~276 MB), making each training epoch take only ~72–99 seconds on CPU.
+- **Windows disk I/O during data loading:** Reading 90,000 small JPEGs from NTFS ran at roughly 110–135 images/s `[no source file]`. Using `--preload` cached the dataset into a compact `uint8` RAM array (`90000 x 32 x 32 x 3` bytes = ~276.48 MB decimal / 263.67 MiB), making each training epoch take 71.42–98.99 seconds on CPU.
 - **Cross-generator generalization:** High in-domain accuracy on CIFAKE does not guarantee strong detection on unseen generators like Midjourney (`60.00%` accuracy at threshold `0.5`, despite `0.8323` ROC-AUC). Note that `extra_test` fakes were downscaled from higher resolution to `32x32` JPEG, which is itself a domain shift relative to natively `32x32` CIFAKE images.
-- **Local dataset regeneration:** `data/` was not present locally, so we downloaded CIFAKE via `kagglehub` and regenerated `data/extra_test/` and `data/distorted/` locally using Person 1's scripts with `--splits-dir` pointed at a temporary scratch folder so the committed `splits/*.csv` files were never modified.
+- **Local dataset regeneration:** `data/` was not present locally, so we downloaded CIFAKE via `kagglehub` and regenerated `data/extra_test/` and `data/distorted/` locally using Person 1's scripts with `--splits-dir` pointed at a temporary scratch folder so the committed `splits/*.csv` files were never modified. Our `extra_test` result depends on that regenerated set being identical to the team's (see `report/person3_handoff.md` for details).
 
 ---
 
@@ -129,3 +129,4 @@ python common/evaluate.py --method cnn --split splits/blur_s1.5.csv --model-path
 # Generate figures
 python cnn/plot_figures.py
 ```
+
