@@ -18,7 +18,7 @@
       8972
     ]
   ],
-  "inference_time_sec": 28.942964100278914,
-  "inference_time_per_image_sec": 0.0014471482050139458,
-  "inference_time_per_image_ms": 1.4471482050139457
+  "inference_time_sec": 29.034940800222103,
+  "inference_time_per_image_sec": 0.001451747040011105,
+  "inference_time_per_image_ms": 1.451747040011105
 }

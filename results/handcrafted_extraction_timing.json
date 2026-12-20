@@ -1,0 +1,71 @@
+{
+  "note": "Feature-extraction timings copied from models/handcrafted_features_meta.json (models/ is gitignored). Run: python handcrafted/extract.py on a 12-core laptop CPU, 12 worker processes.",
+  "blocks": {
+    "hog8_lbp_dct": {
+      "use_hog": true,
+      "use_lbp": true,
+      "use_dct": true,
+      "hog_cell": 8,
+      "hog_orientations": 9,
+      "lbp_points": 8,
+      "lbp_radius": 1,
+      "dct_k": 8
+    },
+    "hog4": {
+      "use_hog": true,
+      "use_lbp": false,
+      "use_dct": false,
+      "hog_cell": 4,
+      "hog_orientations": 9,
+      "lbp_points": 8,
+      "lbp_radius": 1,
+      "dct_k": 8
+    }
+  },
+  "train": {
+    "n": 90000,
+    "n_real": 45000,
+    "n_fake": 45000,
+    "subset": null,
+    "workers": 12,
+    "hog8_lbp_dct": {
+      "shape": [
+        90000,
+        526
+      ],
+      "seconds": 50.74,
+      "ms_per_image_wall": 0.564
+    },
+    "hog4": {
+      "shape": [
+        90000,
+        1764
+      ],
+      "seconds": 52.3,
+      "ms_per_image_wall": 0.581
+    }
+  },
+  "val": {
+    "n": 10000,
+    "n_real": 5000,
+    "n_fake": 5000,
+    "subset": null,
+    "workers": 12,
+    "hog8_lbp_dct": {
+      "shape": [
+        10000,
+        526
+      ],
+      "seconds": 9.45,
+      "ms_per_image_wall": 0.945
+    },
+    "hog4": {
+      "shape": [
+        10000,
+        1764
+      ],
+      "seconds": 10.05,
+      "ms_per_image_wall": 1.005
+    }
+  }
+}

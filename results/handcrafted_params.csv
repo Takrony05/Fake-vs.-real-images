@@ -1,17 +1,17 @@
 setting,hog_cell,lbp,dct,n_features,model,n_train,val_accuracy,val_roc_auc,train_seconds
-HOG8 +LBP +DCT,8,True,True,526,handcrafted_lgbm,30000,0.8849,0.9557,71.6
-HOG8 +LBP +DCT,8,True,True,526,handcrafted_svm,30000,0.813,0.8906,21.5
-HOG8 +LBP,8,True,False,334,handcrafted_lgbm,30000,0.8187,0.9008,37.9
-HOG8 +LBP,8,True,False,334,handcrafted_svm,30000,0.7647,0.8428,13.7
-HOG8 +DCT,8,False,True,516,handcrafted_lgbm,30000,0.8782,0.9484,66.9
-HOG8 +DCT,8,False,True,516,handcrafted_svm,30000,0.7841,0.862,19.2
-HOG8,8,False,False,324,handcrafted_lgbm,30000,0.7895,0.8672,32.5
-HOG8,8,False,False,324,handcrafted_svm,30000,0.7147,0.7847,16.2
-HOG4 +LBP +DCT,4,True,True,1966,handcrafted_lgbm,30000,0.8712,0.9455,272.0
-HOG4 +LBP +DCT,4,True,True,1966,handcrafted_svm,30000,0.8113,0.8893,108.3
-HOG4 +LBP,4,True,False,1774,handcrafted_lgbm,30000,0.8034,0.8842,252.6
-HOG4 +LBP,4,True,False,1774,handcrafted_svm,30000,0.7643,0.8439,116.5
-HOG4 +DCT,4,False,True,1956,handcrafted_lgbm,30000,0.8635,0.9384,276.4
-HOG4 +DCT,4,False,True,1956,handcrafted_svm,30000,0.7914,0.8686,114.5
-HOG4,4,False,False,1764,handcrafted_lgbm,30000,0.7726,0.8555,233.2
-HOG4,4,False,False,1764,handcrafted_svm,30000,0.732,0.8035,132.0
+HOG8 +LBP +DCT,8,True,True,526,handcrafted_lgbm,30000,0.8849,0.9557,72.2
+HOG8 +LBP +DCT,8,True,True,526,handcrafted_svm,30000,0.813,0.8906,21.4
+HOG8 +LBP,8,True,False,334,handcrafted_lgbm,30000,0.8187,0.9008,37.6
+HOG8 +LBP,8,True,False,334,handcrafted_svm,30000,0.7647,0.8428,13.6
+HOG8 +DCT,8,False,True,516,handcrafted_lgbm,30000,0.8782,0.9484,68.1
+HOG8 +DCT,8,False,True,516,handcrafted_svm,30000,0.7841,0.862,19.4
+HOG8,8,False,False,324,handcrafted_lgbm,30000,0.7895,0.8672,33.5
+HOG8,8,False,False,324,handcrafted_svm,30000,0.7147,0.7847,16.1
+HOG4 +LBP +DCT,4,True,True,1966,handcrafted_lgbm,30000,0.8712,0.9455,274.6
+HOG4 +LBP +DCT,4,True,True,1966,handcrafted_svm,30000,0.8113,0.8893,107.5
+HOG4 +LBP,4,True,False,1774,handcrafted_lgbm,30000,0.8034,0.8842,248.4
+HOG4 +LBP,4,True,False,1774,handcrafted_svm,30000,0.7643,0.8439,116.9
+HOG4 +DCT,4,False,True,1956,handcrafted_lgbm,30000,0.8635,0.9384,288.1
+HOG4 +DCT,4,False,True,1956,handcrafted_svm,30000,0.7914,0.8686,114.4
+HOG4,4,False,False,1764,handcrafted_lgbm,30000,0.7726,0.8555,233.0
+HOG4,4,False,False,1764,handcrafted_svm,30000,0.732,0.8035,124.2
