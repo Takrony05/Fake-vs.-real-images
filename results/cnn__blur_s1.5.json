@@ -1,0 +1,24 @@
+{
+  "method": "cnn",
+  "dataset": "blur_s1.5",
+  "split": "splits/blur_s1.5.csv",
+  "num_samples": 20000,
+  "accuracy": 0.7097,
+  "precision": 0.8397602073882048,
+  "recall": 0.5183,
+  "f1": 0.6409844175117487,
+  "roc_auc": 0.80816003,
+  "confusion_matrix": [
+    [
+      9011,
+      989
+    ],
+    [
+      4817,
+      5183
+    ]
+  ],
+  "inference_time_sec": 6.809473700014678,
+  "inference_time_per_image_sec": 0.0003404736850007339,
+  "inference_time_per_image_ms": 0.34047368500073394
+}
