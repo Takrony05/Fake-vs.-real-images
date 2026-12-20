@@ -8,7 +8,7 @@ Size: `2,482,780` bytes (`2.37 MB`) | SHA-256: `5b83ce1347e29469b346f3f441da7a60
 ## 1. Short Message for Person 5 (Grad-CAM & Demo)
 
 > Hi Person 5, the trained CIFAKE CNN weights (`models/cnn.pt`, 2.37 MB, SHA-256 `5b83ce1347e29469b346f3f441da7a6051fab35142124ab6ad36478d175562ef`) are ready.
-> **Download link:** `[Person 3: paste Google Drive link here]`
+> **Download link:** https://drive.google.com/drive/folders/14Ek3d40XoJdabkGbm_M5pCZWUHHTgYHp
 > Save the file to `models/cnn.pt`. It uses the shared interface in `cnn/predict.py` and exposes `net.conv3` (`Conv2d(64, 128, kernel_size=3, padding=1)`) for Grad-CAM:
 >
 > ```python
