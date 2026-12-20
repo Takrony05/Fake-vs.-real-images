@@ -1,0 +1,32 @@
+{
+  "device": "NVIDIA GeForce GTX 1650",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "n_images": 64,
+  "models": {
+    "ViT-B-32": {
+      "fp32": {
+        "batch_size": 32,
+        "images_per_sec": 147.28,
+        "peak_gb": 0.696
+      },
+      "fp16": {
+        "batch_size": 32,
+        "images_per_sec": 34.84,
+        "peak_gb": 0.368
+      }
+    },
+    "ViT-L-14": {
+      "fp32": {
+        "batch_size": 32,
+        "images_per_sec": 8.7,
+        "peak_gb": 2.145
+      },
+      "fp16": {
+        "batch_size": 32,
+        "images_per_sec": 2.08,
+        "peak_gb": 1.096
+      }
+    }
+  }
+}

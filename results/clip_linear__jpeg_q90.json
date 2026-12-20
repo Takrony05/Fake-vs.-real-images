@@ -1,0 +1,24 @@
+{
+  "method": "clip_linear",
+  "dataset": "jpeg_q90",
+  "split": "splits/jpeg_q90.csv",
+  "num_samples": 20000,
+  "accuracy": 0.92965,
+  "precision": 0.9415270784092077,
+  "recall": 0.9162,
+  "f1": 0.9286908925041812,
+  "roc_auc": 0.9817920200000002,
+  "confusion_matrix": [
+    [
+      9431,
+      569
+    ],
+    [
+      838,
+      9162
+    ]
+  ],
+  "inference_time_sec": 145.15616389922798,
+  "inference_time_per_image_sec": 0.007257808194961399,
+  "inference_time_per_image_ms": 7.257808194961399
+}
