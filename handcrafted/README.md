@@ -69,7 +69,7 @@ Set `DATA_DIR` if the data is not in `./data`. Models are saved in `models/` (gi
 
 The trained models are not in git (`models/` is gitignored). Download them into `models/`:
 
-- **Google Drive folder:** _link to be added_
+- **Google Drive folder:** https://drive.google.com/drive/folders/15Qr57BtozORWQoPxQCoDF-jivLAkC5od?usp=sharing
 - `models/handcrafted_lgbm.joblib` (11 MB), the default for `load_model(None)`
 - `models/handcrafted_svm.joblib` (28 KB)
 
