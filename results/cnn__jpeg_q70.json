@@ -1,0 +1,24 @@
+{
+  "method": "cnn",
+  "dataset": "jpeg_q70",
+  "split": "splits/jpeg_q70.csv",
+  "num_samples": 20000,
+  "accuracy": 0.96115,
+  "precision": 0.9450825209921823,
+  "recall": 0.9792,
+  "f1": 0.9618388094887285,
+  "roc_auc": 0.9945307400000001,
+  "confusion_matrix": [
+    [
+      9431,
+      569
+    ],
+    [
+      208,
+      9792
+    ]
+  ],
+  "inference_time_sec": 6.312501599998541,
+  "inference_time_per_image_sec": 0.000315625079999927,
+  "inference_time_per_image_ms": 0.315625079999927
+}
