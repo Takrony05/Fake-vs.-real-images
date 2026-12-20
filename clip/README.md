@@ -37,6 +37,12 @@ pip install open_clip_torch
 
 Uses the existing pinned versions (PyTorch, scikit-learn, pandas, joblib, tqdm). `scikit-learn` provides `joblib` and `LogisticRegression`.
 
+## Saved Models & Cached Embeddings (Google Drive)
+
+Download `clip_linear.joblib`, `clip_knn.joblib`, and `clip_knn_k1.joblib` (plus optional `clip_emb_vit_b32_*` caches) into `models/`:
+- **Google Drive folder:** https://drive.google.com/drive/folders/1SXFX6ZzfEHlPYcsHrNGaStke1Wh4NKaa?usp=sharing
+- Fitted on the full 90,000-image `splits/train.csv` with `ViT-B-32` / `openai` (512-d, fp32); `clip_linear` uses `C=10` and `clip_knn` uses `k=9` (both selected on `splits/val.csv`).
+
 ## Data and cache names
 
 Paths in split CSVs are relative to `DATA_DIR` (env var, default `./data`). Cache files for model tag `<tag>` (`vit_l14` for `ViT-L-14`, `vit_b32` for `ViT-B-32`):
@@ -138,7 +144,7 @@ python clip/failure_analysis.py --method clip_linear --dataset extra_test --k 10
 
 Note: `common/run_all.py` already expects `models/clip_linear.joblib` and `models/clip_knn.joblib` (no changes needed in `common/`). `common/evaluate.py` loads `clip/predict.py` by file path, so the local `clip/` folder does not clash with any installed `clip` package.
 
-Model weights/banks are large (~275 MB for a 90k kNN bank); keep them in Google Drive, not git. The caches under `models/` are gitignored.
+Model weights/banks are large (~172 MB for each 90k kNN bank) and gitignored; download them from the [Google Drive folder](#saved-models--cached-embeddings-google-drive) above into `models/`.
 
 ## Behaviour of the two classifiers
 
