@@ -18,15 +18,27 @@ Accuracy on all datasets from [`results/summary.csv`](results/summary.csv):
 | `random` | 49.54% | 51.00% | 49.54% | 49.54% | 49.54% | 49.54% | 49.54% | 49.54% |
 | `resnet50_noaug` | 97.31% | 62.00% | 97.02% | 97.46% | 95.58% | 83.14% | 52.55% | 51.71% |
 | `resnet50_aug` | 96.98% | 60.00% | 96.72% | 96.91% | 95.26% | 94.51% | 94.42% | 92.94% |
-| `handcrafted_lgbm` | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* |
-| `handcrafted_svm` | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* |
-| `cnn` | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* |
-| `clip_linear` | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* |
-| `clip_knn` | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* | *pending* |
+| `handcrafted_lgbm` | 90.35% | 54.50% | 90.21% | 90.30% | 89.32% | 87.86% | 84.91% | 80.32% |
+| `handcrafted_svm` | 81.19% | 71.00% | 81.31% | 81.44% | 80.52% | 79.61% | 76.31% | 64.37% |
+| `cnn` | 96.48% | 60.00% | 96.36% | 96.11% | 93.81% | 80.72% | 64.18% | 70.97% |
+| `clip_linear` | 93.21% | 70.00% | 92.96% | 92.97% | 90.11% | 89.38% | 77.77% | 69.07% |
+| `clip_knn` | 91.32% | 57.50% | 91.46% | 90.75% | 85.69% | 90.02% | 74.18% | 63.34% |
 
 Full metrics (accuracy, precision, recall, F1, confusion matrix, ROC-AUC, sample count, inference time) are in `results/<method>__<dataset>.json`, with predictions in `results/<method>__<dataset>_preds.csv`. See [`report/claims_vs_results.md`](report/claims_vs_results.md) for the paper-claims comparison and [`report/person1_wang.md`](report/person1_wang.md) for the Wang et al. write-up and robustness discussion.
 
-**Key findings so far (Wang-style ResNet-50):** blur/JPEG augmentation (`resnet50_aug`) preserves accuracy under Gaussian blur (`92.94%` at `σ=1.5` vs `51.71%` for `resnet50_noaug`), while both models stay above `95%` on JPEG down to `Q=50`. Both drop to `60–62%` on `extra_test` (Midjourney downscaled to 32×32) with low fake recall (`23–26%`), so the augmentation did not fully generalize across generators at this resolution.
+**General-photo detector (used by the demo for full-size photos).** The table above only covers 32×32 images, so we also trained our own detector for normal photos: a calibrated RBF SVM on frozen CLIP ViT-B/32 features. It was trained on about 8,500 full-size real photos (COCO 2017 and Wikimedia Commons) and AI images (Stable Diffusion 1.4 / 2.1 / XL, DeepFloyd IF, Midjourney, DALL-E 3), plus 4,000 CIFAKE training images. It is not one of the four reproduced papers, so its scores are listed separately, each with the images it was measured on:
+
+| Method | Held-out full-size photos | `cifake_test` (2,000-image balanced subset) | `extra_test` |
+|---|---:|---:|---:|
+| `general_clip` | 95.15% (1,711 images, ROC-AUC 0.993) | 92.70% | 80.00% |
+
+Accuracy on the held-out full-size photos by source: everyday photos 97.8%, professional photos 93.7%, Midjourney 98.8%, SDXL 98.0%, DALL-E 3 97.5%, DeepFloyd IF 92.0%, SD 1.4 84.0%, SD 2.1 79.0%. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. The model code is not on `main` yet.
+
+**Key findings:**
+- **In-domain (CIFAKE):** the trained CNNs are best. `resnet50_noaug` reaches 97.31%, `resnet50_aug` 96.98% and the small `cnn` 96.48% (above the CIFAKE paper's ~93%). The CLIP linear probe reaches 93.21%, and the handcrafted LightGBM 90.35%.
+- **New generator (`extra_test`, Midjourney at 32×32):** every 32×32 model drops a lot. The best are `handcrafted_svm` (71.00%) and `clip_linear` (70.00%). The ResNets and the CNN fall to 60–62%, mostly by missing the fakes (fake recall 23–26%).
+- **Robustness:** blur/JPEG augmentation (`resnet50_aug`) keeps accuracy under Gaussian blur (92.94% at `σ=1.5`, vs 51.71% for `resnet50_noaug`). Every model without blur augmentation loses 10–46 points at `σ=1.5`. Under JPEG down to `Q=50`, every model stays within about 6 points of its clean accuracy.
+- **Full-size photos:** the 32×32 models are not built for normal photos. The general-photo detector, trained on full-size images from six generators, reaches 95.15% on held-out photos and 80.00% on `extra_test`.
 
 ## Repository Layout
 
@@ -38,11 +50,11 @@ Full metrics (accuracy, precision, recall, F1, confusion matrix, ROC-AUC, sample
 ├── common/                   # shared data prep, split, evaluation, distortions, random baseline (Person 1)
 ├── splits/                   # committed CSVs: train/val/test, extra_test, distorted splits
 ├── wang_resnet/              # Wang-style ResNet-50 train/predict code and README (Person 1)
-├── handcrafted/              # HOG + LBP + DCT features, LightGBM and linear SVM (Person 2, pending)
-├── cnn/                      # Small CNN on CIFAKE (Person 3, pending)
-├── clip/                     # CLIP features, linear probe and k-NN (Person 4, pending)
-├── gradcam/                  # Grad-CAM visualisations (Person 5, pending)
-├── demo/                     # Gradio/Streamlit upload demo (Person 5, pending)
+├── handcrafted/              # HOG + LBP + DCT features, LightGBM and linear SVM (Person 2)
+├── cnn/                      # Small CNN on CIFAKE (Person 3)
+├── clip/                     # CLIP features, linear probe and k-NN (Person 4)
+├── gradcam/                  # Grad-CAM visualisations (Person 5, to be added)
+├── demo/                     # Gradio upload demo (Person 5, to be added)
 ├── results/                  # committed <method>__<dataset>.json and _preds.csv, summary.csv
 ├── figures/                  # committed figures for the report
 ├── report/                   # report sections and claims-vs-results table
@@ -158,20 +170,23 @@ python wang_resnet/train.py --max-train-samples 5000 --max-val-samples 1000 --ep
 
 `--aug` enables Wang et al.'s training augmentation: random Gaussian blur (`p=0.5`, `sigma ~ U[0.1, 2.0]`) and random JPEG compression (`p=0.5`, `quality ~ U[30, 100]`). Augmentation is applied during training only, never at validation/evaluation. Training uses `splits/train.csv` and tunes on `splits/val.csv` only; `splits/test.csv` and `splits/extra_test.csv` are never used for training or model selection. For Google Colab, see `wang_resnet/train_colab.ipynb`; full details are in [`wang_resnet/README.md`](wang_resnet/README.md).
 
-Other method folders (`handcrafted/`, `cnn/`, `clip/`, `gradcam/`, `demo/`) will be added to `main` as their owners deliver them; each folder has a `README.md` with exact train/evaluate commands.
+The other method folders (`handcrafted/`, `cnn/`, `clip/`) each have a `README.md` with the exact train and evaluate commands. `gradcam/`, `demo/` and the general-photo detector will be added to `main` next.
 
 ## Honest Notes on Deviations
 
 - **Wang et al. domain:** the paper trained on ProGAN/LSUN GAN images; we train on CIFAKE (Stable Diffusion v1.4 latent-diffusion fakes) and apply their blur/JPEG augmentation recipe.
 - **Training subset:** `resnet50_noaug` and `resnet50_aug` were trained on 50,000 CIFAKE training images for 2 epochs on CPU (the `AGENTS.md` fallback when a full 100k run exceeds ~1 hour), not the full 90k train split.
 - **Resolution:** CIFAKE images are 32×32, upscaled to 64×64 for ResNet-50 (vs. higher-resolution crops in Wang et al.).
-- **Extra test set:** both real and fake images are 32×32 JPEG; the Midjourney fakes are downscaled from higher-resolution originals whereas CIFAKE fakes were generated natively at 32×32.
+- **Extra test set:** both real and fake images are 32×32 JPEG; both CIFAKE and Midjourney fakes start at higher resolution and are downscaled (CIFAKE's Stable Diffusion 1.4 images were rendered at 512 px and resized to 32 px with bilinear interpolation, paper Section 3.5), but the Midjourney ones come from a different generator and are saved as JPEG.
 - **Dataset policy:** nothing is trained or tuned on `splits/test.csv`, `splits/extra_test.csv`, or the distorted sets.
 
 ## Report and Figures
 
 - [`report/person1_wang.md`](report/person1_wang.md) — Wang et al. review, data/split description, evaluation protocol, robustness/generalization results, deviations.
-- [`report/claims_vs_results.md`](report/claims_vs_results.md) — paper claims vs. our results table (other methods marked Pending).
+- [`report/person2_handcrafted.md`](report/person2_handcrafted.md) — handcrafted features: review, parameter study, speed vs. accuracy.
+- [`report/person3_cifake_cnn.md`](report/person3_cifake_cnn.md) — CIFAKE CNN: architecture, training, accuracy reproduction.
+- [`report/person4_ojha.md`](report/person4_ojha.md) — Ojha et al. (CLIP): method, generalization results, failure cases.
+- [`report/claims_vs_results.md`](report/claims_vs_results.md) — paper claims vs. our results table.
 - `figures/robustness_plot.png` — accuracy vs. JPEG quality and blur strength.
 - `figures/speed_vs_accuracy.png` — inference time per image vs. `cifake_test` accuracy.
-- Remaining report sections, poster, slides, and demo will be added by Persons 2–5.
+- Person 5's report section (Grad-CAM), the poster, slides and demo will be added next.
