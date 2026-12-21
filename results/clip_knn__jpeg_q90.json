@@ -3,22 +3,22 @@
   "dataset": "jpeg_q90",
   "split": "splits/jpeg_q90.csv",
   "num_samples": 20000,
-  "accuracy": 0.9146,
-  "precision": 0.9139376996805112,
-  "recall": 0.9154,
-  "f1": 0.9146682653876899,
-  "roc_auc": 0.968986025,
+  "accuracy": 0.92925,
+  "precision": 0.9135754889681087,
+  "recall": 0.9482,
+  "f1": 0.9305657784974729,
+  "roc_auc": 0.9814073549999999,
   "confusion_matrix": [
     [
-      9138,
-      862
+      9103,
+      897
     ],
     [
-      846,
-      9154
+      518,
+      9482
     ]
   ],
-  "inference_time_sec": 163.3275798051618,
-  "inference_time_per_image_sec": 0.008166378990258091,
-  "inference_time_per_image_ms": 8.16637899025809
+  "inference_time_sec": 322.5734352990985,
+  "inference_time_per_image_sec": 0.016128671764954923,
+  "inference_time_per_image_ms": 16.128671764954923
 }

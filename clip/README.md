@@ -4,10 +4,10 @@ Owner: **Person 4** — Ojha et al., *Towards Universal Fake Image Detectors tha
 
 Frozen CLIP image features + two classifiers trained on CIFAKE:
 
-- `clip_linear`: L2-regularised logistic regression (linear probe) on the frozen features.
-- `clip_knn`: nearest-neighbour comparison (Ojha et al.'s rule: closest REAL vs. closest FAKE training embedding; `k=1`).
+- `clip_linear`: L2-regularised logistic regression (linear probe) on the frozen features, after a train-fitted whitening transform and with deterministic blur/JPEG augmented training views.
+- `clip_knn`: nearest-neighbour comparison on the same cached features (Ojha et al.'s closest-REAL vs. closest-FAKE bank rule, generalised to the mean of the top-`k` similarities per class bank; final card uses `k=13`, `bank_topk`).
 
-Every embedding (cached or live) is produced by `embed.py::embed_pil_images`, so the preprocessing used to build the cache is exactly the preprocessing used by `predict.py` at inference and in the demo.
+Every embedding (cached or live) is produced by `embed.py::embed_pil_images`, so the preprocessing used to build the cache is exactly the preprocessing used by `predict.py` at inference and in the demo. Any train-fitted feature transform is stored inside the joblib model card, so `predict.py` applies it at inference without touching shared code.
 
 ## Files
 
@@ -15,8 +15,10 @@ Every embedding (cached or live) is produced by `embed.py::embed_pil_images`, so
 |---|---|
 | `embed.py` | Shared frozen CLIP encoder + `embed_pil_images` (L2-normalised float32 features). Default `ViT-L-14` / `openai`; `ViT-B-32` fallback. |
 | `clip_utils.py` | Paths, `DATA_DIR` resolution, stratified subsampling (seed 42), cache loading/alignment checks. |
-| `extract_embeddings.py` | Extract + cache embeddings for one split; shard saving + resume for Colab. |
-| `knn.py` | Pure-numpy kNN score (`k=1` paper rule, `k>1` majority vote). |
+| `extract_embeddings.py` | Extract + cache embeddings for one split; shard saving + resume for Colab; optional `--augment {blur,jpeg,mix}` deterministic training views. |
+| `augment.py` | Deterministic per-row blur/JPEG sampler + PIL augmentation used by `extract_embeddings.py`. |
+| `feature_transform.py` | Train-fitted feature transforms (`l2`, `l2_center`, `l2_zscore`, `l2_whiten`) stored inside model cards and applied at inference. |
+| `knn.py` | Pure-numpy kNN score (`bank_topk` mean top-k similarity per class bank; `k=1` is the paper rule; `vote` is an ablation). |
 | `fit_linear.py` | Fit linear probe, tune `C` on `splits/val.csv`, save `models/clip_linear.joblib`. |
 | `fit_knn.py` | Build kNN bank card, save `models/clip_knn.joblib`. |
 | `predict.py` | Shared interface (`load_model`, `predict`, `predict_batch`). Picks linear vs. kNN from the saved model card (`type` field). |
@@ -39,9 +41,14 @@ Uses the existing pinned versions (PyTorch, scikit-learn, pandas, joblib, tqdm).
 
 ## Saved Models & Cached Embeddings (Google Drive)
 
-Download `clip_linear.joblib`, `clip_knn.joblib`, and `clip_knn_k1.joblib` (plus optional `clip_emb_vit_b32_*` caches) into `models/`:
+The model cards are large and gitignored. The team's existing Google Drive folder link is:
 - **Google Drive folder:** https://drive.google.com/drive/folders/1SXFX6ZzfEHlPYcsHrNGaStke1Wh4NKaa?usp=sharing
-- Fitted on the full 90,000-image `splits/train.csv` with `ViT-B-32` / `openai` (512-d, fp32); `clip_linear` uses `C=10` and `clip_knn` uses `k=9` (both selected on `splits/val.csv`).
+
+Do not assume the Drive copy matches this final run unless Person 4 has uploaded/confirmed it. The final cards in this local run were saved to `models/clip_linear.joblib` and `models/clip_knn.joblib` and are gitignored. They can be rebuilt from the cached embeddings in under a minute on CPU with the exact fit commands in §3 (`fit_linear.py` takes ~2 s for 180k rows; `fit_knn.py` builds the 180k-row bank in ~1 min, 346 MB compressed). Configurations:
+- Both classifiers use `ViT-B-32` / `openai` (512-d, fp32) trained on the full 90,000-image `splits/train.csv` plus 90,000 deterministic blur/JPEG augmented views (`train_aug`, `seed=42`), with all hyperparameters selected on `splits/val.csv` only:
+  - `clip_linear`: feature transform `l2_whiten` (eps `1e-3`), augmented-row weight `0.25`, `C=10`.
+  - `clip_knn`: feature transform `l2_whiten` (eps `3e-4`), 180,000-image bank, `score_rule=bank_topk`, `k=13`.
+- The earlier clean-only baseline results are archived in `results/clip_baseline_summary.csv` and `results/clip_baseline_metrics_extended.csv`; the old clean-only `clip_knn_k1.joblib` is only needed for the archived k=1 analysis, not for the report's final figures.
 
 ## Data and cache names
 
@@ -53,7 +60,7 @@ models/clip_emb_<tag>_<name>_paths.csv  path,label in the same row order
 models/clip_emb_<tag>_<name>_meta.json  model, dim, counts, throughput
 ```
 
-`<name>` is `train`, `val`, `test`, `extra_test`, `jpeg_q90`, ..., `blur_s1.5`.
+`<name>` is `train`, `train_aug` (optional deterministic augmented training views), `val`, `test`, `extra_test`, `jpeg_q90`, ..., `blur_s1.5`.
 
 ## Exact commands
 
@@ -86,6 +93,14 @@ for ds in jpeg_q90 jpeg_q70 jpeg_q50 blur_s0.5 blur_s1.0 blur_s1.5; do
 done
 ```
 
+Final run also extracted deterministic blur/JPEG training views for the probe/kNN bank (same 90k rows and labels as `train.csv`; rows 0..44999/45000..89999 sampled from `(seed=42, row_index)`):
+
+```bash
+python clip/extract_embeddings.py --name train_aug --csv splits/train.csv --augment mix --batch-size 128
+```
+
+The augmentation is a 50/50 mix of Gaussian blur radius Uniform[0.4, 1.5] and JPEG quality integer Uniform[40, 90] applied before the frozen encoder; no test split is ever augmented into training.
+
 ### 2. Verify the cache before using it
 
 ```bash
@@ -97,27 +112,33 @@ Must show `aligned=exact` for every full split you use to train/report.
 ### 3. Fit classifiers
 
 ```bash
-# Linear probe, C chosen on val (default Cs 0.01,0.1,1,10) -> models/clip_linear.joblib
-python clip/fit_linear.py --model ViT-L-14
+# Linear probe, C chosen on val (Cs 0.01..100) -> models/clip_linear.joblib (final config below)
+python clip/fit_linear.py --model ViT-B-32 --augment-name train_aug --aug-weight 0.25 \
+    --feature-transform l2_whiten --whiten-eps 0.001 --Cs 0.01,0.1,1,10,100 \
+    --metrics-out results/clip_linear_fit.json
 
-# kNN, k=1 = paper's closest-real vs closest-fake bank rule -> models/clip_knn.joblib
-python clip/fit_knn.py --model ViT-L-14
+# kNN final card: 180k bank (clean + train_aug), whitened features, top-13 per-bank similarity
+python clip/fit_knn.py --model ViT-B-32 --augment-name train_aug \
+    --feature-transform l2_whiten --whiten-eps 0.0003 --k 13 --score-rule bank_topk \
+    --metrics-out results/clip_knn_fit.json
+
+# Baseline paper-rule variants still work (clean cache, no transform):
+python clip/fit_linear.py --model ViT-L-14
+python clip/fit_knn.py --model ViT-L-14 --k 1
 ```
 
 Optional ablations on cached features (no CLIP re-encoding; a few minutes on CPU):
 
 ```bash
-python clip/run_ablations.py --model ViT-L-14
+python clip/run_ablations.py --model ViT-B-32 \
+    --augment-name train_aug --aug-weight 0.25 \
+    --feature-transform l2_whiten --whiten-eps 0.0003 \
+    --ks 1,5,9,13,15 --score-rule bank_topk
 # -> results/clip_knn_k_sweep.csv, results/clip_train_size_sweep.csv,
 #    figures/clip_knn_k_sweep.png, figures/clip_data_size.png
 ```
 
-If the k sweep picks `k > 1` on val, rebuild the final card with that `k` (and note it). Keep a k=1 copy separately if you want the bank-extremes failure figure, which is defined for the paper's k=1 rule:
-
-```bash
-python clip/fit_knn.py --model ViT-L-14 --k <best_k>
-python clip/fit_knn.py --model ViT-L-14 --k 1 --out models/clip_knn_k1.joblib
-```
+For the ablation sweep, `k` and `C` are selected on val only. The checked-in `results/clip_knn_k_sweep.csv`, `results/clip_train_size_sweep.csv`, `figures/clip_knn_k_sweep.png` and `figures/clip_data_size.png` were regenerated with the final setup above (`train_aug` bank, `l2_whiten`, `bank_topk`, `ks 1..15`, val picks `k=13`). The size sweep shares the single whitening eps = 3e-4 and picks `C` per size on val (`C=1` at 1k/5k, `C=10` at 20k, `C=100` at full); therefore its full-size linear row differs by ≤0.3 pp from the final `clip_linear` card (eps=1e-3, C=10). The earlier majority-vote ablation is no longer the default; `--score-rule vote` remains only for reproducing that old clean-only baseline.
 
 ### 4. Evaluate with the shared script
 
@@ -136,29 +157,31 @@ Outputs go to `results/<method>__<dataset>.json` and `results/<method>__<dataset
 ```bash
 python common/run_all.py          # or --skip-existing if results already exist
 python common/plot_results.py
+python clip/verify_cache.py --model ViT-B-32
 python clip/summarize_results.py  # -> results/metrics_extended.csv, figures/clip_real_vs_fake_extra.png
-python clip/failure_analysis.py --method clip_linear --dataset extra_test --k 10 --knn-model models/clip_knn_k1.joblib
+python clip/failure_analysis.py --method clip_linear --dataset extra_test --k 10 --knn-model models/clip_knn.joblib
+python clip/failure_analysis.py --method clip_knn --dataset extra_test --k 10 --no-bank --out figures/clip_failures_knn.png
 # -> figures/clip_failures.png, results/clip_failures_clip_linear_extra_test.csv,
 #    results/clip_fake_bank_scores_extra_test.csv, figures/clip_fake_bank_extremes.png
 ```
 
 Note: `common/run_all.py` already expects `models/clip_linear.joblib` and `models/clip_knn.joblib` (no changes needed in `common/`). `common/evaluate.py` loads `clip/predict.py` by file path, so the local `clip/` folder does not clash with any installed `clip` package.
 
-Model weights/banks are large (~172 MB for each 90k kNN bank) and gitignored; download them from the [Google Drive folder](#saved-models--cached-embeddings-google-drive) above into `models/`.
+Model weights/banks are large (~346 MB compressed for the final 180k kNN bank) and gitignored; download them from the [Google Drive folder](#saved-models--cached-embeddings-google-drive) above into `models/` (or rebuild with the fit commands; classifier fitting takes seconds for the linear probe and under a minute for the 180k kNN bank on CPU).
 
 ## Behaviour of the two classifiers
 
-- **Linear probe** (`clip_linear`): `P(FAKE) = sigmoid(w · f + b)` where `f` is the L2-normalised 768-d feature. `w, b` are fitted with `LogisticRegression(solver="lbfgs")`; `C` is chosen on `splits/val.csv` by validation ROC-AUC (tie-break accuracy). Selected by accuracy and ROC-AUC on val; threshold 0.5.
-- **kNN** (`clip_knn`, `k=1`): for a query feature `q`, compute `sim_fake = max cosine(q, fake train bank)` and `sim_real = max cosine(q, real train bank)`. Score `P(FAKE) = sigmoid(20 * (sim_fake - sim_real))`. Since sigmoid is monotone, threshold 0.5 is exactly Ojha et al.'s rule "fake iff closest fake is closer than closest real". `tau=20` only affects confidence/calibration, not accuracy or ROC-AUC.
-- **kNN k>1 ablation**: majority vote among the `k` nearest training images overall; the probability is the fraction of FAKE neighbours. Odd `k` avoids ties at 0.5.
+- **Linear probe** (`clip_linear`): first apply the train-fitted transform stored in the card (final: `l2_whiten`, eps `1e-3`), then `P(FAKE) = sigmoid(w · f' + b)`; `w, b` are fitted with `LogisticRegression(solver="lbfgs")` on clean embeddings plus augmented views weighted `0.25` relative to clean rows. `C` is chosen on `splits/val.csv` by validation ROC-AUC (tie-break accuracy); threshold 0.5.
+- **kNN** (`clip_knn`): apply the card's feature transform (final: `l2_whiten`, eps `3e-4`) to query and training embeddings. `bank_topk` compares `mean_topk(sim_fake)` with `mean_topk(sim_real)` per class bank; `k=1` is exactly Ojha et al.'s "closest fake closer than closest real" rule. Score `P(FAKE) = sigmoid(tau * (sim_fake_mean - sim_real_mean))` with `tau=20` only affecting confidence, not accuracy/ROC-AUC. Final card: 180,000-image bank (90k clean + 90k augmented), `k=13`.
+- **kNN `vote` ablation**: majority vote among the `k` nearest training images overall; the probability is the fraction of FAKE neighbours (used for the earlier clean-only k-sweep).
 
 ## Deviations from the paper (state these in the report)
 
 1. **Training data:** the paper trains on ProGAN/LSUN (720k images, 256×256); we train on CIFAKE (Stable Diffusion v1.4 fakes vs CIFAR-10 real, 32×32).
 2. **Upscaling:** CLIP needs 224×224, so 32×32 images are upscaled by open_clip's transform. Low-level details may be blurred away.
-3. **No augmentation for the linear probe:** the paper applies blur/JPEG to features/images when training its linear probe; with cached features we only train on clean CIFAKE features.
-4. **`k > 1`:** the paper mentions a voting pool size without spelling out the exact rule; we use majority vote among the k nearest neighbours overall for k>1.
-5. **Model / data size:** note whether ViT-L-14 or ViT-B-32 was finally used, and whether the full 90k train split or a 50k subset was used (per AGENTS.md).
+3. **Augmentation for the linear probe / kNN bank:** the paper applies blur/JPEG before the encoder when training its linear probe. We now do this too via a cached `<model>_train_aug` view (deterministic 50/50 blur radius U[0.4,1.5] / JPEG quality U{40..90}; `--augment mix`); our deviation is that the augmented views are cached once and the final probe weights them at 0.25 per row relative to clean rows (selected on val), whereas the paper likely regenerates augmentation on the fly with equal weight. Final kNN builds its bank from clean + augmented views.
+4. **`k > 1`:** the paper mentions a voting pool size without specifying the general rule. Our final kNN card uses `bank_topk`: mean top-`k` similarity to the REAL bank vs. the FAKE bank (`k=13` selected on val); the earlier ablation used majority vote among the k nearest overall.
+5. **Model / data size:** final run uses ViT-B-32 (4 GB GTX 1650; ViT-L-14 was ~17× slower) and the full 90k train split plus 90k augmented views; see `report/person4_ojha.md` deviations table.
 6. **Metric:** the paper reports average precision and accuracy; `common/evaluate.py` reports ROC-AUC, so `clip/summarize_results.py` derives average precision from the saved prediction CSVs without editing `common/`.
 7. **Extra test set:** `splits/extra_test.csv` has 100 CIFAR-100 real images and 100 Midjourney (diffusion) fake images at 32×32, i.e. diffusion→diffusion, which is easier than the paper's GAN→diffusion test.
 

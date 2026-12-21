@@ -7,6 +7,9 @@ Examples (run from the repo root):
     python clip/extract_embeddings.py --name train      --csv splits/train.csv
     python clip/extract_embeddings.py --name jpeg_q90   --csv splits/jpeg_q90.csv
 
+    # Extra deterministic blur/JPEG training views for the CLIP probe/kNN
+    python clip/extract_embeddings.py --name train_aug --csv splits/train.csv --augment mix
+
 Outputs (model tag defaults to ``vit_l14`` for ViT-L-14):
     models/clip_emb_<tag>_<name>.npy           float32 (N, D), L2-normalised
     models/clip_emb_<tag>_<name>_paths.csv     path,label in the same row order
@@ -31,6 +34,7 @@ import pandas as pd
 from PIL import Image
 from tqdm import tqdm
 
+from augment import AUGMENT_CHOICES, augment_image
 from clip_utils import (
     DEFAULT_MODELS_DIR,
     REPO_ROOT,
@@ -58,6 +62,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--device", default=None, help="cuda / cpu (default: auto).")
     parser.add_argument("--limit", type=int, default=None, help="Stratified subset size for quick benchmarks/prototypes.")
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument(
+        "--augment",
+        choices=AUGMENT_CHOICES,
+        default="none",
+        help="Optional deterministic augmentation before encoding (for probe-training views).",
+    )
     parser.add_argument("--overwrite", action="store_true", help="Re-extract even if a final cache file already exists.")
     parser.add_argument("--keep-shards", action="store_true", help="Do not delete shard files after finalising.")
     return parser.parse_args()
@@ -150,11 +160,15 @@ def main() -> None:
         n_batches_done = 0
         pbar = tqdm(total=n - done, desc=f"embed {args.name}", unit="img")
         for start in range(done, n, args.batch_size):
-            batch_paths = rows["path"].iloc[start : start + args.batch_size].tolist()
+            stop = min(start + args.batch_size, n)
+            batch_paths = rows["path"].iloc[start:stop].tolist()
             images: list[Image.Image] = []
-            for rel_path in batch_paths:
+            for row_index, rel_path in zip(range(start, stop), batch_paths):
                 with Image.open(data_dir / rel_path) as img:
-                    images.append(img.convert("RGB"))
+                    pil = img.convert("RGB")
+                    if args.augment != "none":
+                        pil = augment_image(pil, row_index, kind=args.augment, seed=args.seed)
+                    images.append(pil)
             feats = embed_pil_images(encoder, images)
             if buf_start is None:
                 buf_start = start
@@ -195,6 +209,7 @@ def main() -> None:
         "dtype": "float32",
         "limit": args.limit,
         "seed": args.seed,
+        "augment": args.augment,
         "batch_size": args.batch_size,
         "preprocess": str(encoder["preprocess"]),
         "elapsed_sec": round(elapsed, 2),

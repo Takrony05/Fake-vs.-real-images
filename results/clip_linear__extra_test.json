@@ -3,22 +3,22 @@
   "dataset": "extra_test",
   "split": "splits/extra_test.csv",
   "num_samples": 200,
-  "accuracy": 0.7,
-  "precision": 0.8703703703703703,
-  "recall": 0.47,
-  "f1": 0.6103896103896104,
-  "roc_auc": 0.8182,
+  "accuracy": 0.695,
+  "precision": 0.8823529411764706,
+  "recall": 0.45,
+  "f1": 0.5960264900662252,
+  "roc_auc": 0.8017000000000001,
   "confusion_matrix": [
     [
-      93,
-      7
+      94,
+      6
     ],
     [
-      53,
-      47
+      55,
+      45
     ]
   ],
-  "inference_time_sec": 1.7040358996018767,
-  "inference_time_per_image_sec": 0.008520179498009383,
-  "inference_time_per_image_ms": 8.520179498009384
+  "inference_time_sec": 1.7951354002580047,
+  "inference_time_per_image_sec": 0.008975677001290023,
+  "inference_time_per_image_ms": 8.975677001290023
 }

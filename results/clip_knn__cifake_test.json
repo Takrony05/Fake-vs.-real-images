@@ -3,22 +3,22 @@
   "dataset": "cifake_test",
   "split": "splits/test.csv",
   "num_samples": 20000,
-  "accuracy": 0.91315,
-  "precision": 0.9051681867215848,
-  "recall": 0.923,
-  "f1": 0.9139971282863791,
-  "roc_auc": 0.970126375,
+  "accuracy": 0.92645,
+  "precision": 0.9057178194272667,
+  "recall": 0.952,
+  "f1": 0.9282823850616743,
+  "roc_auc": 0.98134526,
   "confusion_matrix": [
     [
-      9033,
-      967
+      9009,
+      991
     ],
     [
-      770,
-      9230
+      480,
+      9520
     ]
   ],
-  "inference_time_sec": 163.1061551994644,
-  "inference_time_per_image_sec": 0.00815530775997322,
-  "inference_time_per_image_ms": 8.15530775997322
+  "inference_time_sec": 325.93105249805376,
+  "inference_time_per_image_sec": 0.016296552624902687,
+  "inference_time_per_image_ms": 16.296552624902688
 }

@@ -32,6 +32,12 @@ from clip_utils import (
     stratified_subsample_indices,
 )
 from embed import DEFAULT_MODEL_NAME, DEFAULT_PRETRAINED
+from feature_transform import (
+    DEFAULT_WHITEN_EPS,
+    FEATURE_TRANSFORMS,
+    apply_feature_transform,
+    fit_feature_transform,
+)
 from fit_linear import classification_metrics, fit_logistic, linear_probs
 from knn import fit_knn, predict_proba
 
@@ -53,20 +59,23 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--results-dir", default=str(DEFAULT_RESULTS_DIR))
     parser.add_argument("--figures-dir", default=str(DEFAULT_FIGURES_DIR))
     parser.add_argument("--train-name", default="train")
+    parser.add_argument("--augment-name", default=None, help="Optional augmented training cache (e.g. train_aug) row-aligned with train.")
     parser.add_argument("--val-name", default="val")
     parser.add_argument("--ks", default="1,3,5,9")
     parser.add_argument("--sizes", default="1000,5000,20000,full")
-    parser.add_argument("--Cs", default="0.01,0.1,1,10")
+    parser.add_argument("--Cs", default="0.01,0.1,1,10,100")
     parser.add_argument("--tau", type=float, default=20.0)
+    parser.add_argument("--score-rule", choices=["vote", "bank_topk"], default=None)
+    parser.add_argument("--aug-weight", type=float, default=1.0, help="Augmented-row weight for linear probe fits.")
     parser.add_argument("--skip-linear", action="store_true", help="Skip the (slower) linear-probe size sweep.")
     parser.add_argument("--skip-knn", action="store_true")
+    parser.add_argument("--feature-transform", choices=FEATURE_TRANSFORMS, default="l2")
+    parser.add_argument("--whiten-eps", type=float, default=DEFAULT_WHITEN_EPS)
     return parser.parse_args()
 
 
 def load_eval_caches(models_dir: Path, tag: str, train_name: str, val_name: str):
-    """Load train + optional val/test/extra_test embeddings; returns dicts and skipped names."""
-    train_emb, train_rows, _ = load_embeddings(models_dir, tag, train_name)
-    y_train = train_rows["label"].astype(int).to_numpy()
+    """Load val/test/extra_test embeddings; returns dicts and skipped names."""
     eval_emb: dict[str, np.ndarray] = {}
     eval_y: dict[str, np.ndarray] = {}
     skipped: list[str] = []
@@ -82,7 +91,7 @@ def load_eval_caches(models_dir: Path, tag: str, train_name: str, val_name: str)
         eval_y[default_name] = rows["label"].astype(int).to_numpy()
     if "val" not in eval_emb:
         raise FileNotFoundError(f"Cached val embeddings ('{val_name}') are required for model selection.")
-    return train_emb, y_train, eval_emb, eval_y, skipped
+    return eval_emb, eval_y, skipped
 
 
 def score_split(emb: np.ndarray, labels: np.ndarray, prob_fn, prefix: str) -> dict[str, float]:
@@ -167,10 +176,23 @@ def main() -> None:
     figures_dir.mkdir(parents=True, exist_ok=True)
 
     tag = model_tag(args.model)
-    train_emb, y_train, eval_emb, eval_y, skipped = load_eval_caches(models_dir, tag, args.train_name, args.val_name)
+    train_emb, train_rows, _ = load_embeddings(models_dir, tag, args.train_name)
+    y_train = train_rows["label"].astype(int).to_numpy()
+    eval_emb, eval_y, skipped = load_eval_caches(models_dir, tag, args.train_name, args.val_name)
+    aug_emb = None
+    y_aug = None
+    if args.augment_name:
+        aug_emb, aug_rows, _ = load_embeddings(models_dir, tag, args.augment_name)
+        if len(aug_rows) != len(train_rows) or not (
+            aug_rows["path"].astype(str).tolist() == train_rows["path"].astype(str).tolist()
+            and aug_rows["label"].astype(int).tolist() == train_rows["label"].astype(int).tolist()
+        ):
+            raise ValueError(f"Augmented cache '{args.augment_name}' is not row-aligned with '{args.train_name}'")
+        y_aug = aug_rows["label"].astype(int).to_numpy()
     print(
-        f"Ablations | model={args.model}/{args.pretrained} tag={tag} | train={len(y_train)} | "
-        f"eval splits={list(eval_emb)} | skipped={skipped}"
+        f"Ablations | model={args.model}/{args.pretrained} tag={tag} | train={len(y_train)} clean"
+        + (f" + {len(y_aug)} augmented" if y_aug is not None else "")
+        + f" | transform={args.feature_transform} | eval splits={list(eval_emb)} | skipped={skipped}"
     )
 
     ks = [int(k) for k in str(args.ks).split(",") if k.strip()]
@@ -181,9 +203,21 @@ def main() -> None:
     recommended_k = ks[0]
     if not args.skip_knn:
         rows_k: list[dict[str, object]] = []
+        ft_full = fit_feature_transform(train_emb, args.feature_transform, args.whiten_eps)
+        x_knn_full = train_emb if aug_emb is None else np.concatenate([train_emb, aug_emb], axis=0)
+        y_knn_full = y_train if y_aug is None else np.concatenate([y_train, y_aug], axis=0)
         for k in ks:
-            model = fit_knn(train_emb, y_train, k=k, tau=args.tau)
-            rec: dict[str, object] = {"k": k}
+            model = fit_knn(
+                x_knn_full,
+                y_knn_full,
+                k=k,
+                tau=args.tau,
+                feature_transform=ft_full,
+                score_rule=args.score_rule,
+            )
+            rec: dict[str, object] = {"k": k, "rule": model.get("score_rule")}
+            if y_aug is not None:
+                rec["n_train_total"] = int(len(y_knn_full))
             for split in eval_emb:
                 rec.update(score_split(eval_emb[split], eval_y[split], lambda e, m=model: predict_proba(m, e), split))
             rows_k.append(rec)
@@ -209,34 +243,66 @@ def main() -> None:
         keep = stratified_subsample_indices(y_train, size, seed=42)
         n_used = int(len(keep))
         label = "full" if size is None else str(n_used)
-        print(f"Train size {label} ({n_used} images)")
+        print(f"Train size {label} ({n_used} clean images" + (f" + {n_used} augmented" if aug_emb is not None else "") + ")")
+        clean_sub = train_emb[keep]
+        y_clean_sub = y_train[keep]
+        ft_sub = fit_feature_transform(clean_sub, args.feature_transform, args.whiten_eps)
+        if aug_emb is not None:
+            x_train_sub = np.concatenate([clean_sub, aug_emb[keep]], axis=0)
+            y_train_sub = np.concatenate([y_clean_sub, y_aug[keep]], axis=0)
+        else:
+            x_train_sub, y_train_sub = clean_sub, y_clean_sub
 
         if not args.skip_knn:
-            model = fit_knn(train_emb[keep], y_train[keep], k=recommended_k, tau=args.tau)
-            rec: dict[str, object] = {"classifier": f"clip_knn(k={recommended_k})", "n_train": n_used, "k": recommended_k}
+            model = fit_knn(
+                x_train_sub,
+                y_train_sub,
+                k=recommended_k,
+                tau=args.tau,
+                feature_transform=ft_sub,
+                score_rule=args.score_rule,
+            )
+            rec: dict[str, object] = {
+                "classifier": f"clip_knn(k={recommended_k})",
+                "n_train": n_used,
+                "n_train_total": int(len(y_train_sub)),
+                "k": recommended_k,
+            }
             for split in eval_emb:
                 rec.update(score_split(eval_emb[split], eval_y[split], lambda e, m=model: predict_proba(m, e), split))
             rows_size.append(rec)
             print(f"  knn(k={recommended_k}): val_acc={rec['val_accuracy']:.4f}")
 
+        x_train_t = apply_feature_transform({"feature_transform": ft_sub}, x_train_sub)
+        eval_t = {split: apply_feature_transform({"feature_transform": ft_sub}, emb) for split, emb in eval_emb.items()}
         best_C = None
         best_key = None
         best_coef = None
         best_intercept = None
+        weight_sub = None
+        if aug_emb is not None and float(args.aug_weight) != 1.0:
+            weight_sub = np.concatenate(
+                [
+                    np.ones(len(y_clean_sub), dtype=np.float32),
+                    np.full(len(y_train_sub) - len(y_clean_sub), float(args.aug_weight), dtype=np.float32),
+                ]
+            )
         for C in cs:
-            coef, intercept, _ = fit_logistic(train_emb[keep], y_train[keep], C=C, seed=42)
+            coef, intercept, _ = fit_logistic(
+                x_train_t, y_train_sub, C=C, seed=42, sample_weight=weight_sub
+            )
             val_metrics = classification_metrics(
-                eval_y["val"], linear_probs(eval_emb["val"], coef, intercept)
+                eval_y["val"], linear_probs(eval_t["val"], coef, intercept)
             )
             key = (val_metrics["roc_auc"], val_metrics["accuracy"])
             if best_key is None or key > best_key:
                 best_key, best_C, best_coef, best_intercept = key, C, coef, intercept
         assert best_coef is not None and best_intercept is not None
-        rec = {"classifier": "clip_linear", "n_train": n_used, "C": best_C}
+        rec = {"classifier": "clip_linear", "n_train": n_used, "n_train_total": int(len(y_train_sub)), "C": best_C}
         for split in eval_emb:
             rec.update(
                 score_split(
-                    eval_emb[split],
+                    eval_t[split],
                     eval_y[split],
                     lambda e, c=best_coef, b=best_intercept: linear_probs(e, c, b),
                     split,

@@ -28,6 +28,7 @@ import joblib
 
 from clip_utils import REPO_ROOT
 from embed import DEFAULT_MODEL_NAME, DEFAULT_PRETRAINED, embed_pil_images, get_encoder
+from feature_transform import apply_feature_transform
 from knn import predict_proba as knn_predict_proba
 from knn import sigmoid
 
@@ -78,8 +79,9 @@ def predict_batch(model: dict[str, Any], images: list[Image.Image]) -> np.ndarra
     clf: dict[str, Any] = model["classifier"]
 
     if clf["type"] == "linear":
+        feats_t = apply_feature_transform(clf, feats)
         coef = np.asarray(clf["coef"], dtype=np.float32).reshape(-1)
-        logits = feats @ coef + np.float32(clf["intercept"])
+        logits = feats_t @ coef + np.float32(clf["intercept"])
         return sigmoid(logits.astype(np.float64))
     if clf["type"] == "knn":
         return knn_predict_proba(clf, feats)

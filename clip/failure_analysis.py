@@ -31,6 +31,7 @@ from clip_utils import (
     load_embeddings,
     resolve_data_dir,
 )
+from feature_transform import apply_feature_transform
 
 DEFAULT_RESULTS_DIR = REPO_ROOT / "results"
 DEFAULT_FIGURES_DIR = REPO_ROOT / "figures"
@@ -175,9 +176,14 @@ def bank_extremes_analysis(
         print(f"[warn] kNN model not found at {knn_model_path}; skipping bank analysis.")
         return
     card = joblib.load(knn_model_path)
-    if card.get("type") != "knn" or int(card.get("k", 1)) != 1:
-        print(f"[warn] {knn_model_path} is not a k=1 kNN card; skipping bank analysis.")
+    if card.get("type") != "knn":
+        print(f"[warn] {knn_model_path} is not a kNN card; skipping bank analysis.")
         return
+    rule = str(card.get("score_rule", "bank_topk" if int(card.get("k", 1)) == 1 else "vote"))
+    if rule not in {"bank_topk", "nearest_bank"} or "real_bank" not in card or "fake_bank" not in card:
+        print(f"[warn] {knn_model_path} has no separate class banks (rule={rule!r}); skipping bank analysis.")
+        return
+    kk = int(card.get("k", 1))
     tag = card["model_tag"]
     cache_name = DATASET_CACHE_NAME.get(dataset, dataset)
     try:
@@ -187,16 +193,22 @@ def bank_extremes_analysis(
         return
 
     emb = np.asarray(emb, dtype=np.float32)
-    emb = emb / np.maximum(np.linalg.norm(emb, axis=1, keepdims=True), 1e-12)
+    transformed = apply_feature_transform(card, emb)
     real_bank = np.asarray(card["real_bank"], dtype=np.float32)
     fake_bank = np.asarray(card["fake_bank"], dtype=np.float32)
 
-    sim_real = np.empty(len(emb), dtype=np.float32)
-    sim_fake = np.empty(len(emb), dtype=np.float32)
-    for s in range(0, len(emb), 1024):
-        q = emb[s : s + 1024]
-        sim_real[s : s + 1024] = (q @ real_bank.T).max(axis=1)
-        sim_fake[s : s + 1024] = (q @ fake_bank.T).max(axis=1)
+    sim_real = np.empty(len(transformed), dtype=np.float32)
+    sim_fake = np.empty(len(transformed), dtype=np.float32)
+    for s in range(0, len(transformed), 1024):
+        q = transformed[s : s + 1024]
+        sims_real = q @ real_bank.T
+        sims_fake = q @ fake_bank.T
+        if kk == 1:
+            sim_real[s : s + 1024] = sims_real.max(axis=1)
+            sim_fake[s : s + 1024] = sims_fake.max(axis=1)
+        else:
+            sim_real[s : s + 1024] = np.partition(sims_real, sims_real.shape[1] - kk, axis=1)[:, -kk:].mean(axis=1)
+            sim_fake[s : s + 1024] = np.partition(sims_fake, sims_fake.shape[1] - kk, axis=1)[:, -kk:].mean(axis=1)
     df = rows.copy()
     df["sim_real"] = sim_real
     df["sim_fake"] = sim_fake

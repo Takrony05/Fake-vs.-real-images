@@ -2,7 +2,9 @@
 
 Run this before fitting any classifier or reporting numbers. It checks that the
 cached `path,label` rows match `splits/<name>.csv` exactly (same order, same
-labels), so embeddings can never be silently misaligned with labels.
+labels), so embeddings can never be silently misaligned with labels. The
+optional deterministic `train_aug` cache (same rows as `train.csv`) is checked
+the same way when present.
 
 Example:
     python clip/verify_cache.py --model ViT-L-14
@@ -20,6 +22,7 @@ from clip_utils import DEFAULT_MODELS_DIR, DEFAULT_SPLITS_DIR, embedding_paths, 
 
 CACHE_TO_SPLIT = {
     "train": "train.csv",
+    "train_aug": "train.csv",
     "val": "val.csv",
     "test": "test.csv",
     "extra_test": "extra_test.csv",

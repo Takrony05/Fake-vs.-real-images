@@ -3,22 +3,22 @@
   "dataset": "blur_s1.5",
   "split": "splits/blur_s1.5.csv",
   "num_samples": 20000,
-  "accuracy": 0.69075,
-  "precision": 0.8713256764648628,
-  "recall": 0.4476,
-  "f1": 0.5913985598203079,
-  "roc_auc": 0.8272632050000001,
+  "accuracy": 0.8158,
+  "precision": 0.8388412017167381,
+  "recall": 0.7818,
+  "f1": 0.8093167701863354,
+  "roc_auc": 0.895458115,
   "confusion_matrix": [
     [
-      9339,
-      661
+      8498,
+      1502
     ],
     [
-      5524,
-      4476
+      2182,
+      7818
     ]
   ],
-  "inference_time_sec": 146.67564939940348,
-  "inference_time_per_image_sec": 0.007333782469970174,
-  "inference_time_per_image_ms": 7.333782469970174
+  "inference_time_sec": 295.3140514004044,
+  "inference_time_per_image_sec": 0.01476570257002022,
+  "inference_time_per_image_ms": 14.76570257002022
 }

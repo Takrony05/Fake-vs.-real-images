@@ -1,0 +1,52 @@
+{
+  "out": "models\\clip_linear.joblib",
+  "n_train": 180000,
+  "sweep": [
+    {
+      "C": 0.01,
+      "n_iter": 8,
+      "fit_sec": 0.59,
+      "val_accuracy": 0.9116,
+      "val_roc_auc": 0.97078208,
+      "val_average_precision": 0.9714328661063726
+    },
+    {
+      "C": 0.1,
+      "n_iter": 12,
+      "fit_sec": 0.77,
+      "val_accuracy": 0.9237,
+      "val_roc_auc": 0.9783732400000003,
+      "val_average_precision": 0.9789425915156484
+    },
+    {
+      "C": 1.0,
+      "n_iter": 18,
+      "fit_sec": 1.16,
+      "val_accuracy": 0.9297,
+      "val_roc_auc": 0.98096136,
+      "val_average_precision": 0.981516395113553
+    },
+    {
+      "C": 10.0,
+      "n_iter": 22,
+      "fit_sec": 1.37,
+      "val_accuracy": 0.9317,
+      "val_roc_auc": 0.9817224800000001,
+      "val_average_precision": 0.9822576979694547
+    },
+    {
+      "C": 100.0,
+      "n_iter": 22,
+      "fit_sec": 1.37,
+      "val_accuracy": 0.9307,
+      "val_roc_auc": 0.98169644,
+      "val_average_precision": 0.9822380591356126
+    }
+  ],
+  "val_metrics": {
+    "accuracy": 0.9317,
+    "roc_auc": 0.9817224800000001,
+    "average_precision": 0.9822576979694547
+  },
+  "C": 10.0
+}

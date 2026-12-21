@@ -1,0 +1,20 @@
+{
+  "name": "train_aug",
+  "csv": "D:\\uni\\Fake-vs.-real-images\\splits\\train.csv",
+  "model_name": "ViT-B-32",
+  "pretrained": "openai",
+  "model_tag": "vit_b32",
+  "embed_dim": 512,
+  "n": 90000,
+  "feature_norm": "l2",
+  "dtype": "float32",
+  "limit": null,
+  "seed": 42,
+  "augment": "mix",
+  "batch_size": 128,
+  "preprocess": "Compose(\n    Resize(size=224, interpolation=bicubic, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    MaybeConvertMode()\n    MaybeToTensor()\n    Normalize(mean=(0.48145466, 0.4578275, 0.40821073), std=(0.26862954, 0.26130258, 0.27577711))\n)",
+  "elapsed_sec": 1231.57,
+  "processed_this_run": 90000,
+  "images_per_sec": 73.08,
+  "created_utc": "2026-12-21T13:19:16+00:00"
+}

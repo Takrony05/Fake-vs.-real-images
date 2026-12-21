@@ -1,0 +1,13 @@
+{
+  "out": "models\\clip_knn.joblib",
+  "k": 13,
+  "score_rule": "bank_topk",
+  "tau": 20.0,
+  "n_train": 180000,
+  "val_metrics": {
+    "accuracy": 0.9246,
+    "roc_auc": 0.9789645600000001,
+    "average_precision": 0.9797445688789271
+  },
+  "scoring_sec_on_val": 12.98
+}
