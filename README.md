@@ -26,19 +26,19 @@ Accuracy on all datasets from [`results/summary.csv`](results/summary.csv):
 
 Full metrics (accuracy, precision, recall, F1, confusion matrix, ROC-AUC, sample count, inference time) are in `results/<method>__<dataset>.json`, with predictions in `results/<method>__<dataset>_preds.csv`. See [`report/claims_vs_results.md`](report/claims_vs_results.md) for the paper-claims comparison and [`report/person1_wang.md`](report/person1_wang.md) for the Wang et al. write-up and robustness discussion.
 
-**General-photo detector (used by the demo for full-size photos).** The table above only covers 32×32 images, so we also trained our own detector for normal photos: a calibrated RBF SVM on frozen CLIP ViT-B/32 features. It was trained on about 8,500 full-size real photos (COCO 2017 and Wikimedia Commons) and AI images (Stable Diffusion 1.4 / 2.1 / XL, DeepFloyd IF, Midjourney, DALL-E 3), plus 4,000 CIFAKE training images. It is not one of the four reproduced papers, so its scores are listed separately, each with the images it was measured on:
+**General-photo detector (used by the demo for full-size photos).** The table above only covers 32×32 images, so we also trained our own detector for normal photos: a calibrated RBF SVM on frozen CLIP ViT-B/32 features. It was trained on about 10,300 full-size images: real photos (COCO 2017 and professional photos from Wikimedia Commons) and AI images (Stable Diffusion 1.4 / 2.1 / XL, DeepFloyd IF, Midjourney, DALL-E 3), plus 4,000 CIFAKE training images. It is not one of the four reproduced papers, so its scores are listed separately, each with the images it was measured on:
 
 | Method | Held-out full-size photos | `cifake_test` (2,000-image balanced subset) | `extra_test` |
 |---|---:|---:|---:|
-| `general_clip` | 95.15% (1,711 images, ROC-AUC 0.993) | 92.70% | 80.00% |
+| `general_clip` | 96.09% (2,585 images, ROC-AUC 0.994) | 92.85% | 79.50% |
 
-Accuracy on the held-out full-size photos by source: everyday photos 97.8%, professional photos 93.7%, Midjourney 98.8%, SDXL 98.0%, DALL-E 3 97.5%, DeepFloyd IF 92.0%, SD 1.4 84.0%, SD 2.1 79.0%. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. The model code is not on `main` yet.
+Accuracy on the held-out full-size photos by source: everyday photos 97.9%, professional photos 96.3%, Midjourney 99.5%, DALL-E 3 98.6%, SDXL 96.7%, DeepFloyd IF 95.6%, SD 1.4 90.0%, SD 2.1 86.1%. A second training round with about 2,500 more professional photos and 2,600 more AI images raised accuracy on the same held-out photos from 94.0% to 96.1%, and cut missed AI images from 100 to 61. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. The model code is not on `main` yet.
 
 **Key findings:**
 - **In-domain (CIFAKE):** the trained CNNs are best. `resnet50_noaug` reaches 97.31%, `resnet50_aug` 96.98% and the small `cnn` 96.48% (above the CIFAKE paper's ~93%). The CLIP linear probe reaches 93.21%, and the handcrafted LightGBM 90.35%.
 - **New generator (`extra_test`, Midjourney at 32×32):** every 32×32 model drops a lot. The best are `handcrafted_svm` (71.00%) and `clip_linear` (70.00%). The ResNets and the CNN fall to 60–62%, mostly by missing the fakes (fake recall 23–26%).
 - **Robustness:** blur/JPEG augmentation (`resnet50_aug`) keeps accuracy under Gaussian blur (92.94% at `σ=1.5`, vs 51.71% for `resnet50_noaug`). Every model without blur augmentation loses 10–46 points at `σ=1.5`. Under JPEG down to `Q=50`, every model stays within about 6 points of its clean accuracy.
-- **Full-size photos:** the 32×32 models are not built for normal photos. The general-photo detector, trained on full-size images from six generators, reaches 95.15% on held-out photos and 80.00% on `extra_test`.
+- **Full-size photos:** the 32×32 models are not built for normal photos. The general-photo detector, trained on full-size images from six generators, reaches 96.09% on held-out photos and 79.50% on `extra_test`.
 
 ## Repository Layout
 
