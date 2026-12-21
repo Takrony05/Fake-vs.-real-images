@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Person 4 Discussion Guide — Frozen CLIP Features for Fake Image Detection</title>
+<style>
+  @page { size: A4; margin: 13mm 13mm 14mm 13mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #17212b;
+    font-size: 8.85pt;
+    line-height: 1.33;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sheet {
+    page-break-after: always;
+    break-after: page;
+    min-height: 268mm;
+    position: relative;
+    padding-bottom: 7mm;
+  }
+  .sheet:last-child { page-break-after: auto; break-after: auto; }
+  .footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.4pt;
+    color: #6b7a8c;
+    border-top: 0.6px solid #d8e0e8;
+    padding-top: 2mm;
+  }
+  h1, h2, h3, h4 { margin: 0; color: #102a43; line-height: 1.16; }
+  h1 { font-size: 25pt; letter-spacing: -0.3px; }
+  h2 { font-size: 15.4pt; margin-bottom: 2.4mm; padding-bottom: 1.5mm; border-bottom: 2px solid #0f766e; }
+  h3 { font-size: 10.5pt; margin: 2.4mm 0 1.2mm; color: #0b4f4a; }
+  h4 { font-size: 9.3pt; margin: 1.8mm 0 0.8mm; color: #243b53; }
+  p { margin: 0 0 1.6mm; }
+  ul, ol { margin: 0 0 1.6mm 4.4mm; padding: 0; }
+  li { margin-bottom: 0.65mm; }
+  code, .mono {
+    font-family: Consolas, "Cascadia Mono", Menlo, monospace;
+    font-size: 0.88em;
+    background: #eef3f7;
+    padding: 0.2mm 1mm;
+    border-radius: 2px;
+    color: #12324a;
+  }
+  .cover {
+    background: linear-gradient(145deg, #0d2b3e 0%, #10485a 55%, #0f766e 100%);
+    color: white;
+    border-radius: 5mm;
+    padding: 15mm 14mm 13mm;
+    min-height: 258mm;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover h1 { color: #fff; font-size: 31pt; max-width: 150mm; margin-top: 9mm; }
+  .cover h2 { color: #b7f0e5; border: none; font-size: 13.5pt; font-weight: 500; margin: 3mm 0 0; padding: 0; }
+  .cover .eyebrow { text-transform: uppercase; letter-spacing: 1.6px; font-size: 8.5pt; color: #90e2d3; font-weight: 700; }
+  .cover .meta { margin-top: 4mm; color: #d6f2ed; font-size: 9pt; }
+  .cover .rule { width: 36mm; height: 1.6mm; background: #f6b44c; border-radius: 1mm; margin: 6mm 0; }
+  .cover .lead { font-size: 11.3pt; line-height: 1.45; max-width: 160mm; color: #e8f7f4; }
+  .glass {
+    background: rgba(255,255,255,0.10);
+    border: 0.8px solid rgba(255,255,255,0.28);
+    border-radius: 3.5mm;
+    padding: 5mm 5.5mm;
+    margin-top: 6mm;
+  }
+  .glass h3 { color: #fff; margin: 0 0 2mm; font-size: 10.5pt; }
+  .glass p, .glass li { color: #ecfbf8; margin-bottom: 1.4mm; }
+  .glass code { background: rgba(255,255,255,0.16); color: #fff; }
+  .metric-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.6mm; margin-top: 5mm; }
+  .metric {
+    background: rgba(255,255,255,0.12);
+    border: 0.8px solid rgba(255,255,255,0.24);
+    border-radius: 2.8mm;
+    padding: 3.2mm 3mm;
+  }
+  .metric .big { font-size: 17pt; font-weight: 700; color: #fff; line-height: 1.05; }
+  .metric .small { font-size: 7.6pt; color: #c9efe8; margin-top: 1.3mm; line-height: 1.25; }
+  .cover .cover-footer {
+    position: absolute; bottom: 9mm; left: 14mm; right: 14mm;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 0.8px solid rgba(255,255,255,0.25);
+    padding-top: 3mm; font-size: 7.6pt; color: #c9efe8;
+  }
+  .kicker { display: inline-block; background: #e3f4f1; color: #0f5f58; font-weight: 700; font-size: 7.8pt; letter-spacing: 0.7px; text-transform: uppercase; border-radius: 1.4mm; padding: 1.1mm 2.2mm; margin-bottom: 2mm; }
+  .card { background: #f6f9fb; border: 0.8px solid #dbe5ed; border-radius: 2.8mm; padding: 3.1mm 3.5mm; margin: 0 0 2.4mm; }
+  .card.accent { background: #f0faf8; border-color: #b9e3da; }
+  .card.warn { background: #fff8ec; border-color: #f2d3a1; }
+  .card.hero { background: #102a43; color: #eef6fb; border-color: #102a43; }
+  .card.hero h3, .card.hero h4 { color: #fff; }
+  .card.hero code { background: rgba(255,255,255,0.14); color: #fff; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; align-items: start; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; align-items: start; }
+  .col-60 { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 5mm; align-items: start; }
+  .col-40 { display: grid; grid-template-columns: 0.95fr 1.25fr; gap: 5mm; align-items: start; }
+  table { width: 100%; border-collapse: collapse; margin: 1.6mm 0 2.4mm; font-size: 7.8pt; }
+  th, td { border-bottom: 0.6px solid #d5dfe8; padding: 1.2mm 1.5mm; text-align: left; vertical-align: top; }
+  th { background: #eaf2f7; color: #102a43; font-weight: 700; border-bottom: 1px solid #a9bccd; }
+  tr.highlight td { background: #f0faf8; font-weight: 600; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .small-table { font-size: 7.35pt; }
+  .small-table th, .small-table td { padding: 1.0mm 1.3mm; }
+  .caption { font-size: 7.2pt; color: #5e6f80; margin: -1.2mm 0 2.2mm; line-height: 1.27; }
+  .figure { margin: 1.2mm 0 1.2mm; text-align: center; }
+  .figure img { max-width: 100%; border: 0.6px solid #d3dee8; border-radius: 2mm; background: #fff; }
+  .figure.narrow img { width: 78%; }
+  .figure.half img { width: 100%; }
+  .pill { display: inline-block; border-radius: 5mm; padding: 0.8mm 2.2mm; font-size: 7.4pt; font-weight: 700; }
+  .pill.good { background: #dff4ef; color: #0d665d; }
+  .pill.mid { background: #fdf0d8; color: #8a4b08; }
+  .pill.bad { background: #fde3e1; color: #9b2c26; }
+  .flow { display: flex; align-items: stretch; gap: 1.6mm; margin: 2.2mm 0 2.8mm; }
+  .flow .box { flex: 1; background: #fff; border: 1px solid #b8cedf; border-radius: 2.2mm; padding: 1.7mm 1.6mm; font-size: 7.0pt; line-height: 1.2; text-align: center; display: flex; flex-direction: column; justify-content: center; }
+  .flow .box strong { display: block; color: #102a43; font-size: 8.1pt; margin-bottom: 0.8mm; }
+  .flow .box.teal { background: #eaf8f5; border-color: #79c9bb; }
+  .flow .box.navy { background: #102a43; border-color: #102a43; color: #e8f4fa; }
+  .flow .box.navy strong { color: #fff; }
+  .flow .box.amber { background: #fff5e4; border-color: #eac17e; }
+  .flow .arrow { align-self: center; color: #0f766e; font-size: 15pt; font-weight: 700; flex: 0 0 auto; }
+  .formula { background: #f4f8fb; border-left: 2.2mm solid #0f766e; padding: 1.9mm 2.8mm; margin: 1.6mm 0; font-size: 8.4pt; border-radius: 1.2mm; }
+  .formula strong { color: #0b4f4a; }
+  pre.code { background: #0e2233; color: #dcebf5; font-family: Consolas, "Cascadia Mono", Menlo, monospace; font-size: 6.9pt; line-height: 1.36; padding: 2.4mm 3.0mm; border-radius: 2.3mm; overflow: hidden; margin: 1.0mm 0 1.6mm; white-space: pre-wrap; }
+  pre.code .cm { color: #7fb6a9; }
+  pre.code .kw { color: #f4c56a; }
+  .code-title { font-size: 7.4pt; font-weight: 700; color: #0b4f4a; margin: 1.0mm 0 0.3mm; letter-spacing: 0.2px; }
+  .q { margin: 0 0 1.6mm; }
+  .q .qq { font-weight: 700; color: #102a43; }
+  .q .aa { color: #334e68; margin-top: 0.5mm; }
+  .tick { color: #0f766e; font-weight: 700; }
+  .x { color: #b42318; font-weight: 700; }
+  .file-tree { font-family: Consolas, "Cascadia Mono", Menlo, monospace; font-size: 7.25pt; line-height: 1.45; background: #f3f7fa; border: 0.7px solid #d6e1ea; border-radius: 2.2mm; padding: 2.6mm 3.2mm; white-space: pre; }
+  .file-tree .dim { color: #6b7a8c; }
+  .legend { display: flex; gap: 4mm; flex-wrap: wrap; font-size: 7.8pt; color: #526678; margin: 1mm 0 2mm; }
+  .legend span { display: inline-flex; align-items: center; gap: 1.2mm; }
+  .dot { width: 2.2mm; height: 2.2mm; border-radius: 50%; display: inline-block; }
+  .num-big { font-size: 17pt; font-weight: 700; color: #0f766e; line-height: 1; }
+  .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin: 2mm 0 3mm; }
+  .stat { background: #f4f9fb; border: 0.7px solid #d8e4ed; border-radius: 2.3mm; padding: 2.8mm 3mm; }
+  .stat .label { font-size: 7.4pt; color: #5a6e80; margin-top: 1mm; line-height: 1.25; }
+  .glossary dt { font-weight: 700; color: #102a43; margin-top: 1.1mm; }
+  .glossary dd { margin: 0.3mm 0 0 0; color: #334e68; }
+  .tight p { margin-bottom: 1.4mm; }
+  .no-break { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<!-- ============================== PAGE 1: COVER ============================== -->
+<div class="sheet">
+  <div class="cover">
+    <div class="eyebrow">CSE 429 · Person 4 · Paper: Ojha et al., CVPR 2023</div>
+    <h1>Detecting AI-generated images with frozen CLIP features</h1>
+    <h2>Discussion guide: the idea, what we built, and how to explain the code</h2>
+    <div class="rule"></div>
+    <div class="lead">The paper's main claim is simple: instead of training a neural network to spot one generator's fingerprints, use a general-purpose vision-language feature space (CLIP) that was never trained for real-vs-fake classification. Then add a very simple classifier on top.</div>
+
+    <div class="glass">
+      <h3>The 30-second version</h3>
+      <p>A normal CNN detector learns the low-level artefacts of the fake images it saw during training. When it sees a new generator, it calls almost everything REAL — REAL becomes a <strong>“sink class.”</strong> Ojha et al. avoid this by keeping CLIP frozen and only fitting a linear probe or a nearest-neighbour bank on its features. We implemented both on CIFAKE, added deterministic blur/JPEG training views, and tested them on a small unseen-generator set and on JPEG/blur distortions.</p>
+    </div>
+
+    <div class="metric-grid">
+      <div class="metric"><div class="big">93.4%</div><div class="small"><code>clip_linear</code><br>CIFAKE test accuracy</div></div>
+      <div class="metric"><div class="big">92.6%</div><div class="small"><code>clip_knn</code><br>CIFAKE test accuracy</div></div>
+      <div class="metric"><div class="big">69.5%</div><div class="small"><code>clip_linear</code> on <code>extra_test</code><br>vs 60–62% for ResNets</div></div>
+      <div class="metric"><div class="big">81.6%</div><div class="small"><code>clip_linear</code> at blur σ=1.5<br>up from 69.1% clean-only</div></div>
+    </div>
+
+    <div class="glass" style="margin-top:4.5mm; padding:4mm 5mm;">
+      <h3>What this guide covers</h3>
+      <p style="margin:0;">1. The problem and why a trained detector fails on new generators. &nbsp; 2. The paper's two methods. &nbsp; 3. Our CIFAKE setup and deviations. &nbsp; 4. Results and honest verdict. &nbsp; 5. A file-by-file map of the code and a one-prediction walkthrough. &nbsp; 6. Likely discussion questions with short answers.</p>
+    </div>
+
+    <div class="cover-footer">
+      <span>Code: <code>clip/</code> &nbsp;·&nbsp; Report: <code>report/person4_ojha.md</code> &nbsp;·&nbsp; Results: <code>results/</code></span>
+      <span>Branch: <code>person4-CLIP-pretrained-features</code></span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== PAGE 2: PROBLEM ============================== -->
+<div class="sheet">
+  <span class="kicker">The concept · 1 of 3</span>
+  <h2>1. The problem: a trained detector learns the wrong thing</h2>
+
+  <div class="col-60">
+    <div>
+      <h3>The standard pipeline</h3>
+      <p>Collect real images and fake images from one generator → train a CNN to separate them → test on images from a <em>different</em> generator.</p>
+      <p>In the paper's analysis, the CNN latches onto the low-level fingerprints of the training generator (frequency patterns, upsampling artefacts, colour statistics). On an unseen generator those fingerprints are absent, so the CNN says <strong>REAL</strong>.</p>
+
+      <div class="card accent">
+        <h4>The “sink class” diagnosis</h4>
+        <p style="margin-bottom:1mm;">The detector does not learn a balanced model of “what makes an image real.” It learns “fake-like = the artefacts of my training generator,” and everything else falls into the REAL bucket.</p>
+        <p style="margin-bottom:0;">That is why REAL accuracy stays very high while FAKE accuracy collapses on unseen models.</p>
+      </div>
+
+      <h3>Paper's motivating observation</h3>
+      <p style="margin-bottom:1mm;">A classifier trained on ProGAN fakes, then tested on unseen generators (Table 1 of Ojha et al., accuracy in %):</p>
+      <table class="small-table">
+        <tr><th>Unseen test generator</th><th class="num">REAL accuracy</th><th class="num">FAKE accuracy</th></tr>
+        <tr><td>LDM (diffusion)</td><td class="num">99.61</td><td class="num">3.05</td></tr>
+        <tr><td>Guided diffusion</td><td class="num">99.14</td><td class="num">4.67</td></tr>
+        <tr><td>DALL-E (autoregressive)</td><td class="num">99.61</td><td class="num">4.90</td></tr>
+      </table>
+      <div class="caption">The model catches nearly every REAL image but almost no unseen fake images. The paper calls this the sink-class failure.</div>
+    </div>
+
+    <div>
+      <h3>Why does this happen?</h3>
+      <p>The paper compares average frequency spectra of real and fake images. GAN fakes show distinct, repeated high-frequency patterns; diffusion fakes do not share the same pattern. So the CNN can minimise training error by looking for the GAN pattern and ignoring the rest of the image.</p>
+
+      <div class="card">
+        <h4>One sentence to say in the discussion</h4>
+        <p style="margin-bottom:0;">“A detector trained on one generator's fakes learns that generator's fingerprint; when the fingerprint disappears, the fake image is absorbed by the REAL class — the sink-class problem.”</p>
+      </div>
+
+      <h3>The paper's proposed fix</h3>
+      <div class="formula"><strong>Do not learn a real-vs-fake feature space.</strong><br>Use a feature space that was already learned for a different, very broad task — CLIP image–text alignment — and only put a simple classifier on top.</div>
+
+      <div class="three-col" style="margin-top:2.5mm;">
+        <div class="stat"><div class="num-big">400M</div><div class="label">image–text pairs used to train CLIP (paper)</div></div>
+        <div class="stat"><div class="num-big">0</div><div class="label">CLIP encoder weights updated for fake detection</div></div>
+        <div class="stat"><div class="num-big">2</div><div class="label">simple classifiers tested: nearest neighbour and linear probe</div></div>
+      </div>
+
+      <div class="card warn">
+        <h4>Why frozen features might help</h4>
+        <p style="margin-bottom:0;">CLIP had to understand a huge diversity of real images and captions. Its features capture broad visual structure and low-level details (ViT-L/14 uses 14×14 patches), but they were never optimised to look only for one generator's fingerprint.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>2 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 3: PAPER METHOD ============================== -->
+<div class="sheet">
+  <span class="kicker">The concept · 2 of 3</span>
+  <h2>2. The paper's method: frozen CLIP + two simple classifiers</h2>
+
+  <div class="flow">
+    <div class="box"><strong>Training images</strong>REAL set R<br>FAKE set F<br><span style="color:#6b7a8c;">one generator only</span></div>
+    <div class="arrow">→</div>
+    <div class="box navy"><strong>Frozen CLIP visual encoder</strong>ViT-L/14<br>never updated<br>weights stay fixed</div>
+    <div class="arrow">→</div>
+    <div class="box teal"><strong>Feature bank</strong>768-d vectors<br>REAL bank + FAKE bank<br>cosine similarity</div>
+    <div class="arrow">→</div>
+    <div class="box amber"><strong>Test image</strong>same frozen encoder<br>same feature space<br>classify with simple rule</div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="card accent">
+        <h3 style="margin-top:0;">Method A · Nearest neighbour (k-NN)</h3>
+        <p>Map every training image to a feature vector. At test time, map the test image to the same space and compare cosine distance to the REAL bank and the FAKE bank.</p>
+        <div class="formula"><strong>Paper rule (k = 1):</strong> predict FAKE if the closest FAKE training image is closer than the closest REAL training image.</div>
+        <p style="margin-bottom:0;">The paper also varies the “voting pool” k = 1, 3, 5, 9 and reports almost unchanged accuracy. There is no training at all — just storing a feature bank.</p>
+      </div>
+      <div class="card">
+        <h4>What “cosine similarity” means here</h4>
+        <p style="margin-bottom:0;">Features are L2-normalised, so cosine similarity is just their dot product. Ranking by distance is the same as ranking by similarity.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="card accent">
+        <h3 style="margin-top:0;">Method B · Linear probe</h3>
+        <p>Take the frozen CLIP feature vector f and learn only a single linear layer plus sigmoid:</p>
+        <div class="formula"><strong>P(FAKE) = σ(w · f + b)</strong><br>train w and b with binary cross-entropy; CLIP stays frozen.</div>
+        <p>In the paper's robustness experiment (Sec. 6.7), the linear probe is trained with blur/JPEG augmentation applied to the image <em>before</em> it enters the frozen encoder. Only the tiny linear layer is learned.</p>
+        <p style="margin-bottom:0;">Because it has only a few hundred parameters (768 weights for ViT-L/14), the paper argues it is conceptually close to nearest neighbour and keeps the same generalisation benefit.</p>
+      </div>
+      <div class="card warn">
+        <h4>Why these two are “without learning”</h4>
+        <p style="margin-bottom:0;">The feature space itself is not trained to separate real from fake. Nearest neighbour has zero learned parameters; the linear probe learns only a simple boundary on top of the frozen features.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>What the paper reports (their numbers, not ours)</h3>
+  <div class="col-60">
+    <div>
+      <table class="small-table" style="margin-top:1mm;">
+        <tr><th>Method</th><th class="num">Average accuracy over all test generators</th><th class="num">Unseen diffusion / autoregressive models</th></tr>
+        <tr><td>Trained deep network (Blur+JPEG 0.5)</td><td class="num">64.73%</td><td class="num">53–58%</td></tr>
+        <tr class="highlight"><td>Nearest neighbour (k = 1 … 9)</td><td class="num">82.30–84.25%</td><td class="num">82–84%</td></tr>
+        <tr class="highlight"><td>Linear probe</td><td class="num">81.38%</td><td class="num">≈82%</td></tr>
+      </table>
+      <div class="caption">From Tables 2–3 and the results text of Ojha et al. Training uses ProGAN data; test columns include unseen GANs, diffusion models and DALL-E. Their paper reports large AP and accuracy gains over trained detectors on unseen families.</div>
+    </div>
+    <div class="card" style="margin-top:1mm;">
+      <h4>Paper's own ablations (useful for questions)</h4>
+      <ul style="margin-bottom:0;">
+        <li><strong>Backbone matters:</strong> CLIP ViT/ResNet beat ImageNet ResNet/ViT; CLIP pre-training data matters more than architecture.</li>
+        <li><strong>Training source matters less:</strong> training on LDM data also detects GANs — the link goes both ways.</li>
+        <li><strong>Data size:</strong> reducing training data 3–4× does not destroy generalisation.</li>
+        <li><strong>Post-processing:</strong> both methods are fairly robust to JPEG/blur; linear probe uses blur/JPEG augmentation during training.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>3 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 4: OUR SETUP ============================== -->
+<div class="sheet">
+  <span class="kicker">The concept · 3 of 3</span>
+  <h2>3. What we actually built on CIFAKE</h2>
+
+  <div class="col-60">
+    <div>
+      <h3>Dataset and splits (shared by the whole team)</h3>
+      <table class="small-table">
+        <tr><th>Split / set</th><th>Size</th><th>Used for</th></tr>
+        <tr><td><code>train.csv</code></td><td>90,000</td><td>training the probe / building the kNN bank</td></tr>
+        <tr><td><code>train_aug</code> (ours)</td><td>90,000</td><td>deterministic blur/JPEG views of train only</td></tr>
+        <tr><td><code>val.csv</code></td><td>10,000</td><td>hyperparameter selection only; never trained on</td></tr>
+        <tr><td><code>test.csv</code> → <code>cifake_test</code></td><td>20,000</td><td>final in-domain evaluation</td></tr>
+        <tr><td><code>extra_test.csv</code></td><td>200</td><td>unseen Midjourney fakes vs CIFAR-100 reals</td></tr>
+        <tr><td>6 distorted test sets</td><td>20,000 each</td><td>JPEG q90/q70/q50; blur σ0.5/1.0/1.5</td></tr>
+      </table>
+      <div class="caption">CIFAKE: Stable Diffusion v1.4 fakes vs CIFAR-10 real images, stored at 32×32. The official train split is split 90k/10k stratified (seed 42). The extra test set is only for generalization; distorted sets are made from the CIFAKE test set.</div>
+
+      <div class="card hero">
+        <h4>No test leakage — say this clearly</h4>
+        <p style="margin-bottom:0;">Final classifiers are fitted on <strong>90,000 clean train images + 90,000 augmented views derived only from those train images</strong> = 180,000 rows. <code>val</code> is used to choose C, k, whitening eps and augment weight. <code>test</code>, <code>extra_test</code> and all distorted splits are only evaluated after the model cards are frozen.</p>
+      </div>
+    </div>
+
+    <div>
+      <h3>Choices that differ from the paper</h3>
+      <table class="small-table">
+        <tr><th>Choice</th><th>Paper</th><th>Us</th></tr>
+        <tr><td>Backbone</td><td>CLIP ViT-L/14 (768-d)</td><td><strong>ViT-B-32</strong> (512-d)</td></tr>
+        <tr><td>Why</td><td>best encoder</td><td>4 GB GTX 1650: ViT-L/14 8.7 img/s vs ViT-B-32 147 img/s</td></tr>
+        <tr><td>Train data</td><td>ProGAN, 256×256</td><td>CIFAKE diffusion, 32×32</td></tr>
+        <tr><td>Augmentation</td><td>on-the-fly blur/JPEG before encoder</td><td>cached deterministic <code>train_aug</code>; probe weights aug rows 0.25; kNN bank includes them</td></tr>
+        <tr><td>Feature transform</td><td>plain CLIP features</td><td>train-fitted <code>l2_whiten</code> (eps 1e-3 linear, 3e-4 kNN)</td></tr>
+        <tr><td>kNN rule</td><td>closest REAL vs closest FAKE (k=1), plus voting pool</td><td><code>bank_topk</code>: mean top-13 similarity per class bank</td></tr>
+      </table>
+      <div class="caption">All deviations are documented in <code>report/person4_ojha.md</code> §2.5 and <code>clip/README.md</code>. ViT-B-32 is the faster fallback allowed by AGENTS.md.</div>
+    </div>
+  </div>
+
+  <h3>Our pipeline in one line</h3>
+  <div class="flow">
+    <div class="box"><strong>Input image</strong>32×32 RGB</div>
+    <div class="arrow">→</div>
+    <div class="box teal"><strong>open_clip preprocessing</strong>resize 224×224<br>normalise</div>
+    <div class="arrow">→</div>
+    <div class="box navy"><strong>Frozen ViT-B-32</strong>512-d feature<br>L2-normalised</div>
+    <div class="arrow">→</div>
+    <div class="box amber"><strong>Train-fitted transform</strong><code>l2_whiten</code><br>stored inside model card</div>
+    <div class="arrow">→</div>
+    <div class="box"><strong>Classifier</strong><code>clip_linear</code> or<br><code>clip_knn</code></div>
+    <div class="arrow">→</div>
+    <div class="box teal"><strong>P(FAKE)</strong>threshold 0.5</div>
+  </div>
+
+  <div class="two-col">
+    <div class="card accent">
+      <h4>The augmentation we added (and why)</h4>
+      <p style="margin-bottom:0;">Each of the 90,000 training rows gets a deterministic view derived from <code>(seed=42, row_index)</code>: 50% Gaussian blur (radius uniform 0.4–1.5) or 50% JPEG (quality integer 40–90), applied at 32×32 before CLIP. It is row-aligned with <code>train.csv</code>, so there is no leakage. This follows the paper's idea of blur/JPEG augmentation before the encoder, but caches the views once.</p>
+    </div>
+    <div class="card">
+      <h4>Why whitening?</h4>
+      <p style="margin-bottom:0;">CLIP dimensions are correlated and have uneven variance. Shrinkage whitening (<code>l2_whiten</code>, eps = 1e-3 or 3e-4) decorrelates and rescales them, fitted only on clean train features. It improved validation ROC-AUC for both classifiers and made kNN cosine similarity much more useful. The transform lives inside each joblib card, so inference applies exactly the same step.</p>
+    </div>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>4 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 5: RESULTS ============================== -->
+<div class="sheet">
+  <span class="kicker">Evidence · 1 of 2</span>
+  <h2>4. Results: the idea works, but not everywhere</h2>
+
+  <p style="margin-bottom:1.5mm;">All numbers below are from <code>results/summary.csv</code> and <code>results/&lt;method&gt;__&lt;dataset&gt;.json</code>. Accuracy in %, speed on the same local GPU.</p>
+  <table class="small-table">
+    <tr>
+      <th>Method</th><th class="num">CIFAKE test</th><th class="num">extra_test</th><th class="num">JPEG q50</th><th class="num">blur σ=1.0</th><th class="num">blur σ=1.5</th><th class="num">ms / image</th>
+    </tr>
+    <tr><td><code>random</code></td><td class="num">49.54</td><td class="num">51.00</td><td class="num">49.54</td><td class="num">49.54</td><td class="num">49.54</td><td class="num">—</td></tr>
+    <tr><td><code>resnet50_noaug</code></td><td class="num">97.32</td><td class="num">62.00</td><td class="num">95.58</td><td class="num">52.55</td><td class="num">51.71</td><td class="num">4.65</td></tr>
+    <tr><td><code>resnet50_aug</code></td><td class="num">96.98</td><td class="num">60.00</td><td class="num">95.26</td><td class="num">94.42</td><td class="num">92.94</td><td class="num">4.33</td></tr>
+    <tr class="highlight"><td><code>clip_linear</code></td><td class="num">93.42</td><td class="num"><strong>69.50</strong></td><td class="num">90.48</td><td class="num">87.54</td><td class="num">81.58</td><td class="num">14.60</td></tr>
+    <tr class="highlight"><td><code>clip_knn</code> (k=13)</td><td class="num">92.64</td><td class="num">60.50</td><td class="num">89.83</td><td class="num">88.05</td><td class="num">85.26</td><td class="num">16.30</td></tr>
+  </table>
+  <div class="caption">Timing is the shared <code>common/evaluate.py</code> prediction call only (preprocessing + forward pass + classifier; disk image loading is outside the timer). CLIP timing includes the frozen ViT-B-32 encoder; kNN also scores against its 180k-feature bank. <code>extra_test</code> has only 200 images: 1 image = 0.5 pp, binomial SE ≈ ±3.5 pp near 60–70%.</div>
+
+  <div class="figure">
+    <img src="../figures/robustness_plot.png" alt="Accuracy vs blur and JPEG distortion">
+  </div>
+  <div class="caption" style="text-align:center;">Accuracy vs distortion strength (all methods; generated by <code>common/plot_results.py</code>).</div>
+
+  <div class="two-col" style="margin-top:1mm;">
+    <div>
+      <h4>What supports the paper</h4>
+      <ul>
+        <li><strong>In-domain:</strong> both frozen-feature classifiers reach 92.6–93.4% on CIFAKE test — close to the ~93% in-domain figure and far above chance, with only seconds of classifier training.</li>
+        <li><strong>Unseen generator:</strong> the linear probe beats both trained ResNets on <code>extra_test</code> by <strong>+7.5 to +9.5 pp</strong> accuracy (69.5% vs 60–62%) and raises fake recall to 45% vs 23–26% for the trained ResNets (about 1.7–2×).</li>
+        <li><strong>Sink class:</strong> every method catches REAL ≫ FAKE on <code>extra_test</code>: ResNets 98/26% and 97/23%, linear 94/45%, kNN 86/35%.</li>
+        <li><strong>Robustness:</strong> augmentation makes CLIP much more robust than our clean-only baseline: at blur σ=1.5, linear 69.1→81.6% (+12.5 pp), kNN 63.3→85.3% (+21.9 pp).</li>
+      </ul>
+    </div>
+    <div>
+      <h4>What does not support the paper</h4>
+      <ul>
+        <li><strong>kNN does not clearly generalise better:</strong> 60.5% on <code>extra_test</code> is basically tied with ResNets on accuracy, and clearly lower on ROC-AUC (72.1% vs 79–81%) and AP (67.3% vs 78–82%).</li>
+        <li><strong>Augmented ResNet still wins on distortions:</strong> <code>resnet50_aug</code> scores 92.9% at σ=1.5 and 95.3% at q50 vs 81.6–85.3% and 89.8–90.5% for CLIP.</li>
+        <li><strong>Not the paper's exact setting:</strong> we use ViT-B-32, 32×32 images upscaled to 224×224, CIFAKE diffusion→diffusion, and a 200-image extra set. This is a stress test, not an exact reproduction.</li>
+        <li><strong>Linear vs kNN gap:</strong> in-domain 0.8 pp gap, but 9.0 pp gap on <code>extra_test</code> — the linear probe is the stronger CLIP variant here.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card accent" style="margin-top:1mm;">
+    <h4>One-slide verdict</h4>
+    <p style="margin-bottom:0;"><span class="pill good">Partly reproduced</span> Frozen CLIP features do give better unseen-generator accuracy with the linear probe (and a milder sink class), but kNN is not better than the trained ResNets on AUC/AP, and strong blur/JPEG is still handled better by the blur-augmented ResNet.</p>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>5 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 6: QUALITATIVE + ABLATIONS ============================== -->
+<div class="sheet">
+  <span class="kicker">Evidence · 2 of 2</span>
+  <h2>5. Qualitative evidence and ablations</h2>
+
+  <div class="figure" style="margin-top:0;">
+    <img src="../figures/clip_failures.png" alt="Most confident linear probe mistakes on extra_test" style="width:96%;">
+  </div>
+  <div class="caption" style="text-align:center;">Most confident <code>clip_linear</code> mistakes on <code>extra_test</code>: 10 Midjourney fakes called REAL with p(FAKE) = 0.000–0.009. The errors are mostly smooth, dark or low-contrast 32×32 thumbnails. Overall 61/200 wrong: 55 fakes→REAL, 6 REAL→fake.</div>
+
+  <div class="two-col">
+    <div>
+      <div class="figure half">
+        <img src="../figures/clip_knn_k_sweep.png" alt="kNN k sweep">
+      </div>
+      <div class="caption" style="text-align:center;">k sweep on the final 180k whitened bank. Val picks k=13: 92.46% / 97.90% AUC. k=1 lags (88.92%); past k≈9 accuracy is flat.</div>
+    </div>
+    <div>
+      <div class="figure half">
+        <img src="../figures/clip_data_size.png" alt="Training-size sweep">
+      </div>
+      <div class="caption" style="text-align:center;">Train-size sweep: at 20k clean (+20k aug) vs full 90k (+90k aug), linear test drops only 0.43 pp (93.04 vs 93.47%); kNN drops 2.0 pp (90.66 vs 92.64%).</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h4>Failure analysis in words</h4>
+      <ul style="margin-bottom:0;">
+        <li><strong>Linear probe:</strong> errors concentrate almost entirely on unseen fakes called REAL (55 of 61 errors). Smooth Midjourney thumbnails look more like real CIFAR images to the frozen features.</li>
+        <li><strong>kNN (k=13):</strong> 79/200 wrong; top-10 mixes 8 Midjourney fakes called REAL (p≈0.10–0.15) and 2 REAL images called FAKE with high confidence (bicycle p=0.91, tractor p=0.86).</li>
+        <li><strong>Fake-bank distance:</strong> mean top-13 margin (fake similarity − real similarity) is −0.0131 for test fakes vs −0.0571 for test reals. 35/100 fakes are predicted FAKE, 14/100 reals are false positives.</li>
+      </ul>
+    </div>
+    <div class="card accent">
+      <h4>What the ablations say</h4>
+      <ul style="margin-bottom:0;">
+        <li><strong>Whitening + augmentation help:</strong> both classifiers improve over the clean-only baseline; kNN improves more on distortions because the bank now contains blurred/JPEG views.</li>
+        <li><strong>k is not critical past ~9:</strong> val accuracy 88.92% (k=1) → 91.86% (k=5) → 92.37% (k=9) → 92.46% (k=13). Paper's k=1 rule is clearly worse than top-k smoothing in our setup.</li>
+        <li><strong>Data size:</strong> 20k clean images (4.5× fewer) costs little in-domain; extra_test kNN is non-monotone (65.0% at 20k vs 60.5% at full) but that is ~9 images on a 200-image set.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>6 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 7: CODE MAP ============================== -->
+<div class="sheet">
+  <span class="kicker">The code · 1 of 2</span>
+  <h2>6. Code map: where each idea lives</h2>
+  <p style="margin-bottom:2mm;">You do not need to know every line. The code is organised around one rule: <strong>all CLIP embeddings go through one function, and everything learned from training is stored inside a model card</strong>.</p>
+
+  <div class="col-40">
+    <div>
+      <div class="file-tree">clip/
+├── embed.py                 <span class="dim"># frozen CLIP encoder + preprocessing</span>
+├── clip_utils.py            <span class="dim"># paths, seeds, cache alignment</span>
+├── extract_embeddings.py    <span class="dim"># CSV → cached .npy features</span>
+├── augment.py               <span class="dim"># deterministic blur / JPEG views</span>
+├── feature_transform.py     <span class="dim"># train-fitted whitening</span>
+├── fit_linear.py            <span class="dim"># train linear probe + sweep C</span>
+├── knn.py                   <span class="dim"># kNN bank + scoring (pure numpy)</span>
+├── fit_knn.py               <span class="dim"># build/save kNN model card</span>
+├── predict.py               <span class="dim"># shared predict API</span>
+├── verify_cache.py          <span class="dim"># check cache ↔ split alignment</span>
+├── run_ablations.py         <span class="dim"># k sweep + train-size sweep</span>
+├── summarize_results.py     <span class="dim"># AP + REAL/FAKE accuracy + plot</span>
+├── failure_analysis.py      <span class="dim"># mistake grids + bank extremes</span>
+└── colab_clip.ipynb         <span class="dim"># end-to-end notebook</span></div>
+    </div>
+
+    <div>
+      <h3 style="margin-top:0;">How to read the folder</h3>
+      <p>Production code for the discussion: <code>embed.py</code>, <code>augment.py</code>, <code>feature_transform.py</code>, <code>fit_linear.py</code>, <code>fit_knn.py</code>, <code>knn.py</code>, <code>predict.py</code>. Evidence scripts: <code>verify_cache.py</code>, <code>run_ablations.py</code>, <code>summarize_results.py</code>, <code>failure_analysis.py</code>.</p>
+      <p style="margin-bottom:0;"><code>colab_clip.ipynb</code> just chains the same commands for a Colab session. Nothing in <code>clip/</code> imports from <code>common/</code>.</p>
+      <div class="caption" style="margin-top:1.5mm;">Shared files outside our folder: <code>common/evaluate.py</code> calls <code>clip/predict.py</code>; <code>common/run_all.py</code> expects <code>models/clip_linear.joblib</code> and <code>models/clip_knn.joblib</code>. We did not edit <code>common/</code>.</div>
+    </div>
+  </div>
+
+  <h3>What each file is responsible for</h3>
+  <div class="two-col">
+    <table class="small-table">
+      <tr><th>File</th><th>Idea in one sentence</th></tr>
+      <tr><td><code>embed.py</code></td><td>Frozen open_clip ViT-B-32 → L2-normalised 512-d features; same function for caches and live predictions.</td></tr>
+      <tr><td><code>clip_utils.py</code></td><td>Paths (<code>DATA_DIR</code>), model tag, seed-42 subsampling, cache loading, exact split alignment checks.</td></tr>
+      <tr><td><code>extract_embeddings.py</code></td><td>Reads a split CSV, optionally augments rows, batches through CLIP, writes <code>.npy</code> + paths + meta; supports shards/resume.</td></tr>
+      <tr><td><code>augment.py</code></td><td>Deterministic per-row blur/JPEG view from <code>(seed, row_index)</code>.</td></tr>
+      <tr><td><code>feature_transform.py</code></td><td>Fits <code>l2</code> / <code>l2_center</code> / <code>l2_zscore</code> / <code>l2_whiten</code> on train only and stores it for inference.</td></tr>
+      <tr><td><code>fit_linear.py</code></td><td>Loads clean + aug train cache, fits transform, sweeps <code>C</code> on val, saves logistic card.</td></tr>
+      <tr><td><code>knn.py</code></td><td>Builds REAL/FAKE banks; <code>bank_topk</code> averages top-k similarities per bank; <code>vote</code> is old ablation.</td></tr>
+    </table>
+    <table class="small-table">
+      <tr><th>File</th><th>Idea in one sentence</th></tr>
+      <tr><td><code>fit_knn.py</code></td><td>Assembles the 180k bank, fits transform, scores val, saves the compressed joblib card.</td></tr>
+      <tr><td><code>predict.py</code></td><td>Shared <code>load_model / predict / predict_batch</code>; card <code>type</code> chooses linear vs kNN.</td></tr>
+      <tr><td><code>verify_cache.py</code></td><td>Checks shape, L2 norm, and exact row/path/label alignment against split CSVs.</td></tr>
+      <tr><td><code>run_ablations.py</code></td><td>Reruns k sweep and train-size sweep from cached features; redraws the two figures.</td></tr>
+      <tr><td><code>summarize_results.py</code></td><td>Adds AP and REAL/FAKE accuracy from results JSONs; plots extra-test comparison.</td></tr>
+      <tr><td><code>failure_analysis.py</code></td><td>Finds confident mistakes and fake-bank extremes; writes the qualitative figures.</td></tr>
+    </table>
+  </div>
+
+  <h3>Reading order if someone asks you to walk through the code</h3>
+  <div class="flow" style="margin-top:1mm;">
+    <div class="box teal"><strong>1 · Understand features</strong><code>embed.py</code><br><code>extract_embeddings.py</code></div>
+    <div class="arrow">→</div>
+    <div class="box"><strong>2 · Understand our additions</strong><code>augment.py</code><br><code>feature_transform.py</code></div>
+    <div class="arrow">→</div>
+    <div class="box amber"><strong>3 · Understand training</strong><code>fit_linear.py</code><br><code>fit_knn.py</code> + <code>knn.py</code></div>
+    <div class="arrow">→</div>
+    <div class="box navy"><strong>4 · Understand inference</strong><code>predict.py</code><br>shared API</div>
+    <div class="arrow">→</div>
+    <div class="box"><strong>5 · Understand evidence</strong><code>run_ablations.py</code><br><code>failure_analysis.py</code></div>
+  </div>
+
+  <div class="card accent">
+    <h4>The one design decision worth memorising</h4>
+    <p style="margin-bottom:0;">The frozen encoder produces raw features; any extra step learned from training data — the whitening mean/matrix, the linear weights, the class banks, the chosen <code>C</code>/<code>k</code>/<code>tau</code> — is stored inside the <code>.joblib</code> model card. That is why <code>predict.py</code> can load either method from just <code>--model-path</code> without changing shared code.</p>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>7 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 8: CODE WALKTHROUGH ============================== -->
+<div class="sheet">
+  <span class="kicker">The code · 2 of 2</span>
+  <h2>7. Code walkthrough: what happens in one prediction</h2>
+
+  <div class="two-col">
+    <div>
+      <div class="code-title">Step 1 · Features (embed.py, simplified)</div>
+      <pre class="code"><span class="cm"># frozen open_clip model + its eval transform</span>
+feats = embed_pil_images(encoder, images)
+<span class="cm"># preprocess 32×32 → 224×224, forward pass,</span>
+<span class="cm"># L2-normalise → float32 (N, 512)</span></pre>
+
+      <div class="code-title">Step 2 · At inference (predict.py, simplified)</div>
+      <pre class="code">feats = embed_pil_images(encoder, images)
+
+<span class="kw">if</span> card[<span style="color:#e7b3a1">"type"</span>] == <span style="color:#e7b3a1">"linear"</span>:
+    x = apply_feature_transform(card, feats)
+    logit = x @ card[<span style="color:#e7b3a1">"coef"</span>] + card[<span style="color:#e7b3a1">"intercept"</span>]
+    <span class="kw">return</span> sigmoid(logit)
+<span class="kw">else</span>:
+    <span class="kw">return</span> knn_predict_proba(card, feats)</pre>
+
+      <div class="code-title">Step 3 · kNN score (knn.py, simplified)</div>
+      <pre class="code">q = apply_feature_transform(card, queries)
+sim_real = mean_topk(q @ real_bank.T, k)
+sim_fake = mean_topk(q @ fake_bank.T, k)
+margin = sim_fake - sim_real
+p_fake = sigmoid(tau * margin)   <span class="cm"># tau=20</span></pre>
+
+      <div class="card accent" style="margin-top:1mm;">
+        <h4>What the kNN math means</h4>
+        <p style="margin-bottom:0;">For each class bank, find the <code>k</code> most similar training images to the query and average their cosine similarities. If the query is on average closer to the FAKE bank than the REAL bank, the margin is positive and P(FAKE) &gt; 0.5. With <code>k=1</code> this is exactly the paper's closest-real vs closest-fake rule.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="code-title">How the linear probe is fitted (fit_linear.py, simplified)</div>
+      <pre class="code">clean = load_embeddings(<span style="color:#e7b3a1">"train"</span>)
+aug   = load_embeddings(<span style="color:#e7b3a1">"train_aug"</span>)
+X = concat([clean, aug])
+y = concat([clean_labels, aug_labels])
+w = [1.0]*len(clean) + [0.25]*len(aug)
+
+ft = fit_feature_transform(clean, <span style="color:#e7b3a1">"l2_whiten"</span>, 1e-3)
+X = apply_feature_transform({<span style="color:#e7b3a1">"feature_transform"</span>: ft}, X)
+coef, b = LogisticRegression(C=10).fit(X, y, sample_weight=w)
+
+save_card(type=<span style="color:#e7b3a1">"linear"</span>, coef=coef, intercept=b,
+          feature_transform=ft, model_name=<span style="color:#e7b3a1">"ViT-B-32"</span>, ...)</pre>
+
+      <div class="code-title">How the kNN card is built (fit_knn.py, simplified)</div>
+      <pre class="code">bank = concat([clean, aug])
+bank_y = concat([clean_labels, aug_labels])
+ft = fit_feature_transform(clean, <span style="color:#e7b3a1">"l2_whiten"</span>, 3e-4)
+model = fit_knn(bank, bank_y, k=13,
+                score_rule=<span style="color:#e7b3a1">"bank_topk"</span>,
+                feature_transform=ft)
+save_card(model)   <span class="cm"># real_bank, fake_bank, k, tau, transform</span></pre>
+
+      <div class="card">
+        <h4>What is inside a <code>.joblib</code> model card?</h4>
+        <ul style="margin-bottom:0;">
+          <li><code>type</code>: <code>"linear"</code> or <code>"knn"</code></li>
+          <li><code>model_name</code>, <code>pretrained</code>, <code>embed_dim</code> — so inference loads the right encoder</li>
+          <li><code>feature_transform</code> — <code>l2_whiten</code> mean + 512×512 matrix + eps</li>
+          <li>linear: <code>coef</code>, <code>intercept</code>; kNN: <code>real_bank</code>, <code>fake_bank</code>, <code>k</code>, <code>score_rule</code>, <code>tau</code></li>
+          <li>metadata: <code>C</code> or <code>k</code>, <code>n_train</code>, <code>trained_on</code>, <code>val_metrics</code>, threshold 0.5</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card hero">
+    <h4>Three things to remember if asked “explain the code”</h4>
+    <p style="margin-bottom:0;"><strong>1.</strong> <code>embed.py</code> is the single source of truth for CLIP features — extraction and inference call the same function. &nbsp; <strong>2.</strong> Everything learned (whitening, linear weights, class banks, hyperparameters) lives in the model card, so <code>predict.py</code> only needs a path. &nbsp; <strong>3.</strong> Training/evaluation never touch test data: <code>fit_linear.py</code>/<code>fit_knn.py</code> read only <code>train</code>+<code>train_aug</code> and select on <code>val</code>; <code>common/evaluate.py</code> scores the frozen card on each test split.</p>
+  </div>
+
+  <div class="code-title">Minimal command flow (from repo root; full flags in report/person4_ojha.md §5)</div>
+  <div class="two-col">
+    <div>
+      <pre class="code"><span class="cm"># 1) extract caches (once, on GPU; add --batch-size 128)</span>
+python clip/extract_embeddings.py --name train --csv splits/train.csv --model ViT-B-32
+python clip/extract_embeddings.py --name train_aug --csv splits/train.csv --model ViT-B-32 --augment mix
+
+<span class="cm"># 3) evaluate the frozen cards with the shared interface</span>
+python common/evaluate.py --method clip_linear --split splits/test.csv --dataset cifake_test --model-path models/clip_linear.joblib</pre>
+    </div>
+    <div>
+      <pre class="code"><span class="cm"># 2) fit final cards (selection on val only)</span>
+python clip/fit_linear.py --model ViT-B-32 --augment-name train_aug --aug-weight 0.25 --feature-transform l2_whiten --whiten-eps 0.001
+python clip/fit_knn.py --model ViT-B-32 --augment-name train_aug --feature-transform l2_whiten --whiten-eps 0.0003 --k 13 --score-rule bank_topk</pre>
+    </div>
+  </div>
+  <div class="caption">Other splits: replace <code>--split/--dataset</code> with <code>extra_test</code>, <code>jpeg_q90…q50</code>, <code>blur_s0.5…s1.5</code>; repeat with <code>--method clip_knn</code> and <code>models/clip_knn.joblib</code>.</div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>8 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 9: DISCUSSION Q&A ============================== -->
+<div class="sheet">
+  <span class="kicker">Discussion prep</span>
+  <h2>8. Likely questions and short answers</h2>
+
+  <div class="col-60">
+    <div>
+      <div class="q"><div class="qq">Q: Is this trained on the whole dataset?</div><div class="aa"><strong>Yes for the training split, no for the full dataset including test.</strong> Fitted on the full 90,000-image training split + 90,000 augmented views made only from train = 180,000 rows. Validation (10,000) is used only for hyperparameters. Test (20,000), extra_test (200) and distorted test sets are never trained or tuned on.</div></div>
+      <div class="q"><div class="qq">Q: What does “frozen CLIP” mean?</div><div class="aa">We load CLIP and never update its weights. It is only used as a feature extractor. The only learned things are a linear layer (768/512 numbers) or a stored feature bank, plus a train-fitted whitening transform.</div></div>
+      <div class="q"><div class="qq">Q: Why should frozen features generalise better?</div><div class="aa">CLIP was trained on 400M image–text pairs, so its features describe general visual content and low-level structure rather than one generator's artefacts. A trained detector can minimise loss by looking only for the training generator's fingerprint; CLIP was never given that shortcut.</div></div>
+      <div class="q"><div class="qq">Q: Why did you use ViT-B-32, not ViT-L-14?</div><div class="aa">The local GPU is a 4 GB GTX 1650. ViT-L-14 ran at 8.7 img/s vs 147 img/s for ViT-B-32 (a 17× difference), so 240k images would have taken ~7.6 h instead of ~49 min. ViT-B-32 is the allowed fallback; dimensions are 512 vs 768.</div></div>
+      <div class="q"><div class="qq">Q: Why add blur/JPEG augmentation if features are cached?</div><div class="aa">The paper applies blur/JPEG before the encoder when training its probe; we reproduce that idea by caching deterministic augmented views of the training split only. The linear probe down-weights augmented rows (0.25) and kNN includes them in its bank. This dramatically improved blur robustness.</div></div>
+    </div>
+
+    <div>
+      <div class="q"><div class="qq">Q: Why does kNN not beat the ResNets on extra_test?</div><div class="aa">kNN has to compare a query to all 180k bank features and is sensitive to feature geometry and outliers; our top-k smoothing helps but does not fix the domain gap. The linear probe learns a single global direction and is better on unseen fakes. This is an honest negative result.</div></div>
+      <div class="q"><div class="qq">Q: Is this a true reproduction of Ojha et al.?</div><div class="aa">No — it is a stress test with several stated deviations: ViT-B-32 instead of ViT-L-14; CIFAKE diffusion 32×32 instead of ProGAN 256×256; extra test is diffusion→diffusion and only 200 images; cached deterministic augmentation instead of on-the-fly; whitening and top-k bank scoring are our additions.</div></div>
+      <div class="q"><div class="qq">Q: Why is the 93% test accuracy not the paper's main claim?</div><div class="aa">93% in-domain is a sanity check (and matches the CIFAKE paper's ~93% figure); Ojha et al.'s claim is about generalisation to unseen generators. The key numbers are the extra_test comparison (linear 69.5% vs ResNets 60–62%) and the sink-class analysis.</div></div>
+      <div class="q"><div class="qq">Q: What is the sink class in your results?</div><div class="aa">On extra_test every method has much higher REAL than FAKE accuracy: ResNets 98/26% and 97/23%, linear 94/45%, kNN 86/35%. CLIP makes the asymmetry milder for the linear probe but does not eliminate it.</div></div>
+      <div class="q"><div class="qq">Q: Why is the kNN bank 346 MB?</div><div class="aa">It stores 180,000 whitened 512-d float32 features split into REAL and FAKE banks (90,000 each), compressed with joblib. The linear probe card is only ~1 MB because it stores a 512-d weight vector and the 512×512 whitening matrix.</div></div>
+    </div>
+  </div>
+
+  <div class="two-col" style="margin-top:1mm;">
+    <div class="card warn">
+      <h4>Claims to avoid in the discussion</h4>
+      <ul style="margin-bottom:0;">
+        <li><span class="x">✗</span> “kNN beats the ResNets on unseen fakes.” It ties on accuracy but loses on AUC/AP.</li>
+        <li><span class="x">✗</span> “We reproduced the paper's 82–84% on unseen generators.” Our extra set is different, smaller and diffusion→diffusion.</li>
+        <li><span class="x">✗</span> “We trained on the whole dataset including test.” No — only train + train_aug.</li>
+        <li><span class="x">✗</span> “The 93% is Ojha et al.'s result.” It is our in-domain CIFAKE sanity check; Ojha's claim is cross-generator generalisation.</li>
+      </ul>
+    </div>
+    <div class="card accent">
+      <h4>Good critique / future work</h4>
+      <ul style="margin-bottom:0;">
+        <li>Run the paper's ViT-L/14 on a larger GPU; 14×14 patches may preserve more low-level artefacts than ViT-B-32 on upscaled 32×32 images.</li>
+        <li>Collect a larger, cross-family extra test (e.g. train on diffusion → test on GANs and vice versa) to test the paper's actual cross-family claim.</li>
+        <li>Try a leave-one-generator-out protocol and report ROC-AUC/AP as well as accuracy; 200 images is too small for small-effect claims.</li>
+        <li>Investigate why whitening/top-k helps: is it improving class separation or just calibration? Could visualise the feature space with t-SNE.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>9 / 10</span></div>
+</div>
+
+<!-- ============================== PAGE 10: APPENDIX ============================== -->
+<div class="sheet">
+  <span class="kicker">Appendix</span>
+  <h2>9. Reference sheet: files, outputs, glossary</h2>
+
+  <div class="two-col">
+    <div>
+      <h3>Where to find the evidence</h3>
+      <table class="small-table">
+        <tr><th>Question</th><th>File</th></tr>
+        <tr><td>Full human-readable report</td><td><code>report/person4_ojha.md</code></td></tr>
+        <tr><td>How to run everything</td><td><code>clip/README.md</code></td></tr>
+        <tr><td>Paper claims vs all results</td><td><code>report/claims_vs_results.md</code></td></tr>
+        <tr><td>All methods × all datasets</td><td><code>results/summary.csv</code></td></tr>
+        <tr><td>Accuracy + AP + REAL/FAKE acc</td><td><code>results/metrics_extended.csv</code></td></tr>
+        <tr><td>Final linear fit sweep</td><td><code>results/clip_linear_fit.json</code></td></tr>
+        <tr><td>Final kNN card summary</td><td><code>results/clip_knn_fit.json</code></td></tr>
+        <tr><td>Per-dataset JSONs + predictions</td><td><code>results/clip_linear__*.json</code>, <code>results/clip_knn__*.json</code></td></tr>
+        <tr><td>Before/after baseline archive</td><td><code>results/clip_baseline_summary.csv</code></td></tr>
+        <tr><td>Failure analysis</td><td><code>results/clip_failures_*.csv</code>, <code>figures/clip_failures*.png</code></td></tr>
+        <tr><td>Robustness / speed plots</td><td><code>figures/robustness_plot.png</code>, <code>figures/speed_vs_accuracy.png</code></td></tr>
+        <tr><td>k and train-size ablations</td><td><code>results/clip_knn_k_sweep.csv</code>, <code>results/clip_train_size_sweep.csv</code></td></tr>
+        <tr><td>Final model cards (local, gitignored)</td><td><code>models/clip_linear.joblib</code>, <code>models/clip_knn.joblib</code></td></tr>
+      </table>
+
+      <div class="card warn">
+        <h4>Model cards are not committed</h4>
+        <p style="margin-bottom:0;"><code>models/</code> is gitignored. The final cards are local files (~1 MB linear, ~346 MB kNN compressed). They can be rebuilt from the cached features with the two <code>fit_*.py</code> commands in <code>clip/README.md</code> §3 in under a minute on CPU. The Google Drive folder was not updated with the new cards.</p>
+      </div>
+    </div>
+
+    <div>
+      <h3>Mini glossary</h3>
+      <dl class="glossary">
+        <dt>CLIP</dt><dd>Contrastive Language–Image Pre-training: a vision-language model trained to match images with captions on 400M pairs. We use its frozen image encoder.</dd>
+        <dt>Frozen encoder</dt><dd>The CLIP weights do not change during our experiments; only a small classifier on top is fitted.</dd>
+        <dt>Feature / embedding</dt><dd>The 512-number vector that CLIP outputs for an image; L2-normalised so dot product = cosine similarity.</dd>
+        <dt>Linear probe</dt><dd>Logistic regression on frozen features: P(FAKE) = σ(w·f + b). Only w and b are learned.</dd>
+        <dt>k-NN bank</dt><dd>Stored feature vectors for REAL and FAKE training images; a query is compared with both banks by cosine similarity.</dd>
+        <dt><code>bank_topk</code></dt><dd>Our kNN scoring: average the top-k similarities to each class bank and compare the averages. k=1 is the paper's closest-real vs closest-fake rule.</dd>
+        <dt>Whitening</dt><dd>Subtract the training mean and multiply by a shrinkage covariance matrix so feature dimensions are decorrelated and balanced; fitted on train only.</dd>
+        <dt>Sink class</dt><dd>The failure mode where a trained detector calls almost anything unfamiliar REAL because it only learned the training generator's fake fingerprint.</dd>
+        <dt>ROC-AUC / AP</dt><dd>Threshold-free ranking metrics: probability a random fake scores above a random real (ROC-AUC), and area under precision–recall (AP).</dd>
+        <dt>Distorted test sets</dt><dd>Copies of the CIFAKE test set with JPEG compression or Gaussian blur applied; used only to measure robustness.</dd>
+      </dl>
+    </div>
+  </div>
+
+  <h3>References</h3>
+  <ul style="font-size:8.1pt; line-height:1.35;">
+    <li>Ojha, Li &amp; Lee. <em>Towards Universal Fake Image Detectors that Generalize Across Generative Models.</em> CVPR 2023. arXiv:2302.10174.</li>
+    <li>Bird &amp; Lotfi. <em>CIFAKE: Image Classification and Explainable Identification of AI-Generated Synthetic Images.</em> IEEE Access 2024. arXiv:2303.14126.</li>
+    <li>Radford et al. <em>Learning Transferable Visual Models From Natural Language Supervision (CLIP).</em> ICML 2021.</li>
+    <li>Wang et al. <em>CNN-generated images are surprisingly easy to spot… for now.</em> CVPR 2020.</li>
+  </ul>
+
+  <div class="card" style="margin-top:2mm;">
+    <h4>Final numbers to memorise</h4>
+    <p style="margin-bottom:0;"><strong><code>clip_linear</code>:</strong> 93.42% CIFAKE test, 69.50% extra_test, 81.58% blur σ=1.5, 90.48% JPEG q50. &nbsp; <strong><code>clip_knn</code>:</strong> 92.64% CIFAKE test, 60.50% extra_test, 85.26% blur σ=1.5, 89.83% JPEG q50. &nbsp; <strong>Verdict:</strong> <span class="pill good">partly reproduced</span> — linear probe generalises better than ResNets; kNN does not clearly; augmented ResNet still wins strong distortions.</p>
+  </div>
+  <div class="footer"><span>Person 4 discussion guide · Frozen CLIP features</span><span>10 / 10</span></div>
+</div>
+
+</body>
+</html>
