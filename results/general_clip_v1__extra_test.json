@@ -1,0 +1,7 @@
+{
+  "method": "general_clip",
+  "dataset": "extra_test",
+  "accuracy": 0.8,
+  "roc_auc": 0.8646,
+  "num_samples": 200
+}

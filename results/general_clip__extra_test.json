@@ -1,0 +1,8 @@
+{
+  "method": "general_clip",
+  "dataset": "extra_test",
+  "model_file": "general_clip.joblib",
+  "accuracy": 0.795,
+  "roc_auc": 0.8722000000000001,
+  "num_samples": 200
+}

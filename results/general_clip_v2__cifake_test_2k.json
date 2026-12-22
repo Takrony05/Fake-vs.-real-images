@@ -1,0 +1,7 @@
+{
+  "method": "general_clip_v2",
+  "dataset": "cifake_test_2k",
+  "accuracy": 0.9285,
+  "roc_auc": 0.9741749999999999,
+  "num_samples": 2000
+}

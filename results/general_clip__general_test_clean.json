@@ -1,0 +1,22 @@
+{
+  "method": "general_clip",
+  "dataset": "general_test_clean",
+  "model_file": "general_clip.joblib",
+  "dedup_threshold": 0.95,
+  "accuracy": 0.9550252409362092,
+  "roc_auc": 0.9923040923040923,
+  "num_samples": 2179,
+  "unsure_rate": 0.051858650757228085,
+  "ai_missed": 58,
+  "real_flagged": 40,
+  "per_generator": {
+    "CompVis/stable-diffusion-v1-4": 0.9,
+    "DALL-E 3": 0.9782608695652174,
+    "DeepFloyd/IF-II-L-v1.0": 0.9555555555555556,
+    "Midjourney": 0.9795918367346939,
+    "real_photo": 0.9783163265306123,
+    "real_photo_pro": 0.9604130808950087,
+    "stabilityai/stable-diffusion-2-1-base": 0.8611111111111112,
+    "stabilityai/stable-diffusion-xl-base-1.0": 0.9720670391061452
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "method": "general_clip_v2",
+  "dataset": "general_test",
+  "accuracy": 0.9613152804642167,
+  "roc_auc": 0.9943744706594071,
+  "num_samples": 2585,
+  "per_generator": {
+    "real_photo": 0.978776529338327,
+    "DeepFloyd/IF-II-L-v1.0": 0.9555555555555556,
+    "stabilityai/stable-diffusion-xl-base-1.0": 0.9666666666666667,
+    "stabilityai/stable-diffusion-2-1-base": 0.8611111111111112,
+    "CompVis/stable-diffusion-v1-4": 0.9055555555555556,
+    "Midjourney": 0.9954545454545455,
+    "DALL-E 3": 0.9863636363636363,
+    "real_photo_pro": 0.9631410256410257
+  }
+}

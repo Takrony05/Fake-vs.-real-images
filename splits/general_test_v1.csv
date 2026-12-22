@@ -1,0 +1,1712 @@
+path,label,source,generator
+general/real/01197.jpg,0,coco2017:train2017/000000168434.jpg,real_photo
+general/real/r1_02352.jpg,0,coco2017:train2017/000000559006.jpg,real_photo
+general/real/r1_02095.jpg,0,coco2017:train2017/000000061862.jpg,real_photo
+general/fake/02127.jpg,1,elsa_d3:2849097037005:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_157329464.jpg,0,https://commons.wikimedia.org/wiki/File:Ginkgo-Blatt_--_2024_--_6855.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_04349.jpg,1,dalle-3-images[749],DALL-E 3
+general/fake/r1_03549.jpg,1,elsa_d3:2849427018413:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01214.jpg,0,coco2017:train2017/000000185930.jpg,real_photo
+general/fake/03187.jpg,1,dalle-3-images[387],DALL-E 3
+general/fake/r1_03773.jpg,1,midjourney-images[1573],Midjourney
+general/real/r1_01858.jpg,0,coco2017:train2017/000000173471.jpg,real_photo
+general/real/01062.jpg,0,coco2017:train2017/000000266099.jpg,real_photo
+general/real/01595.jpg,0,coco2017:train2017/000000249246.jpg,real_photo
+general/real/wm_25621794.jpg,0,https://commons.wikimedia.org/wiki/File:Castle_Combe_Circuit_MMB_D2.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00003.jpg,0,coco2017:train2017/000000135976.jpg,real_photo
+general/real/r1_00241.jpg,0,coco2017:train2017/000000447038.jpg,real_photo
+general/real/wm_148524954.jpg,0,https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_1655.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_03397.jpg,1,elsa_d3:2849408014787:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_02546.jpg,1,elsa_d3:2849204015257:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01129.jpg,0,coco2017:train2017/000000362127.jpg,real_photo
+general/real/r1_00617.jpg,0,coco2017:train2017/000000188078.jpg,real_photo
+general/fake/r1_02670.jpg,1,elsa_d3:2849252006537:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01720.jpg,0,coco2017:train2017/000000460781.jpg,real_photo
+general/real/wm_140464727.jpg,0,"https://commons.wikimedia.org/wiki/File:DLRG,_Interboot_2023,_Friedrichshafen_(P1130225).jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_01135.jpg,0,coco2017:train2017/000000146999.jpg,real_photo
+general/fake/01820.jpg,1,elsa_d3:2849006015324:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/01970.jpg,1,elsa_d3:2849078013959:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01196.jpg,0,coco2017:train2017/000000568502.jpg,real_photo
+general/real/r1_00705.jpg,0,coco2017:train2017/000000178748.jpg,real_photo
+general/real/01141.jpg,0,coco2017:train2017/000000101280.jpg,real_photo
+general/real/wm_18546609.jpg,0,https://commons.wikimedia.org/wiki/File:Acantholimon_libanoticum_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_25474948.jpg,0,"https://commons.wikimedia.org/wiki/File:Concesionario_de_Mercedes-Benz,_M%C3%BAnich,_Alemania,_2013-03-30,_DD_27.JPG (CC BY-SA 3.0)",real_photo_pro
+general/fake/02685.jpg,1,midjourney-images[1285],Midjourney
+general/real/wm_11471822.jpg,0,"https://commons.wikimedia.org/wiki/File:Hoslovice,_pole_p%C5%99i_sek%C3%A1n%C3%AD.JPG (CC BY-SA 3.0)",real_photo_pro
+general/real/r1_02011.jpg,0,coco2017:train2017/000000515660.jpg,real_photo
+general/real/r1_00104.jpg,0,coco2017:train2017/000000416489.jpg,real_photo
+general/real/r1_02144.jpg,0,coco2017:train2017/000000359234.jpg,real_photo
+general/real/01438.jpg,0,coco2017:train2017/000000138057.jpg,real_photo
+general/real/r1_00299.jpg,0,coco2017:train2017/000000287151.jpg,real_photo
+general/fake/r1_04210.jpg,1,dalle-3-images[610],DALL-E 3
+general/real/wm_29727927.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Emilie_Payot_et_Robert_Le_Dyable_3.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_03408.jpg,1,elsa_d3:2849408018139:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01885.jpg,0,coco2017:train2017/000000109370.jpg,real_photo
+general/fake/r1_03097.jpg,1,elsa_d3:2849321022606:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04217.jpg,1,dalle-3-images[617],DALL-E 3
+general/real/01484.jpg,0,coco2017:train2017/000000166358.jpg,real_photo
+general/real/r1_00281.jpg,0,coco2017:train2017/000000252203.jpg,real_photo
+general/real/r1_01982.jpg,0,coco2017:train2017/000000492886.jpg,real_photo
+general/fake/r1_03391.jpg,1,elsa_d3:2849408012819:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_147485818.jpg,0,"https://commons.wikimedia.org/wiki/File:Frost-covered_lifebuoy,_Lake_Siskiyou.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/01348.jpg,0,coco2017:train2017/000000343680.jpg,real_photo
+general/real/r1_01326.jpg,0,coco2017:train2017/000000463303.jpg,real_photo
+general/real/r1_00582.jpg,0,coco2017:train2017/000000419144.jpg,real_photo
+general/real/wm_49065289.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Cogden_Bridge.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01852.jpg,0,coco2017:train2017/000000268856.jpg,real_photo
+general/real/01212.jpg,0,coco2017:train2017/000000494140.jpg,real_photo
+general/real/01520.jpg,0,coco2017:train2017/000000008923.jpg,real_photo
+general/fake/01871.jpg,1,elsa_d3:2849050020335:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03857.jpg,1,midjourney-images[1657],Midjourney
+general/real/r1_01691.jpg,0,coco2017:train2017/000000469329.jpg,real_photo
+general/real/r1_00788.jpg,0,coco2017:train2017/000000212261.jpg,real_photo
+general/real/01534.jpg,0,coco2017:train2017/000000089355.jpg,real_photo
+general/real/wm_29909023.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Mubarak_Al_Rumaihi_et_Naomi_241_2.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00667.jpg,0,coco2017:train2017/000000049756.jpg,real_photo
+general/fake/02371.jpg,1,elsa_d3:2849164016205:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_88114956.jpg,0,https://commons.wikimedia.org/wiki/File:Illuminated_wooden_shelf_with_many_glass_jars_containing_cookies_for_sale_in_Tokyo.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00639.jpg,0,coco2017:train2017/000000295097.jpg,real_photo
+general/real/00234.jpg,0,coco2017:train2017/000000084982.jpg,real_photo
+general/real/01238.jpg,0,coco2017:train2017/000000523292.jpg,real_photo
+general/fake/r1_04163.jpg,1,dalle-3-images[563],DALL-E 3
+general/real/wm_29728177.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Kara_Chad_et_Alberto_II_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01402.jpg,0,coco2017:train2017/000000220214.jpg,real_photo
+general/real/01257.jpg,0,coco2017:train2017/000000029886.jpg,real_photo
+general/fake/r1_03753.jpg,1,midjourney-images[1553],Midjourney
+general/fake/03008.jpg,1,dalle-3-images[208],DALL-E 3
+general/real/01542.jpg,0,coco2017:train2017/000000528496.jpg,real_photo
+general/real/01077.jpg,0,coco2017:train2017/000000314193.jpg,real_photo
+general/real/00412.jpg,0,coco2017:train2017/000000042069.jpg,real_photo
+general/real/wm_27766090.jpg,0,https://commons.wikimedia.org/wiki/File:Two_Coracles_and_Tungabhadra_River.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/03183.jpg,1,dalle-3-images[383],DALL-E 3
+general/real/r1_02355.jpg,0,coco2017:train2017/000000478320.jpg,real_photo
+general/fake/02303.jpg,1,elsa_d3:2849149012550:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01439.jpg,0,coco2017:train2017/000000519055.jpg,real_photo
+general/real/r1_00221.jpg,0,coco2017:train2017/000000331268.jpg,real_photo
+general/real/r1_01546.jpg,0,coco2017:train2017/000000423410.jpg,real_photo
+general/real/01485.jpg,0,coco2017:train2017/000000292789.jpg,real_photo
+general/fake/03068.jpg,1,dalle-3-images[268],DALL-E 3
+general/real/r1_01504.jpg,0,coco2017:train2017/000000153288.jpg,real_photo
+general/real/r1_02155.jpg,0,coco2017:train2017/000000378672.jpg,real_photo
+general/real/r1_02178.jpg,0,coco2017:train2017/000000321861.jpg,real_photo
+general/fake/02628.jpg,1,midjourney-images[1228],Midjourney
+general/real/r1_01861.jpg,0,coco2017:train2017/000000444207.jpg,real_photo
+general/fake/r1_04038.jpg,1,dalle-3-images[438],DALL-E 3
+general/real/r1_00845.jpg,0,coco2017:train2017/000000039963.jpg,real_photo
+general/real/01115.jpg,0,coco2017:train2017/000000084460.jpg,real_photo
+general/real/wm_43315781.jpg,0,https://commons.wikimedia.org/wiki/File:Piazzetta_San_Marco_Venice_BLS.jpg (Public domain),real_photo_pro
+general/fake/r1_03567.jpg,1,elsa_d3:2849427024967:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01038.jpg,0,coco2017:train2017/000000168200.jpg,real_photo
+general/fake/01700.jpg,1,elsa_d3:2848993002219:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03890.jpg,1,midjourney-images[1690],Midjourney
+general/fake/02570.jpg,1,midjourney-images[1170],Midjourney
+general/real/r1_00306.jpg,0,coco2017:train2017/000000479440.jpg,real_photo
+general/real/r1_02027.jpg,0,coco2017:train2017/000000199634.jpg,real_photo
+general/fake/02243.jpg,1,elsa_d3:2849125009584:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00844.jpg,0,coco2017:train2017/000000363577.jpg,real_photo
+general/real/00474.jpg,0,coco2017:train2017/000000062151.jpg,real_photo
+general/real/00863.jpg,0,coco2017:train2017/000000457691.jpg,real_photo
+general/fake/02549.jpg,1,midjourney-images[1149],Midjourney
+general/real/00717.jpg,0,coco2017:train2017/000000409251.jpg,real_photo
+general/real/r1_00319.jpg,0,coco2017:train2017/000000522198.jpg,real_photo
+general/real/wm_25186690.jpg,0,https://commons.wikimedia.org/wiki/File:Child_working_selling_vegetables_in_downtown_Maracaibo.jpg (CC0),real_photo_pro
+general/fake/r1_03293.jpg,1,elsa_d3:2849368022139:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03663.jpg,1,midjourney-images[1463],Midjourney
+general/real/r1_01224.jpg,0,coco2017:train2017/000000309492.jpg,real_photo
+general/fake/02197.jpg,1,elsa_d3:2849101016885:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01208.jpg,0,coco2017:train2017/000000179611.jpg,real_photo
+general/real/r1_00076.jpg,0,coco2017:train2017/000000551910.jpg,real_photo
+general/real/01219.jpg,0,coco2017:train2017/000000481313.jpg,real_photo
+general/fake/r1_02457.jpg,1,elsa_d3:2849197007829:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02581.jpg,1,midjourney-images[1181],Midjourney
+general/real/r1_02040.jpg,0,coco2017:train2017/000000045208.jpg,real_photo
+general/fake/r1_03318.jpg,1,elsa_d3:2849393009040:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01144.jpg,0,coco2017:train2017/000000075923.jpg,real_photo
+general/real/r1_00599.jpg,0,coco2017:train2017/000000387328.jpg,real_photo
+general/fake/r1_03700.jpg,1,midjourney-images[1500],Midjourney
+general/fake/r1_03353.jpg,1,elsa_d3:2849408003284:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00398.jpg,0,coco2017:train2017/000000152192.jpg,real_photo
+general/fake/r1_04169.jpg,1,dalle-3-images[569],DALL-E 3
+general/real/00769.jpg,0,coco2017:train2017/000000113914.jpg,real_photo
+general/fake/01629.jpg,1,elsa_d3:2848900012753:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_150258589.jpg,0,"https://commons.wikimedia.org/wiki/File:Looking_down_Molenstraat_from_the_IJzeren_Brug_intersection,_Wetteren,_2024.jpg (CC0)",real_photo_pro
+general/real/r1_00185.jpg,0,coco2017:train2017/000000001577.jpg,real_photo
+general/real/00616.jpg,0,coco2017:train2017/000000507065.jpg,real_photo
+general/fake/02426.jpg,1,midjourney-images[1026],Midjourney
+general/fake/r1_03503.jpg,1,elsa_d3:2849427012983:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01076.jpg,0,coco2017:train2017/000000097249.jpg,real_photo
+general/fake/01623.jpg,1,elsa_d3:2848900009288:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01821.jpg,0,coco2017:train2017/000000331646.jpg,real_photo
+general/real/r1_00187.jpg,0,coco2017:train2017/000000066154.jpg,real_photo
+general/real/r1_00096.jpg,0,coco2017:train2017/000000241551.jpg,real_photo
+general/real/00563.jpg,0,coco2017:train2017/000000560108.jpg,real_photo
+general/real/wm_128335574.jpg,0,https://commons.wikimedia.org/wiki/File:Al_Sa%27a_Square_(DSC03620).jpg (CC BY 4.0),real_photo_pro
+general/real/r1_00832.jpg,0,coco2017:train2017/000000237463.jpg,real_photo
+general/fake/r1_03342.jpg,1,elsa_d3:2849408000351:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00317.jpg,0,coco2017:train2017/000000414679.jpg,real_photo
+general/real/01059.jpg,0,coco2017:train2017/000000430867.jpg,real_photo
+general/fake/r1_03638.jpg,1,midjourney-images[1438],Midjourney
+general/real/r1_00946.jpg,0,coco2017:train2017/000000024601.jpg,real_photo
+general/real/00114.jpg,0,coco2017:train2017/000000369763.jpg,real_photo
+general/real/01275.jpg,0,coco2017:train2017/000000055668.jpg,real_photo
+general/real/wm_11412320.jpg,0,https://commons.wikimedia.org/wiki/File:Snow_leopard_portrait-2010-07-09.jpg (CC BY-SA 2.0),real_photo_pro
+general/fake/02482.jpg,1,midjourney-images[1082],Midjourney
+general/real/r1_00965.jpg,0,coco2017:train2017/000000137809.jpg,real_photo
+general/real/r1_02046.jpg,0,coco2017:train2017/000000213429.jpg,real_photo
+general/real/wm_22204352.jpg,0,https://commons.wikimedia.org/wiki/File:Patio_de_los_Arrayanes_detail_Alhambra_Granada_Spain.jpg (CC0),real_photo_pro
+general/fake/02129.jpg,1,elsa_d3:2849097038751:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04128.jpg,1,dalle-3-images[528],DALL-E 3
+general/fake/r1_03671.jpg,1,midjourney-images[1471],Midjourney
+general/fake/01668.jpg,1,elsa_d3:2848987017020:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00200.jpg,0,coco2017:train2017/000000121041.jpg,real_photo
+general/fake/02078.jpg,1,elsa_d3:2849097019744:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_52069355.jpg,0,"https://commons.wikimedia.org/wiki/File:Pers%C3%A9polis,_Ir%C3%A1n,_2016-09-24,_DD_53.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_00541.jpg,0,coco2017:train2017/000000102159.jpg,real_photo
+general/fake/01758.jpg,1,elsa_d3:2848993024142:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02795.jpg,1,elsa_d3:2849269018369:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03164.jpg,1,elsa_d3:2849352022711:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/01868.jpg,1,elsa_d3:2849050020335:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00932.jpg,0,coco2017:train2017/000000307323.jpg,real_photo
+general/real/r1_02372.jpg,0,coco2017:train2017/000000020972.jpg,real_photo
+general/real/wm_54275838.jpg,0,"https://commons.wikimedia.org/wiki/File:Bruggetje_in_fietspad_naar_Langweerderwielen._Locatie,_Langweerderwielen_(Langwarder_Wielen)_en_omgeving_02.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/01482.jpg,0,coco2017:train2017/000000122542.jpg,real_photo
+general/real/r1_00038.jpg,0,coco2017:train2017/000000230982.jpg,real_photo
+general/fake/03016.jpg,1,dalle-3-images[216],DALL-E 3
+general/real/wm_10065875.jpg,0,https://commons.wikimedia.org/wiki/File:Antwerp_Central_Station_full_size.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/02034.jpg,1,elsa_d3:2849097010792:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00556.jpg,0,coco2017:train2017/000000288729.jpg,real_photo
+general/fake/r1_03991.jpg,1,midjourney-images[1791],Midjourney
+general/real/r1_00597.jpg,0,coco2017:train2017/000000568040.jpg,real_photo
+general/real/01119.jpg,0,coco2017:train2017/000000423256.jpg,real_photo
+general/fake/r1_02705.jpg,1,elsa_d3:2849252022988:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00924.jpg,0,coco2017:train2017/000000335153.jpg,real_photo
+general/fake/r1_03977.jpg,1,midjourney-images[1777],Midjourney
+general/real/wm_29728175.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Kara_Chad_et_Alberto_II.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_02088.jpg,0,coco2017:train2017/000000232488.jpg,real_photo
+general/real/01081.jpg,0,coco2017:train2017/000000132982.jpg,real_photo
+general/real/r1_01269.jpg,0,coco2017:train2017/000000184667.jpg,real_photo
+general/real/01445.jpg,0,coco2017:train2017/000000131280.jpg,real_photo
+general/real/wm_43336500.jpg,0,"https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg (Public domain)",real_photo_pro
+general/fake/r1_03921.jpg,1,midjourney-images[1721],Midjourney
+general/real/r1_01382.jpg,0,coco2017:train2017/000000330018.jpg,real_photo
+general/real/r1_00635.jpg,0,coco2017:train2017/000000286606.jpg,real_photo
+general/fake/r1_03981.jpg,1,midjourney-images[1781],Midjourney
+general/real/00499.jpg,0,coco2017:train2017/000000227879.jpg,real_photo
+general/real/r1_01541.jpg,0,coco2017:train2017/000000191981.jpg,real_photo
+general/fake/03149.jpg,1,dalle-3-images[349],DALL-E 3
+general/real/00675.jpg,0,coco2017:train2017/000000177941.jpg,real_photo
+general/real/r1_01248.jpg,0,coco2017:train2017/000000147872.jpg,real_photo
+general/real/wm_202699300.jpg,0,https://commons.wikimedia.org/wiki/File:Hitohira_Kikuchiyo_Ren_Silver_No._3_Gyuto_210mm_Ebony_Handle_(2026)-104A9181.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/03116.jpg,1,dalle-3-images[316],DALL-E 3
+general/real/01443.jpg,0,coco2017:train2017/000000432146.jpg,real_photo
+general/fake/02512.jpg,1,midjourney-images[1112],Midjourney
+general/real/r1_00461.jpg,0,coco2017:train2017/000000252940.jpg,real_photo
+general/fake/r1_03612.jpg,1,midjourney-images[1412],Midjourney
+general/real/r1_00355.jpg,0,coco2017:train2017/000000104340.jpg,real_photo
+general/real/r1_02379.jpg,0,coco2017:train2017/000000260896.jpg,real_photo
+general/real/r1_02388.jpg,0,coco2017:train2017/000000219174.jpg,real_photo
+general/fake/r1_04361.jpg,1,dalle-3-images[761],DALL-E 3
+general/real/r1_01813.jpg,0,coco2017:train2017/000000108051.jpg,real_photo
+general/real/00804.jpg,0,coco2017:train2017/000000133698.jpg,real_photo
+general/real/r1_01508.jpg,0,coco2017:train2017/000000412813.jpg,real_photo
+general/fake/01769.jpg,1,elsa_d3:2849006000268:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_02210.jpg,0,coco2017:train2017/000000326726.jpg,real_photo
+general/fake/02597.jpg,1,midjourney-images[1197],Midjourney
+general/real/wm_72952596.jpg,0,https://commons.wikimedia.org/wiki/File:20180915_-_European_Rover_Challenge_-_1531_9129_DxO.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00885.jpg,0,coco2017:train2017/000000448897.jpg,real_photo
+general/real/r1_02032.jpg,0,coco2017:train2017/000000390137.jpg,real_photo
+general/fake/03134.jpg,1,dalle-3-images[334],DALL-E 3
+general/real/00190.jpg,0,coco2017:train2017/000000281455.jpg,real_photo
+general/fake/r1_02820.jpg,1,elsa_d3:2849269024583:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01040.jpg,0,coco2017:train2017/000000209347.jpg,real_photo
+general/real/wm_29908709.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Cameron_Hanley_et_Dundee_vd_Dwerse_Hagen_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_03896.jpg,1,midjourney-images[1696],Midjourney
+general/real/01515.jpg,0,coco2017:train2017/000000257870.jpg,real_photo
+general/real/r1_00539.jpg,0,coco2017:train2017/000000527163.jpg,real_photo
+general/real/r1_01344.jpg,0,coco2017:train2017/000000391161.jpg,real_photo
+general/fake/r1_03296.jpg,1,elsa_d3:2849393002581:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02026.jpg,0,coco2017:train2017/000000062510.jpg,real_photo
+general/fake/r1_04086.jpg,1,dalle-3-images[486],DALL-E 3
+general/real/r1_01655.jpg,0,coco2017:train2017/000000271259.jpg,real_photo
+general/real/01300.jpg,0,coco2017:train2017/000000181267.jpg,real_photo
+general/fake/r1_03175.jpg,1,elsa_d3:2849355001587:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_23080217.jpg,0,https://commons.wikimedia.org/wiki/File:Adenium_obesum_02.JPG (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00918.jpg,0,coco2017:train2017/000000298622.jpg,real_photo
+general/real/01153.jpg,0,coco2017:train2017/000000043133.jpg,real_photo
+general/real/wm_143571499.jpg,0,https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_smiling_girl_hugging_her_dog_at_golden_hour_in_Laos.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00595.jpg,0,coco2017:train2017/000000514083.jpg,real_photo
+general/real/wm_162680917.jpg,0,https://commons.wikimedia.org/wiki/File:Pork_and_tamago_onigiri_001.jpg (CC0),real_photo_pro
+general/fake/r1_02485.jpg,1,elsa_d3:2849197015541:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01552.jpg,0,coco2017:train2017/000000273708.jpg,real_photo
+general/fake/r1_03510.jpg,1,elsa_d3:2849427014097:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01622.jpg,0,coco2017:train2017/000000503978.jpg,real_photo
+general/real/r1_00923.jpg,0,coco2017:train2017/000000341118.jpg,real_photo
+general/real/r1_00043.jpg,0,coco2017:train2017/000000355179.jpg,real_photo
+general/fake/r1_03733.jpg,1,midjourney-images[1533],Midjourney
+general/real/wm_65928509.jpg,0,https://commons.wikimedia.org/wiki/File:2018-01-27_-_Ester_Bejarano_-_3080.jpg (CC BY-SA 3.0 de),real_photo_pro
+general/fake/r1_02946.jpg,1,elsa_d3:2849288015391:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01794.jpg,0,coco2017:train2017/000000266727.jpg,real_photo
+general/real/00201.jpg,0,coco2017:train2017/000000156397.jpg,real_photo
+general/real/01522.jpg,0,coco2017:train2017/000000123642.jpg,real_photo
+general/real/wm_175285392.jpg,0,https://commons.wikimedia.org/wiki/File:Dolmen_de_Perignagol_I_(21).jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00153.jpg,0,coco2017:train2017/000000207797.jpg,real_photo
+general/real/00197.jpg,0,coco2017:train2017/000000459374.jpg,real_photo
+general/real/00648.jpg,0,coco2017:train2017/000000154971.jpg,real_photo
+general/fake/02618.jpg,1,midjourney-images[1218],Midjourney
+general/fake/02790.jpg,1,midjourney-images[1390],Midjourney
+general/real/r1_01769.jpg,0,coco2017:train2017/000000245094.jpg,real_photo
+general/fake/r1_03747.jpg,1,midjourney-images[1547],Midjourney
+general/fake/r1_02787.jpg,1,elsa_d3:2849269016990:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01093.jpg,0,coco2017:train2017/000000360170.jpg,real_photo
+general/real/01020.jpg,0,coco2017:train2017/000000116279.jpg,real_photo
+general/real/r1_00724.jpg,0,coco2017:train2017/000000489605.jpg,real_photo
+general/fake/r1_02742.jpg,1,elsa_d3:2849269003057:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01013.jpg,0,coco2017:train2017/000000225352.jpg,real_photo
+general/real/r1_01518.jpg,0,coco2017:train2017/000000017364.jpg,real_photo
+general/fake/r1_02977.jpg,1,elsa_d3:2849288022366:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01956.jpg,0,coco2017:train2017/000000193194.jpg,real_photo
+general/fake/r1_03630.jpg,1,midjourney-images[1430],Midjourney
+general/real/r1_00049.jpg,0,coco2017:train2017/000000050882.jpg,real_photo
+general/fake/02212.jpg,1,elsa_d3:2849125000573:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00851.jpg,0,coco2017:train2017/000000453756.jpg,real_photo
+general/real/wm_108076805.jpg,0,https://commons.wikimedia.org/wiki/File:Ambigram_Escher_and_tessellation_background_-_photomontage_with_reversible_hands.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00793.jpg,0,coco2017:train2017/000000413358.jpg,real_photo
+general/real/01540.jpg,0,coco2017:train2017/000000480210.jpg,real_photo
+general/real/r1_00031.jpg,0,coco2017:train2017/000000226542.jpg,real_photo
+general/fake/r1_02637.jpg,1,elsa_d3:2849235026770:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_74102845.jpg,0,https://commons.wikimedia.org/wiki/File:Ganzenveer_bedekt_met_dauw._(d.j.b.)_01.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_02730.jpg,1,elsa_d3:2849252031750:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03215.jpg,1,elsa_d3:2849355014422:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00194.jpg,0,coco2017:train2017/000000386559.jpg,real_photo
+general/fake/r1_03494.jpg,1,elsa_d3:2849427010251:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01961.jpg,0,coco2017:train2017/000000514097.jpg,real_photo
+general/real/r1_01440.jpg,0,coco2017:train2017/000000236162.jpg,real_photo
+general/real/00953.jpg,0,coco2017:train2017/000000058079.jpg,real_photo
+general/fake/r1_02595.jpg,1,elsa_d3:2849235013495:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_04004.jpg,1,dalle-3-images[404],DALL-E 3
+general/fake/02221.jpg,1,elsa_d3:2849125002124:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04256.jpg,1,dalle-3-images[656],DALL-E 3
+general/real/wm_84863311.jpg,0,"https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Queen_Victoria_Market_--_2019_--_1542.jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/r1_02462.jpg,1,elsa_d3:2849197010266:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02553.jpg,1,midjourney-images[1153],Midjourney
+general/real/r1_01540.jpg,0,coco2017:train2017/000000456825.jpg,real_photo
+general/fake/02783.jpg,1,midjourney-images[1383],Midjourney
+general/real/r1_01962.jpg,0,coco2017:train2017/000000526723.jpg,real_photo
+general/fake/r1_04274.jpg,1,dalle-3-images[674],DALL-E 3
+general/real/00659.jpg,0,coco2017:train2017/000000542959.jpg,real_photo
+general/real/00884.jpg,0,coco2017:train2017/000000284042.jpg,real_photo
+general/fake/02344.jpg,1,elsa_d3:2849164012733:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03974.jpg,1,midjourney-images[1774],Midjourney
+general/fake/r1_03086.jpg,1,elsa_d3:2849321021633:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00694.jpg,0,coco2017:train2017/000000415179.jpg,real_photo
+general/fake/r1_03956.jpg,1,midjourney-images[1756],Midjourney
+general/fake/02584.jpg,1,midjourney-images[1184],Midjourney
+general/real/wm_30339409.jpg,0,"https://commons.wikimedia.org/wiki/File:Amanecer_en_Huitzila,_M%C3%A9xico,_2013-10-10,_DD_01.JPG (CC BY-SA 3.0)",real_photo_pro
+general/real/00466.jpg,0,coco2017:train2017/000000002684.jpg,real_photo
+general/fake/01644.jpg,1,elsa_d3:2848987002161:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_02402.jpg,1,elsa_d3:2849165011042:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02109.jpg,1,elsa_d3:2849097034050:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00083.jpg,0,coco2017:train2017/000000028192.jpg,real_photo
+general/fake/01677.jpg,1,elsa_d3:2848987022496:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02592.jpg,1,midjourney-images[1192],Midjourney
+general/real/r1_00035.jpg,0,coco2017:train2017/000000188434.jpg,real_photo
+general/real/00763.jpg,0,coco2017:train2017/000000078707.jpg,real_photo
+general/fake/r1_04257.jpg,1,dalle-3-images[657],DALL-E 3
+general/real/00089.jpg,0,coco2017:train2017/000000138246.jpg,real_photo
+general/real/00537.jpg,0,coco2017:train2017/000000397773.jpg,real_photo
+general/real/r1_01836.jpg,0,coco2017:train2017/000000139917.jpg,real_photo
+general/real/wm_27679066.jpg,0,https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01786.jpg,0,coco2017:train2017/000000563712.jpg,real_photo
+general/fake/r1_02886.jpg,1,elsa_d3:2849281018899:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_02246.jpg,0,coco2017:train2017/000000300994.jpg,real_photo
+general/real/r1_01376.jpg,0,coco2017:train2017/000000133611.jpg,real_photo
+general/fake/r1_04347.jpg,1,dalle-3-images[747],DALL-E 3
+general/real/r1_00122.jpg,0,coco2017:train2017/000000578861.jpg,real_photo
+general/real/r1_02153.jpg,0,coco2017:train2017/000000084200.jpg,real_photo
+general/real/r1_01052.jpg,0,coco2017:train2017/000000244218.jpg,real_photo
+general/fake/r1_04047.jpg,1,dalle-3-images[447],DALL-E 3
+general/real/01139.jpg,0,coco2017:train2017/000000049115.jpg,real_photo
+general/real/r1_01899.jpg,0,coco2017:train2017/000000134940.jpg,real_photo
+general/fake/02524.jpg,1,midjourney-images[1124],Midjourney
+general/fake/r1_02548.jpg,1,elsa_d3:2849204015767:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00600.jpg,0,coco2017:train2017/000000399012.jpg,real_photo
+general/fake/01998.jpg,1,elsa_d3:2849078019066:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02474.jpg,1,elsa_d3:2849197012844:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02524.jpg,1,elsa_d3:2849204003280:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02135.jpg,0,coco2017:train2017/000000365542.jpg,real_photo
+general/real/00095.jpg,0,coco2017:train2017/000000268556.jpg,real_photo
+general/real/01167.jpg,0,coco2017:train2017/000000284594.jpg,real_photo
+general/fake/r1_04090.jpg,1,dalle-3-images[490],DALL-E 3
+general/real/wm_151161476.jpg,0,"https://commons.wikimedia.org/wiki/File:High_Street_at_the_Ashley_Road_and_Waterloo_Road_intersection,_Epsom,_2024.jpg (CC0)",real_photo_pro
+general/fake/02199.jpg,1,elsa_d3:2849101016885:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00639.jpg,0,coco2017:train2017/000000094194.jpg,real_photo
+general/fake/r1_03333.jpg,1,elsa_d3:2849393019832:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03894.jpg,1,midjourney-images[1694],Midjourney
+general/fake/02368.jpg,1,elsa_d3:2849164016205:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02146.jpg,0,coco2017:train2017/000000376236.jpg,real_photo
+general/fake/02370.jpg,1,elsa_d3:2849164016205:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03892.jpg,1,midjourney-images[1692],Midjourney
+general/real/r1_01206.jpg,0,coco2017:train2017/000000024845.jpg,real_photo
+general/fake/01766.jpg,1,elsa_d3:2849006000225:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/01649.jpg,1,elsa_d3:2848987004791:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03243.jpg,1,elsa_d3:2849368006856:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00854.jpg,0,coco2017:train2017/000000162156.jpg,real_photo
+general/real/r1_01512.jpg,0,coco2017:train2017/000000135975.jpg,real_photo
+general/real/r1_01584.jpg,0,coco2017:train2017/000000200143.jpg,real_photo
+general/fake/r1_04214.jpg,1,dalle-3-images[614],DALL-E 3
+general/fake/02720.jpg,1,midjourney-images[1320],Midjourney
+general/real/r1_02317.jpg,0,coco2017:train2017/000000465257.jpg,real_photo
+general/fake/r1_02743.jpg,1,elsa_d3:2849269003057:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_26759400.jpg,0,https://commons.wikimedia.org/wiki/File:Armeria_June_2013-3.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_02793.jpg,1,elsa_d3:2849269018369:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03253.jpg,1,elsa_d3:2849368010072:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03419.jpg,1,elsa_d3:2849408020782:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02013.jpg,1,elsa_d3:2849078021516:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02189.jpg,1,elsa_d3:2849101011811:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03360.jpg,1,elsa_d3:2849408003788:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03199.jpg,1,elsa_d3:2849355009047:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_02043.jpg,0,coco2017:train2017/000000194594.jpg,real_photo
+general/fake/r1_04273.jpg,1,dalle-3-images[673],DALL-E 3
+general/fake/02036.jpg,1,elsa_d3:2849097011544:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_17243445.jpg,0,https://commons.wikimedia.org/wiki/File:Fil%C3%A9s_de_v%C3%A9hicules_sur_l%27autoroute_A36_%C3%A0_Brognard.jpg (CC BY 3.0),real_photo_pro
+general/real/00586.jpg,0,coco2017:train2017/000000041369.jpg,real_photo
+general/real/wm_83953694.jpg,0,https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_10.-Oktober-Stra%C3%9Fe_Parkplatz_f%C3%BCr_Bootsanh%C3%A4nger_Segelboot-Bug_10112019_7324.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_02103.jpg,0,coco2017:train2017/000000001029.jpg,real_photo
+general/fake/02210.jpg,1,elsa_d3:2849101019639:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03321.jpg,1,elsa_d3:2849393012390:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01101.jpg,0,coco2017:train2017/000000268927.jpg,real_photo
+general/real/00646.jpg,0,coco2017:train2017/000000153570.jpg,real_photo
+general/real/r1_00438.jpg,0,coco2017:train2017/000000300246.jpg,real_photo
+general/real/r1_01468.jpg,0,coco2017:train2017/000000539874.jpg,real_photo
+general/real/01434.jpg,0,coco2017:train2017/000000561437.jpg,real_photo
+general/fake/r1_02553.jpg,1,elsa_d3:2849211002282:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_02281.jpg,0,coco2017:train2017/000000205054.jpg,real_photo
+general/real/wm_163103019.jpg,0,https://commons.wikimedia.org/wiki/File:Hrodna_Savieckaja_Str_10_2023-06-25_5479.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_45176938.jpg,0,"https://commons.wikimedia.org/wiki/File:Bydgoszcz,_Przysta%C5%84_Bydgoszcz,_okna.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_01462.jpg,0,coco2017:train2017/000000123244.jpg,real_photo
+general/fake/r1_02826.jpg,1,elsa_d3:2849281002879:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01465.jpg,0,coco2017:train2017/000000557562.jpg,real_photo
+general/fake/02369.jpg,1,elsa_d3:2849164016205:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03673.jpg,1,midjourney-images[1473],Midjourney
+general/real/r1_00614.jpg,0,coco2017:train2017/000000092534.jpg,real_photo
+general/real/r1_01739.jpg,0,coco2017:train2017/000000334332.jpg,real_photo
+general/real/00130.jpg,0,coco2017:train2017/000000437370.jpg,real_photo
+general/fake/r1_04125.jpg,1,dalle-3-images[525],DALL-E 3
+general/fake/01853.jpg,1,elsa_d3:2849050015823:gen1,CompVis/stable-diffusion-v1-4
+general/fake/01713.jpg,1,elsa_d3:2848993006838:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01696.jpg,0,coco2017:train2017/000000133327.jpg,real_photo
+general/fake/r1_03481.jpg,1,elsa_d3:2849427007786:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00717.jpg,0,coco2017:train2017/000000228580.jpg,real_photo
+general/real/01297.jpg,0,coco2017:train2017/000000218716.jpg,real_photo
+general/real/00580.jpg,0,coco2017:train2017/000000234500.jpg,real_photo
+general/fake/02325.jpg,1,elsa_d3:2849164008425:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03456.jpg,1,elsa_d3:2849408028085:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01689.jpg,0,coco2017:train2017/000000028692.jpg,real_photo
+general/real/wm_2987308.jpg,0,https://commons.wikimedia.org/wiki/File:AchenseeWinter01.JPG (CC BY-SA 2.5),real_photo_pro
+general/fake/02970.jpg,1,dalle-3-images[170],DALL-E 3
+general/real/r1_00182.jpg,0,coco2017:train2017/000000011712.jpg,real_photo
+general/fake/r1_04046.jpg,1,dalle-3-images[446],DALL-E 3
+general/fake/02184.jpg,1,elsa_d3:2849101009821:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00064.jpg,0,coco2017:train2017/000000387362.jpg,real_photo
+general/real/wm_20771891.jpg,0,https://commons.wikimedia.org/wiki/File:360%C2%B0_Panorama_auf_der_Roggalspitze_2673_m.jpg (CC BY-SA 2.5),real_photo_pro
+general/real/01152.jpg,0,coco2017:train2017/000000480205.jpg,real_photo
+general/real/wm_42115285.jpg,0,"https://commons.wikimedia.org/wiki/File:Perro_tomando_el_sol,_Ipiales,_Colombia,_2015-07-21,_DD_06.JPG (CC BY-SA 4.0)",real_photo_pro
+general/real/wm_93866604.jpg,0,https://commons.wikimedia.org/wiki/File:02020_0028_(2)_Equality_March_2020_in_Katowice.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_03994.jpg,1,midjourney-images[1794],Midjourney
+general/fake/r1_04182.jpg,1,dalle-3-images[582],DALL-E 3
+general/fake/01835.jpg,1,elsa_d3:2849050001645:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00872.jpg,0,coco2017:train2017/000000558524.jpg,real_photo
+general/real/r1_00087.jpg,0,coco2017:train2017/000000393031.jpg,real_photo
+general/fake/02993.jpg,1,dalle-3-images[193],DALL-E 3
+general/real/00369.jpg,0,coco2017:train2017/000000421478.jpg,real_photo
+general/real/r1_00323.jpg,0,coco2017:train2017/000000490582.jpg,real_photo
+general/real/r1_00937.jpg,0,coco2017:train2017/000000291245.jpg,real_photo
+general/fake/02451.jpg,1,midjourney-images[1051],Midjourney
+general/fake/02697.jpg,1,midjourney-images[1297],Midjourney
+general/real/00683.jpg,0,coco2017:train2017/000000226278.jpg,real_photo
+general/fake/r1_03177.jpg,1,elsa_d3:2849355001774:gen1,CompVis/stable-diffusion-v1-4
+general/real/01408.jpg,0,coco2017:train2017/000000469961.jpg,real_photo
+general/fake/r1_02460.jpg,1,elsa_d3:2849197010266:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03071.jpg,1,elsa_d3:2849321019097:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_42131091.jpg,0,https://commons.wikimedia.org/wiki/File:15-07-12-Ciclistas-en-Mexico-RalfR-N3S_8968.jpg (GFDL 1.2),real_photo_pro
+general/real/r1_01060.jpg,0,coco2017:train2017/000000101414.jpg,real_photo
+general/real/r1_01338.jpg,0,coco2017:train2017/000000049763.jpg,real_photo
+general/real/r1_02290.jpg,0,coco2017:train2017/000000259136.jpg,real_photo
+general/fake/r1_03407.jpg,1,elsa_d3:2849408017115:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01131.jpg,0,coco2017:train2017/000000557677.jpg,real_photo
+general/real/00992.jpg,0,coco2017:train2017/000000319345.jpg,real_photo
+general/real/r1_00034.jpg,0,coco2017:train2017/000000056701.jpg,real_photo
+general/fake/r1_03633.jpg,1,midjourney-images[1433],Midjourney
+general/real/r1_01473.jpg,0,coco2017:train2017/000000556131.jpg,real_photo
+general/real/r1_02174.jpg,0,coco2017:train2017/000000089909.jpg,real_photo
+general/real/r1_01177.jpg,0,coco2017:train2017/000000372495.jpg,real_photo
+general/fake/r1_03451.jpg,1,elsa_d3:2849408025616:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_19032268.jpg,0,https://commons.wikimedia.org/wiki/File:Acca_sellowiana-IMG_0248.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/02390.jpg,1,elsa_d3:2849165004913:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00835.jpg,0,coco2017:train2017/000000183715.jpg,real_photo
+general/real/wm_145740330.jpg,0,https://commons.wikimedia.org/wiki/File:Drying_squid_at_Daepo_Port_01.jpg (CC0),real_photo_pro
+general/real/wm_61361338.jpg,0,https://commons.wikimedia.org/wiki/File:Alone_in_the_unspoilt_wilderness_(Unsplash).jpg (CC0),real_photo_pro
+general/fake/r1_04131.jpg,1,dalle-3-images[531],DALL-E 3
+general/real/r1_00678.jpg,0,coco2017:train2017/000000369294.jpg,real_photo
+general/real/r1_00263.jpg,0,coco2017:train2017/000000214727.jpg,real_photo
+general/fake/02468.jpg,1,midjourney-images[1068],Midjourney
+general/real/r1_01880.jpg,0,coco2017:train2017/000000532747.jpg,real_photo
+general/fake/01603.jpg,1,elsa_d3:2848878015413:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02948.jpg,1,elsa_d3:2849288018293:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03322.jpg,1,elsa_d3:2849393012390:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02855.jpg,1,elsa_d3:2849281008164:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00944.jpg,0,coco2017:train2017/000000150639.jpg,real_photo
+general/real/01227.jpg,0,coco2017:train2017/000000543566.jpg,real_photo
+general/fake/r1_02459.jpg,1,elsa_d3:2849197007829:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01395.jpg,0,coco2017:train2017/000000433182.jpg,real_photo
+general/fake/r1_03453.jpg,1,elsa_d3:2849408026004:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02280.jpg,1,elsa_d3:2849149006963:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/01060.jpg,0,coco2017:train2017/000000397863.jpg,real_photo
+general/real/00835.jpg,0,coco2017:train2017/000000410337.jpg,real_photo
+general/real/r1_00386.jpg,0,coco2017:train2017/000000034904.jpg,real_photo
+general/fake/02944.jpg,1,dalle-3-images[144],DALL-E 3
+general/fake/r1_02957.jpg,1,elsa_d3:2849288018945:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03676.jpg,1,midjourney-images[1476],Midjourney
+general/fake/01776.jpg,1,elsa_d3:2849006001758:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_02988.jpg,1,elsa_d3:2849288023769:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01819.jpg,0,coco2017:train2017/000000323356.jpg,real_photo
+general/fake/02217.jpg,1,elsa_d3:2849125001170:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03312.jpg,1,elsa_d3:2849393007790:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00833.jpg,0,coco2017:train2017/000000137658.jpg,real_photo
+general/real/r1_01619.jpg,0,coco2017:train2017/000000277440.jpg,real_photo
+general/real/wm_148435499.jpg,0,https://commons.wikimedia.org/wiki/File:Head_Miniature_Poodle_Mysore_May24_A7CR_00091.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_15908164.jpg,0,https://commons.wikimedia.org/wiki/File:2011-07-25_21-30-17-flower.jpg (CC BY 3.0),real_photo_pro
+general/real/r1_00082.jpg,0,coco2017:train2017/000000160580.jpg,real_photo
+general/real/r1_01757.jpg,0,coco2017:train2017/000000275374.jpg,real_photo
+general/fake/r1_03214.jpg,1,elsa_d3:2849355014422:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00752.jpg,0,coco2017:train2017/000000194525.jpg,real_photo
+general/fake/r1_03899.jpg,1,midjourney-images[1699],Midjourney
+general/fake/03001.jpg,1,dalle-3-images[201],DALL-E 3
+general/real/wm_326254.jpg,0,https://commons.wikimedia.org/wiki/File:A_smoky_day_at_the_Sugar_Bowl--Hupa.jpg (Public domain),real_photo_pro
+general/real/r1_01864.jpg,0,coco2017:train2017/000000520430.jpg,real_photo
+general/fake/02578.jpg,1,midjourney-images[1178],Midjourney
+general/real/01243.jpg,0,coco2017:train2017/000000100000.jpg,real_photo
+general/fake/r1_04286.jpg,1,dalle-3-images[686],DALL-E 3
+general/real/r1_01173.jpg,0,coco2017:train2017/000000290078.jpg,real_photo
+general/fake/02206.jpg,1,elsa_d3:2849101019446:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_04094.jpg,1,dalle-3-images[494],DALL-E 3
+general/fake/01795.jpg,1,elsa_d3:2849006006068:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03610.jpg,1,midjourney-images[1410],Midjourney
+general/fake/r1_03329.jpg,1,elsa_d3:2849393018652:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_50786887.jpg,0,https://commons.wikimedia.org/wiki/File:A_bad_sales_day.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02812.jpg,1,dalle-3-images[12],DALL-E 3
+general/real/r1_01846.jpg,0,coco2017:train2017/000000244159.jpg,real_photo
+general/fake/r1_03586.jpg,1,elsa_d3:2849467005815:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/01918.jpg,1,elsa_d3:2849078005567:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_7179352.jpg,0,https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg (CC BY 3.0),real_photo_pro
+general/fake/01674.jpg,1,elsa_d3:2848987018761:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03984.jpg,1,midjourney-images[1784],Midjourney
+general/real/00815.jpg,0,coco2017:train2017/000000043635.jpg,real_photo
+general/real/r1_00465.jpg,0,coco2017:train2017/000000471737.jpg,real_photo
+general/real/r1_00086.jpg,0,coco2017:train2017/000000280036.jpg,real_photo
+general/real/r1_00095.jpg,0,coco2017:train2017/000000360447.jpg,real_photo
+general/fake/03077.jpg,1,dalle-3-images[277],DALL-E 3
+general/fake/r1_03473.jpg,1,elsa_d3:2849427004516:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_02621.jpg,1,elsa_d3:2849235020674:gen1,CompVis/stable-diffusion-v1-4
+general/real/01568.jpg,0,coco2017:train2017/000000442031.jpg,real_photo
+general/real/01306.jpg,0,coco2017:train2017/000000391300.jpg,real_photo
+general/real/00681.jpg,0,coco2017:train2017/000000353830.jpg,real_photo
+general/real/r1_01878.jpg,0,coco2017:train2017/000000485740.jpg,real_photo
+general/real/00625.jpg,0,coco2017:train2017/000000292301.jpg,real_photo
+general/real/r1_01035.jpg,0,coco2017:train2017/000000484721.jpg,real_photo
+general/real/01015.jpg,0,coco2017:train2017/000000139168.jpg,real_photo
+general/fake/r1_02859.jpg,1,elsa_d3:2849281010307:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_22750289.jpg,0,https://commons.wikimedia.org/wiki/File:Stanford_Oval_May_2011_panorama.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/01500.jpg,0,coco2017:train2017/000000057224.jpg,real_photo
+general/real/r1_01460.jpg,0,coco2017:train2017/000000122229.jpg,real_photo
+general/real/r1_01016.jpg,0,coco2017:train2017/000000185781.jpg,real_photo
+general/real/r1_01417.jpg,0,coco2017:train2017/000000460813.jpg,real_photo
+general/real/r1_01209.jpg,0,coco2017:train2017/000000202748.jpg,real_photo
+general/real/00825.jpg,0,coco2017:train2017/000000294119.jpg,real_photo
+general/fake/r1_03552.jpg,1,elsa_d3:2849427019714:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00637.jpg,0,coco2017:train2017/000000035778.jpg,real_photo
+general/real/r1_00485.jpg,0,coco2017:train2017/000000067757.jpg,real_photo
+general/fake/r1_03429.jpg,1,elsa_d3:2849408022860:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04254.jpg,1,dalle-3-images[654],DALL-E 3
+general/fake/r1_03249.jpg,1,elsa_d3:2849368007173:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01704.jpg,0,coco2017:train2017/000000183843.jpg,real_photo
+general/fake/02296.jpg,1,elsa_d3:2849149011984:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03824.jpg,1,midjourney-images[1624],Midjourney
+general/fake/r1_03693.jpg,1,midjourney-images[1493],Midjourney
+general/real/r1_00219.jpg,0,coco2017:train2017/000000051533.jpg,real_photo
+general/fake/02348.jpg,1,elsa_d3:2849164012757:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00157.jpg,0,coco2017:train2017/000000127801.jpg,real_photo
+general/fake/r1_04052.jpg,1,dalle-3-images[452],DALL-E 3
+general/real/r1_01817.jpg,0,coco2017:train2017/000000014591.jpg,real_photo
+general/real/wm_782481.jpg,0,https://commons.wikimedia.org/wiki/File:Earwax_on_swab.jpg (GFDL 1.2),real_photo_pro
+general/real/r1_01080.jpg,0,coco2017:train2017/000000513066.jpg,real_photo
+general/real/wm_28942287.jpg,0,https://commons.wikimedia.org/wiki/File:13-06_Budapest_Dancing_Show.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/01528.jpg,0,coco2017:train2017/000000315641.jpg,real_photo
+general/fake/r1_03467.jpg,1,elsa_d3:2849427000217:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03609.jpg,1,midjourney-images[1409],Midjourney
+general/real/r1_02387.jpg,0,coco2017:train2017/000000224907.jpg,real_photo
+general/fake/01618.jpg,1,elsa_d3:2848900004513:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03386.jpg,1,elsa_d3:2849408011906:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02989.jpg,1,dalle-3-images[189],DALL-E 3
+general/real/r1_01874.jpg,0,coco2017:train2017/000000275661.jpg,real_photo
+general/fake/02693.jpg,1,midjourney-images[1293],Midjourney
+general/real/wm_25591784.jpg,0,https://commons.wikimedia.org/wiki/File:Arctotheca_April_2013-3.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01174.jpg,0,coco2017:train2017/000000282658.jpg,real_photo
+general/real/r1_00969.jpg,0,coco2017:train2017/000000340503.jpg,real_photo
+general/fake/r1_02771.jpg,1,elsa_d3:2849269013761:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00154.jpg,0,coco2017:train2017/000000179558.jpg,real_photo
+general/real/r1_01519.jpg,0,coco2017:train2017/000000086215.jpg,real_photo
+general/fake/r1_02919.jpg,1,elsa_d3:2849288008723:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03314.jpg,1,elsa_d3:2849393007790:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_40172264.jpg,0,https://commons.wikimedia.org/wiki/File:Brooklyn_Botanic_Garden_New_York_May_2015_003.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/01327.jpg,0,coco2017:train2017/000000213421.jpg,real_photo
+general/real/r1_00731.jpg,0,coco2017:train2017/000000211498.jpg,real_photo
+general/fake/r1_03893.jpg,1,midjourney-images[1693],Midjourney
+general/real/r1_02173.jpg,0,coco2017:train2017/000000352476.jpg,real_photo
+general/real/01390.jpg,0,coco2017:train2017/000000574796.jpg,real_photo
+general/fake/r1_03601.jpg,1,midjourney-images[1401],Midjourney
+general/real/01296.jpg,0,coco2017:train2017/000000267643.jpg,real_photo
+general/real/r1_02225.jpg,0,coco2017:train2017/000000356456.jpg,real_photo
+general/real/r1_00736.jpg,0,coco2017:train2017/000000489916.jpg,real_photo
+general/real/wm_69157.jpg,0,https://commons.wikimedia.org/wiki/File:Salami_aka.jpg (CC BY-SA 2.5),real_photo_pro
+general/fake/r1_02781.jpg,1,elsa_d3:2849269016864:gen1,CompVis/stable-diffusion-v1-4
+general/real/00046.jpg,0,coco2017:train2017/000000262284.jpg,real_photo
+general/real/r1_01785.jpg,0,coco2017:train2017/000000097561.jpg,real_photo
+general/fake/03136.jpg,1,dalle-3-images[336],DALL-E 3
+general/real/wm_79400784.jpg,0,https://commons.wikimedia.org/wiki/File:Cladophora_glomerata_in_a_wave_at_Govik_4.jpg (CC0),real_photo_pro
+general/real/r1_02172.jpg,0,coco2017:train2017/000000457060.jpg,real_photo
+general/real/r1_00911.jpg,0,coco2017:train2017/000000426070.jpg,real_photo
+general/fake/r1_03931.jpg,1,midjourney-images[1731],Midjourney
+general/fake/02818.jpg,1,dalle-3-images[18],DALL-E 3
+general/real/r1_01839.jpg,0,coco2017:train2017/000000400976.jpg,real_photo
+general/real/r1_02233.jpg,0,coco2017:train2017/000000454561.jpg,real_photo
+general/real/r1_00256.jpg,0,coco2017:train2017/000000012323.jpg,real_photo
+general/fake/r1_04061.jpg,1,dalle-3-images[461],DALL-E 3
+general/fake/02480.jpg,1,midjourney-images[1080],Midjourney
+general/real/r1_02267.jpg,0,coco2017:train2017/000000450404.jpg,real_photo
+general/fake/02069.jpg,1,elsa_d3:2849097018829:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03131.jpg,1,elsa_d3:2849352012315:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02582.jpg,1,elsa_d3:2849235008732:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03525.jpg,1,elsa_d3:2849427015975:gen1,CompVis/stable-diffusion-v1-4
+general/real/00510.jpg,0,coco2017:train2017/000000295589.jpg,real_photo
+general/fake/r1_03104.jpg,1,elsa_d3:2849321023161:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_2553848.jpg,0,https://commons.wikimedia.org/wiki/File:Acanthus_02.jpg (CC BY 2.5),real_photo_pro
+general/real/r1_02239.jpg,0,coco2017:train2017/000000050952.jpg,real_photo
+general/fake/02067.jpg,1,elsa_d3:2849097017881:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00264.jpg,0,coco2017:train2017/000000249720.jpg,real_photo
+general/real/00606.jpg,0,coco2017:train2017/000000569839.jpg,real_photo
+general/real/00747.jpg,0,coco2017:train2017/000000296098.jpg,real_photo
+general/real/r1_00956.jpg,0,coco2017:train2017/000000369533.jpg,real_photo
+general/real/r1_01361.jpg,0,coco2017:train2017/000000230976.jpg,real_photo
+general/fake/01711.jpg,1,elsa_d3:2848993006836:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/03046.jpg,1,dalle-3-images[246],DALL-E 3
+general/real/00127.jpg,0,coco2017:train2017/000000368978.jpg,real_photo
+general/real/01312.jpg,0,coco2017:train2017/000000520437.jpg,real_photo
+general/real/wm_41882424.jpg,0,https://commons.wikimedia.org/wiki/File:Dam_at_Jalpa_de_Canovas_2.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00090.jpg,0,coco2017:train2017/000000197254.jpg,real_photo
+general/real/00011.jpg,0,coco2017:train2017/000000193271.jpg,real_photo
+general/real/r1_02206.jpg,0,coco2017:train2017/000000121384.jpg,real_photo
+general/real/r1_02102.jpg,0,coco2017:train2017/000000394131.jpg,real_photo
+general/real/r1_01756.jpg,0,coco2017:train2017/000000313246.jpg,real_photo
+general/fake/03083.jpg,1,dalle-3-images[283],DALL-E 3
+general/fake/r1_03090.jpg,1,elsa_d3:2849321021753:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/01570.jpg,0,coco2017:train2017/000000047781.jpg,real_photo
+general/real/00709.jpg,0,coco2017:train2017/000000209868.jpg,real_photo
+general/real/wm_180043133.jpg,0,"https://commons.wikimedia.org/wiki/File:Machico_(Madeira,_Portugal),_Rua_General_Ant%C3%B3nio_Teixeira_de_Aguiar_67_--_2025_--_1361.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/wm_128450562.jpg,0,https://commons.wikimedia.org/wiki/File:At_At_Santa_Cruz_de_Tenerife_2023_131.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_02307.jpg,0,coco2017:train2017/000000294124.jpg,real_photo
+general/real/00116.jpg,0,coco2017:train2017/000000452684.jpg,real_photo
+general/fake/r1_03951.jpg,1,midjourney-images[1751],Midjourney
+general/fake/r1_03768.jpg,1,midjourney-images[1568],Midjourney
+general/real/r1_01524.jpg,0,coco2017:train2017/000000300979.jpg,real_photo
+general/real/r1_01025.jpg,0,coco2017:train2017/000000163280.jpg,real_photo
+general/real/00559.jpg,0,coco2017:train2017/000000296303.jpg,real_photo
+general/real/wm_22274579.jpg,0,https://commons.wikimedia.org/wiki/File:Arachnothryx_leucophylla_01.JPG (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_03565.jpg,1,elsa_d3:2849427024967:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01429.jpg,0,coco2017:train2017/000000158354.jpg,real_photo
+general/real/r1_02255.jpg,0,coco2017:train2017/000000143533.jpg,real_photo
+general/fake/02460.jpg,1,midjourney-images[1060],Midjourney
+general/fake/r1_03404.jpg,1,elsa_d3:2849408017115:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_46604101.jpg,0,"https://commons.wikimedia.org/wiki/File:Comercio_en_la_plaza_del_9_de_abril_de_1947,_T%C3%A1nger,_Marruecos,_2015-12-11,_DD_77.JPG (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_02101.jpg,0,coco2017:train2017/000000350073.jpg,real_photo
+general/real/r1_00833.jpg,0,coco2017:train2017/000000207366.jpg,real_photo
+general/fake/r1_02530.jpg,1,elsa_d3:2849204010357:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00105.jpg,0,coco2017:train2017/000000432293.jpg,real_photo
+general/real/01016.jpg,0,coco2017:train2017/000000288002.jpg,real_photo
+general/real/r1_01186.jpg,0,coco2017:train2017/000000561620.jpg,real_photo
+general/real/r1_00359.jpg,0,coco2017:train2017/000000460567.jpg,real_photo
+general/real/r1_02220.jpg,0,coco2017:train2017/000000536654.jpg,real_photo
+general/real/01051.jpg,0,coco2017:train2017/000000275210.jpg,real_photo
+general/real/00459.jpg,0,coco2017:train2017/000000344860.jpg,real_photo
+general/fake/r1_02408.jpg,1,elsa_d3:2849165016330:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02360.jpg,0,coco2017:train2017/000000115796.jpg,real_photo
+general/fake/r1_03830.jpg,1,midjourney-images[1630],Midjourney
+general/fake/02070.jpg,1,elsa_d3:2849097018829:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/01947.jpg,1,elsa_d3:2849078010777:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_106658030.jpg,0,https://commons.wikimedia.org/wiki/File:Adolescent_boys_in_Russia._img-02.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01304.jpg,0,coco2017:train2017/000000038726.jpg,real_photo
+general/real/r1_00243.jpg,0,coco2017:train2017/000000374707.jpg,real_photo
+general/real/r1_00727.jpg,0,coco2017:train2017/000000279209.jpg,real_photo
+general/real/00262.jpg,0,coco2017:train2017/000000426175.jpg,real_photo
+general/real/01021.jpg,0,coco2017:train2017/000000392670.jpg,real_photo
+general/fake/r1_02923.jpg,1,elsa_d3:2849288010308:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03317.jpg,1,elsa_d3:2849393009040:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_29728257.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Rachel_Sandoz_et_Caribaldi_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00598.jpg,0,coco2017:train2017/000000128849.jpg,real_photo
+general/real/r1_02321.jpg,0,coco2017:train2017/000000306103.jpg,real_photo
+general/fake/02905.jpg,1,dalle-3-images[105],DALL-E 3
+general/real/wm_30298391.jpg,0,"https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Umland,_Sonnenaufgang_--_2012_--_8084.jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/02457.jpg,1,midjourney-images[1057],Midjourney
+general/fake/r1_02888.jpg,1,elsa_d3:2849288003000:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02940.jpg,1,dalle-3-images[140],DALL-E 3
+general/real/r1_00920.jpg,0,coco2017:train2017/000000107656.jpg,real_photo
+general/real/00779.jpg,0,coco2017:train2017/000000351683.jpg,real_photo
+general/real/r1_02148.jpg,0,coco2017:train2017/000000478406.jpg,real_photo
+general/fake/02040.jpg,1,elsa_d3:2849097012815:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03731.jpg,1,midjourney-images[1531],Midjourney
+general/fake/02910.jpg,1,dalle-3-images[110],DALL-E 3
+general/fake/02521.jpg,1,midjourney-images[1121],Midjourney
+general/real/r1_00036.jpg,0,coco2017:train2017/000000199449.jpg,real_photo
+general/real/wm_50208570.jpg,0,"https://commons.wikimedia.org/wiki/File:Delta_del_Danubio,_Ruman%C3%ADa,_2016-05-28,_DD_37.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/01416.jpg,0,coco2017:train2017/000000356937.jpg,real_photo
+general/fake/02236.jpg,1,elsa_d3:2849125008596:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02285.jpg,0,coco2017:train2017/000000464286.jpg,real_photo
+general/real/r1_00292.jpg,0,coco2017:train2017/000000069494.jpg,real_photo
+general/real/wm_10213052.jpg,0,https://commons.wikimedia.org/wiki/File:Anthocharis-cardamines.jpg (CC BY 2.0),real_photo_pro
+general/fake/r1_04335.jpg,1,dalle-3-images[735],DALL-E 3
+general/real/r1_01844.jpg,0,coco2017:train2017/000000155478.jpg,real_photo
+general/fake/02362.jpg,1,elsa_d3:2849164014953:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_66215749.jpg,0,"https://commons.wikimedia.org/wiki/File:2016_Rangun,_Pagoda_Botahtaung_(31).jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/02507.jpg,1,midjourney-images[1107],Midjourney
+general/fake/01915.jpg,1,elsa_d3:2849078005150:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03698.jpg,1,midjourney-images[1498],Midjourney
+general/real/wm_29909173.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Reed_Kessler_et_Soraya_de_l%27Obstination.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_03691.jpg,1,midjourney-images[1491],Midjourney
+general/real/01183.jpg,0,coco2017:train2017/000000563195.jpg,real_photo
+general/real/00119.jpg,0,coco2017:train2017/000000527040.jpg,real_photo
+general/real/r1_01459.jpg,0,coco2017:train2017/000000339512.jpg,real_photo
+general/real/r1_01685.jpg,0,coco2017:train2017/000000341645.jpg,real_photo
+general/real/01162.jpg,0,coco2017:train2017/000000265003.jpg,real_photo
+general/fake/r1_02672.jpg,1,elsa_d3:2849252012391:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02232.jpg,0,coco2017:train2017/000000044045.jpg,real_photo
+general/fake/r1_03551.jpg,1,elsa_d3:2849427018413:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02849.jpg,1,dalle-3-images[49],DALL-E 3
+general/real/r1_01748.jpg,0,coco2017:train2017/000000211326.jpg,real_photo
+general/real/r1_01110.jpg,0,coco2017:train2017/000000491223.jpg,real_photo
+general/real/00977.jpg,0,coco2017:train2017/000000096514.jpg,real_photo
+general/fake/02610.jpg,1,midjourney-images[1210],Midjourney
+general/fake/r1_03308.jpg,1,elsa_d3:2849393007364:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01301.jpg,0,coco2017:train2017/000000124390.jpg,real_photo
+general/real/r1_01724.jpg,0,coco2017:train2017/000000367706.jpg,real_photo
+general/fake/r1_02428.jpg,1,elsa_d3:2849165024286:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/01833.jpg,1,elsa_d3:2849050001645:gen1,CompVis/stable-diffusion-v1-4
+general/real/00795.jpg,0,coco2017:train2017/000000308441.jpg,real_photo
+general/real/r1_00133.jpg,0,coco2017:train2017/000000164005.jpg,real_photo
+general/fake/02871.jpg,1,dalle-3-images[71],DALL-E 3
+general/real/wm_63732537.jpg,0,https://commons.wikimedia.org/wiki/File:Seeds_of_Cumin.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02647.jpg,1,midjourney-images[1247],Midjourney
+general/fake/01783.jpg,1,elsa_d3:2849006003958:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02425.jpg,1,elsa_d3:2849165018528:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03522.jpg,1,elsa_d3:2849427015195:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03789.jpg,1,midjourney-images[1589],Midjourney
+general/fake/02311.jpg,1,elsa_d3:2849149013756:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03637.jpg,1,midjourney-images[1437],Midjourney
+general/fake/02353.jpg,1,elsa_d3:2849164013822:gen1,CompVis/stable-diffusion-v1-4
+general/real/01166.jpg,0,coco2017:train2017/000000437206.jpg,real_photo
+general/real/00122.jpg,0,coco2017:train2017/000000432176.jpg,real_photo
+general/real/01065.jpg,0,coco2017:train2017/000000338607.jpg,real_photo
+general/real/r1_01499.jpg,0,coco2017:train2017/000000213795.jpg,real_photo
+general/fake/r1_03851.jpg,1,midjourney-images[1651],Midjourney
+general/real/r1_00199.jpg,0,coco2017:train2017/000000229688.jpg,real_photo
+general/real/r1_01780.jpg,0,coco2017:train2017/000000405004.jpg,real_photo
+general/fake/r1_04233.jpg,1,dalle-3-images[633],DALL-E 3
+general/real/00496.jpg,0,coco2017:train2017/000000263136.jpg,real_photo
+general/real/01492.jpg,0,coco2017:train2017/000000411027.jpg,real_photo
+general/fake/r1_04308.jpg,1,dalle-3-images[708],DALL-E 3
+general/real/00492.jpg,0,coco2017:train2017/000000503005.jpg,real_photo
+general/fake/r1_03778.jpg,1,midjourney-images[1578],Midjourney
+general/real/wm_150101799.jpg,0,https://commons.wikimedia.org/wiki/File:At_Chiltern_Open_Air_Museum_2024_045.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/03011.jpg,1,dalle-3-images[211],DALL-E 3
+general/real/r1_00159.jpg,0,coco2017:train2017/000000031878.jpg,real_photo
+general/fake/02807.jpg,1,dalle-3-images[7],DALL-E 3
+general/real/00750.jpg,0,coco2017:train2017/000000331162.jpg,real_photo
+general/fake/01949.jpg,1,elsa_d3:2849078011820:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01634.jpg,0,coco2017:train2017/000000354539.jpg,real_photo
+general/real/r1_00151.jpg,0,coco2017:train2017/000000522637.jpg,real_photo
+general/fake/r1_03798.jpg,1,midjourney-images[1598],Midjourney
+general/real/wm_29727622.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Alexandra_Paillot_et_Regina_de_Chamant_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/02965.jpg,1,dalle-3-images[165],DALL-E 3
+general/real/00635.jpg,0,coco2017:train2017/000000562614.jpg,real_photo
+general/fake/02972.jpg,1,dalle-3-images[172],DALL-E 3
+general/fake/02797.jpg,1,midjourney-images[1397],Midjourney
+general/fake/02561.jpg,1,midjourney-images[1161],Midjourney
+general/fake/01754.jpg,1,elsa_d3:2848993023661:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03573.jpg,1,elsa_d3:2849427026932:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03392.jpg,1,elsa_d3:2849408013334:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02063.jpg,1,elsa_d3:2849097016247:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_04170.jpg,1,dalle-3-images[570],DALL-E 3
+general/real/r1_01747.jpg,0,coco2017:train2017/000000210846.jpg,real_photo
+general/fake/r1_03276.jpg,1,elsa_d3:2849368018174:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02011.jpg,1,elsa_d3:2849078021079:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02726.jpg,1,midjourney-images[1326],Midjourney
+general/real/01504.jpg,0,coco2017:train2017/000000408535.jpg,real_photo
+general/real/r1_01708.jpg,0,coco2017:train2017/000000512455.jpg,real_photo
+general/real/r1_00196.jpg,0,coco2017:train2017/000000128224.jpg,real_photo
+general/fake/r1_03669.jpg,1,midjourney-images[1469],Midjourney
+general/real/wm_4671308.jpg,0,https://commons.wikimedia.org/wiki/File:Gatta_randagia_Livorno.JPG (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_02932.jpg,1,elsa_d3:2849288014718:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02417.jpg,1,midjourney-images[1017],Midjourney
+general/fake/r1_03895.jpg,1,midjourney-images[1695],Midjourney
+general/real/r1_01496.jpg,0,coco2017:train2017/000000397890.jpg,real_photo
+general/fake/03038.jpg,1,dalle-3-images[238],DALL-E 3
+general/fake/01742.jpg,1,elsa_d3:2848993017348:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03082.jpg,1,elsa_d3:2849321020988:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_119744700.jpg,0,https://commons.wikimedia.org/wiki/File:Mermaid_Parade_2022_(84671).jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_19823381.jpg,0,https://commons.wikimedia.org/wiki/File:12-06-05-aut-rom-freundschaftsspiel-468.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_22257781.jpg,0,https://commons.wikimedia.org/wiki/File:Corfu_Pelekas_R01.jpg (CC BY 3.0),real_photo_pro
+general/real/00972.jpg,0,coco2017:train2017/000000488387.jpg,real_photo
+general/real/00392.jpg,0,coco2017:train2017/000000035474.jpg,real_photo
+general/real/wm_146235945.jpg,0,"https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Waterfront,_Kran_--_2024_--_2907.jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/r1_03523.jpg,1,elsa_d3:2849427015195:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00172.jpg,0,coco2017:train2017/000000505440.jpg,real_photo
+general/real/00330.jpg,0,coco2017:train2017/000000419048.jpg,real_photo
+general/real/r1_00470.jpg,0,coco2017:train2017/000000297267.jpg,real_photo
+general/real/r1_01090.jpg,0,coco2017:train2017/000000063848.jpg,real_photo
+general/fake/r1_02437.jpg,1,elsa_d3:2849197002346:gen1,CompVis/stable-diffusion-v1-4
+general/real/00546.jpg,0,coco2017:train2017/000000564659.jpg,real_photo
+general/real/r1_01661.jpg,0,coco2017:train2017/000000120388.jpg,real_photo
+general/fake/02313.jpg,1,elsa_d3:2849164002234:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01971.jpg,0,coco2017:train2017/000000174989.jpg,real_photo
+general/fake/01739.jpg,1,elsa_d3:2848993016283:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_04252.jpg,1,dalle-3-images[652],DALL-E 3
+general/real/00996.jpg,0,coco2017:train2017/000000271795.jpg,real_photo
+general/real/wm_40090120.jpg,0,"https://commons.wikimedia.org/wiki/File:Aguarales_de_Valpalmas,_Zaragoza,_Espa%C3%B1a,_2015-01-06,_DD_26.JPG (CC BY-SA 4.0)",real_photo_pro
+general/fake/r1_04287.jpg,1,dalle-3-images[687],DALL-E 3
+general/fake/r1_04051.jpg,1,dalle-3-images[451],DALL-E 3
+general/real/r1_01672.jpg,0,coco2017:train2017/000000094619.jpg,real_photo
+general/real/wm_79981143.jpg,0,https://commons.wikimedia.org/wiki/File:Open_street_food_market_in_Bizerte_02.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01759.jpg,0,coco2017:train2017/000000044989.jpg,real_photo
+general/real/01148.jpg,0,coco2017:train2017/000000326995.jpg,real_photo
+general/real/r1_00080.jpg,0,coco2017:train2017/000000501242.jpg,real_photo
+general/fake/01899.jpg,1,elsa_d3:2849078000900:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02165.jpg,1,elsa_d3:2849101001437:gen1,CompVis/stable-diffusion-v1-4
+general/real/00216.jpg,0,coco2017:train2017/000000191501.jpg,real_photo
+general/fake/r1_03134.jpg,1,elsa_d3:2849352014192:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/03197.jpg,1,dalle-3-images[397],DALL-E 3
+general/fake/01696.jpg,1,elsa_d3:2848993002055:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03076.jpg,1,elsa_d3:2849321019581:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00021.jpg,0,coco2017:train2017/000000386164.jpg,real_photo
+general/fake/r1_02843.jpg,1,elsa_d3:2849281006605:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00189.jpg,0,coco2017:train2017/000000332654.jpg,real_photo
+general/real/r1_00743.jpg,0,coco2017:train2017/000000385196.jpg,real_photo
+general/real/00241.jpg,0,coco2017:train2017/000000197461.jpg,real_photo
+general/real/wm_45246844.jpg,0,https://commons.wikimedia.org/wiki/File:20151030_Syrians_and_Iraq_refugees_arrive_at_Skala_Sykamias_Lesvos_Greece_2.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/03112.jpg,1,dalle-3-images[312],DALL-E 3
+general/real/r1_02300.jpg,0,coco2017:train2017/000000111259.jpg,real_photo
+general/real/r1_00560.jpg,0,coco2017:train2017/000000024609.jpg,real_photo
+general/fake/r1_04023.jpg,1,dalle-3-images[423],DALL-E 3
+general/fake/01600.jpg,1,elsa_d3:2848878015413:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00653.jpg,0,coco2017:train2017/000000039390.jpg,real_photo
+general/fake/02557.jpg,1,midjourney-images[1157],Midjourney
+general/real/r1_01331.jpg,0,coco2017:train2017/000000184778.jpg,real_photo
+general/real/r1_01933.jpg,0,coco2017:train2017/000000502982.jpg,real_photo
+general/real/00103.jpg,0,coco2017:train2017/000000015827.jpg,real_photo
+general/real/r1_00468.jpg,0,coco2017:train2017/000000409241.jpg,real_photo
+general/fake/01701.jpg,1,elsa_d3:2848993002219:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03351.jpg,1,elsa_d3:2849408001983:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00034.jpg,0,coco2017:train2017/000000579003.jpg,real_photo
+general/fake/03086.jpg,1,dalle-3-images[286],DALL-E 3
+general/fake/02351.jpg,1,elsa_d3:2849164012757:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00895.jpg,0,coco2017:train2017/000000484145.jpg,real_photo
+general/fake/03154.jpg,1,dalle-3-images[354],DALL-E 3
+general/real/00608.jpg,0,coco2017:train2017/000000375521.jpg,real_photo
+general/fake/r1_04300.jpg,1,dalle-3-images[700],DALL-E 3
+general/real/wm_66139563.jpg,0,https://commons.wikimedia.org/wiki/File:Friction_d%27une_allumette.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00998.jpg,0,coco2017:train2017/000000190656.jpg,real_photo
+general/real/00633.jpg,0,coco2017:train2017/000000269089.jpg,real_photo
+general/fake/r1_04380.jpg,1,dalle-3-images[780],DALL-E 3
+general/fake/r1_03356.jpg,1,elsa_d3:2849408003680:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00853.jpg,0,coco2017:train2017/000000477949.jpg,real_photo
+general/fake/r1_03162.jpg,1,elsa_d3:2849352022280:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02445.jpg,1,elsa_d3:2849197003454:gen1,CompVis/stable-diffusion-v1-4
+general/real/00225.jpg,0,coco2017:train2017/000000452224.jpg,real_photo
+general/real/r1_01799.jpg,0,coco2017:train2017/000000142924.jpg,real_photo
+general/fake/r1_02669.jpg,1,elsa_d3:2849252006537:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04211.jpg,1,dalle-3-images[611],DALL-E 3
+general/real/00335.jpg,0,coco2017:train2017/000000328421.jpg,real_photo
+general/fake/01670.jpg,1,elsa_d3:2848987017020:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_02295.jpg,0,coco2017:train2017/000000291672.jpg,real_photo
+general/fake/r1_03534.jpg,1,elsa_d3:2849427017722:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02356.jpg,1,elsa_d3:2849164014752:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00761.jpg,0,coco2017:train2017/000000067832.jpg,real_photo
+general/real/r1_00447.jpg,0,coco2017:train2017/000000402909.jpg,real_photo
+general/real/wm_52140548.jpg,0,https://commons.wikimedia.org/wiki/File:20160805_Inle_Lake_7434.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/01367.jpg,0,coco2017:train2017/000000421999.jpg,real_photo
+general/real/r1_00168.jpg,0,coco2017:train2017/000000354041.jpg,real_photo
+general/real/r1_02142.jpg,0,coco2017:train2017/000000027433.jpg,real_photo
+general/fake/r1_03370.jpg,1,elsa_d3:2849408006201:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03064.jpg,1,elsa_d3:2849321018421:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/01478.jpg,0,coco2017:train2017/000000009628.jpg,real_photo
+general/real/01154.jpg,0,coco2017:train2017/000000311746.jpg,real_photo
+general/real/r1_01350.jpg,0,coco2017:train2017/000000009142.jpg,real_photo
+general/real/01217.jpg,0,coco2017:train2017/000000307995.jpg,real_photo
+general/fake/r1_03947.jpg,1,midjourney-images[1747],Midjourney
+general/real/wm_93138312.jpg,0,https://commons.wikimedia.org/wiki/File:Four_dogs_running_at_golden_hour_in_the_countryside_of_Don_Det_Laos.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02061.jpg,1,elsa_d3:2849097016247:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00591.jpg,0,coco2017:train2017/000000550872.jpg,real_photo
+general/fake/02803.jpg,1,dalle-3-images[3],DALL-E 3
+general/real/00784.jpg,0,coco2017:train2017/000000564745.jpg,real_photo
+general/real/r1_01017.jpg,0,coco2017:train2017/000000406959.jpg,real_photo
+general/fake/r1_03820.jpg,1,midjourney-images[1620],Midjourney
+general/real/01415.jpg,0,coco2017:train2017/000000287436.jpg,real_photo
+general/real/r1_00607.jpg,0,coco2017:train2017/000000404461.jpg,real_photo
+general/fake/r1_04360.jpg,1,dalle-3-images[760],DALL-E 3
+general/real/01291.jpg,0,coco2017:train2017/000000488360.jpg,real_photo
+general/fake/r1_03865.jpg,1,midjourney-images[1665],Midjourney
+general/fake/02892.jpg,1,dalle-3-images[92],DALL-E 3
+general/real/r1_01296.jpg,0,coco2017:train2017/000000018462.jpg,real_photo
+general/real/r1_00664.jpg,0,coco2017:train2017/000000430788.jpg,real_photo
+general/fake/r1_03290.jpg,1,elsa_d3:2849368021617:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00698.jpg,0,coco2017:train2017/000000538859.jpg,real_photo
+general/fake/02182.jpg,1,elsa_d3:2849101008615:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00455.jpg,0,coco2017:train2017/000000562261.jpg,real_photo
+general/fake/01695.jpg,1,elsa_d3:2848993001972:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01137.jpg,0,coco2017:train2017/000000010393.jpg,real_photo
+general/real/wm_77221628.jpg,0,https://commons.wikimedia.org/wiki/File:Aloe_flower_(41062).jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00293.jpg,0,coco2017:train2017/000000224861.jpg,real_photo
+general/real/wm_129633194.jpg,0,https://commons.wikimedia.org/wiki/File:Copper_bleach.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/01652.jpg,1,elsa_d3:2848987009714:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02156.jpg,0,coco2017:train2017/000000403515.jpg,real_photo
+general/real/00487.jpg,0,coco2017:train2017/000000318671.jpg,real_photo
+general/real/00488.jpg,0,coco2017:train2017/000000031255.jpg,real_photo
+general/fake/01889.jpg,1,elsa_d3:2849050026760:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01249.jpg,0,coco2017:train2017/000000466332.jpg,real_photo
+general/fake/r1_03444.jpg,1,elsa_d3:2849408025478:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02640.jpg,1,midjourney-images[1240],Midjourney
+general/real/r1_02393.jpg,0,coco2017:train2017/000000281331.jpg,real_photo
+general/fake/r1_03542.jpg,1,elsa_d3:2849427018047:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_3747981.jpg,0,https://commons.wikimedia.org/wiki/File:Keeshond_Siberian_Husky_crossbreed_puppy.jpg (CC BY-SA 2.5),real_photo_pro
+general/real/r1_01279.jpg,0,coco2017:train2017/000000233882.jpg,real_photo
+general/real/r1_02340.jpg,0,coco2017:train2017/000000230454.jpg,real_photo
+general/real/wm_25627979.jpg,0,https://commons.wikimedia.org/wiki/File:Clevedon_MMB_79_M5.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_19823555.jpg,0,https://commons.wikimedia.org/wiki/File:Nailsea_and_Backwell_railway_station_MMB_99.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_02732.jpg,1,elsa_d3:2849269000576:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03735.jpg,1,midjourney-images[1535],Midjourney
+general/real/00400.jpg,0,coco2017:train2017/000000421681.jpg,real_photo
+general/fake/02505.jpg,1,midjourney-images[1105],Midjourney
+general/fake/r1_04089.jpg,1,dalle-3-images[489],DALL-E 3
+general/real/wm_28285629.jpg,0,https://commons.wikimedia.org/wiki/File:Unload_wheat_by_the_combine_Claas_Lexion_584.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/02768.jpg,1,midjourney-images[1368],Midjourney
+general/real/wm_34838036.jpg,0,https://commons.wikimedia.org/wiki/File:07-17-2012_-_Emborio_-_Emporio_-_Santorini_-_Greece_-_11.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/03087.jpg,1,dalle-3-images[287],DALL-E 3
+general/fake/02717.jpg,1,midjourney-images[1317],Midjourney
+general/fake/r1_02415.jpg,1,elsa_d3:2849165016333:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03809.jpg,1,midjourney-images[1609],Midjourney
+general/real/r1_01647.jpg,0,coco2017:train2017/000000331712.jpg,real_photo
+general/real/wm_61514570.jpg,0,"https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Innenhafen_--_2017_--_1699.jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/02677.jpg,1,midjourney-images[1277],Midjourney
+general/fake/r1_02635.jpg,1,elsa_d3:2849235026014:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00896.jpg,0,coco2017:train2017/000000012547.jpg,real_photo
+general/real/r1_01367.jpg,0,coco2017:train2017/000000149376.jpg,real_photo
+general/real/01092.jpg,0,coco2017:train2017/000000057917.jpg,real_photo
+general/fake/02222.jpg,1,elsa_d3:2849125002124:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00502.jpg,0,coco2017:train2017/000000375840.jpg,real_photo
+general/real/r1_01182.jpg,0,coco2017:train2017/000000262514.jpg,real_photo
+general/fake/02321.jpg,1,elsa_d3:2849164006949:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_44211819.jpg,0,"https://commons.wikimedia.org/wiki/File:2014_Prowincja_Armawir,_Wagharszapat,_Ludzie_przed_katedr%C4%85_w_Eczmiadzynie_(01).jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/02478.jpg,1,midjourney-images[1078],Midjourney
+general/fake/r1_02603.jpg,1,elsa_d3:2849235015412:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01323.jpg,0,coco2017:train2017/000000271900.jpg,real_photo
+general/fake/r1_03265.jpg,1,elsa_d3:2849368013763:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_02698.jpg,1,elsa_d3:2849252019551:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_04212.jpg,1,dalle-3-images[612],DALL-E 3
+general/real/r1_01377.jpg,0,coco2017:train2017/000000297419.jpg,real_photo
+general/real/r1_00889.jpg,0,coco2017:train2017/000000120199.jpg,real_photo
+general/real/r1_00624.jpg,0,coco2017:train2017/000000209664.jpg,real_photo
+general/fake/r1_02442.jpg,1,elsa_d3:2849197002733:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00050.jpg,0,coco2017:train2017/000000340559.jpg,real_photo
+general/real/r1_01239.jpg,0,coco2017:train2017/000000313337.jpg,real_photo
+general/real/wm_64577042.jpg,0,https://commons.wikimedia.org/wiki/File:Red_chili_peppers_drying_on_a_footbridge.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00441.jpg,0,coco2017:train2017/000000398756.jpg,real_photo
+general/real/00143.jpg,0,coco2017:train2017/000000108169.jpg,real_photo
+general/fake/r1_03742.jpg,1,midjourney-images[1542],Midjourney
+general/real/r1_00891.jpg,0,coco2017:train2017/000000226959.jpg,real_photo
+general/fake/r1_02506.jpg,1,elsa_d3:2849197019406:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_74321978.jpg,0,https://commons.wikimedia.org/wiki/File:100_Years_of_Poland_Regaining_Independence_in_%C5%81%C3%B3d%C5%BA_2018-11-11_09.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00921.jpg,0,coco2017:train2017/000000044220.jpg,real_photo
+general/real/r1_00063.jpg,0,coco2017:train2017/000000060179.jpg,real_photo
+general/real/wm_5294709.jpg,0,https://commons.wikimedia.org/wiki/File:Alaskan_Malamute_R_Bartz.jpg (CC BY-SA 2.5),real_photo_pro
+general/real/r1_00331.jpg,0,coco2017:train2017/000000038929.jpg,real_photo
+general/fake/r1_03236.jpg,1,elsa_d3:2849368002501:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01712.jpg,0,coco2017:train2017/000000052803.jpg,real_photo
+general/real/00469.jpg,0,coco2017:train2017/000000307569.jpg,real_photo
+general/real/r1_02143.jpg,0,coco2017:train2017/000000246530.jpg,real_photo
+general/real/00395.jpg,0,coco2017:train2017/000000102912.jpg,real_photo
+general/fake/r1_04156.jpg,1,dalle-3-images[556],DALL-E 3
+general/real/wm_29908920.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Maikel_van_der_Vleuten_et_VDL_Groep_Eureka_2.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_03349.jpg,1,elsa_d3:2849408001983:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01591.jpg,0,coco2017:train2017/000000447337.jpg,real_photo
+general/real/r1_00134.jpg,0,coco2017:train2017/000000125228.jpg,real_photo
+general/fake/r1_02974.jpg,1,elsa_d3:2849288020591:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_29893194.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Eirin_Bruheim_et_NLF_Favorite_2.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_04014.jpg,1,dalle-3-images[414],DALL-E 3
+general/fake/03162.jpg,1,dalle-3-images[362],DALL-E 3
+general/fake/r1_02931.jpg,1,elsa_d3:2849288011247:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_04334.jpg,1,dalle-3-images[734],DALL-E 3
+general/real/wm_37854612.jpg,0,https://commons.wikimedia.org/wiki/File:Hammarbytoppen_January_2015.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02188.jpg,1,elsa_d3:2849101011811:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02099.jpg,1,elsa_d3:2849097031391:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_191108503.jpg,0,"https://commons.wikimedia.org/wiki/File:Looking_down_Grotestraat,_Geraardsbergen,_2026.jpg (CC0)",real_photo_pro
+general/real/r1_00079.jpg,0,coco2017:train2017/000000137300.jpg,real_photo
+general/fake/02415.jpg,1,midjourney-images[1015],Midjourney
+general/fake/r1_04155.jpg,1,dalle-3-images[555],DALL-E 3
+general/fake/02464.jpg,1,midjourney-images[1064],Midjourney
+general/real/r1_00093.jpg,0,coco2017:train2017/000000390718.jpg,real_photo
+general/real/r1_01375.jpg,0,coco2017:train2017/000000440706.jpg,real_photo
+general/real/r1_01345.jpg,0,coco2017:train2017/000000000974.jpg,real_photo
+general/real/01496.jpg,0,coco2017:train2017/000000376751.jpg,real_photo
+general/fake/02409.jpg,1,midjourney-images[1009],Midjourney
+general/real/wm_87447101.jpg,0,https://commons.wikimedia.org/wiki/File:190720_Love_JM_foto_Vit_Svajcr_1432.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02511.jpg,1,midjourney-images[1111],Midjourney
+general/real/00627.jpg,0,coco2017:train2017/000000266041.jpg,real_photo
+general/real/r1_01575.jpg,0,coco2017:train2017/000000017966.jpg,real_photo
+general/fake/02216.jpg,1,elsa_d3:2849125001170:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00452.jpg,0,coco2017:train2017/000000082680.jpg,real_photo
+general/fake/02384.jpg,1,elsa_d3:2849164018433:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_65396741.jpg,0,https://commons.wikimedia.org/wiki/File:Kifli_made_with_spelt_flour_(Serbian_cuisine).jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02805.jpg,1,dalle-3-images[5],DALL-E 3
+general/fake/r1_03560.jpg,1,elsa_d3:2849427023593:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_113765225.jpg,0,https://commons.wikimedia.org/wiki/File:GAZ-3102_and_Land_Rover_Discovery_2007.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00740.jpg,0,coco2017:train2017/000000471009.jpg,real_photo
+general/real/r1_01403.jpg,0,coco2017:train2017/000000117368.jpg,real_photo
+general/fake/r1_02447.jpg,1,elsa_d3:2849197003454:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01714.jpg,0,coco2017:train2017/000000232625.jpg,real_photo
+general/real/00960.jpg,0,coco2017:train2017/000000488327.jpg,real_photo
+general/real/wm_69124201.jpg,0,https://commons.wikimedia.org/wiki/File:Aechmea_fasciata_(70295).jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00381.jpg,0,coco2017:train2017/000000257629.jpg,real_photo
+general/real/r1_01838.jpg,0,coco2017:train2017/000000535312.jpg,real_photo
+general/fake/r1_03304.jpg,1,elsa_d3:2849393004051:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01409.jpg,0,coco2017:train2017/000000028071.jpg,real_photo
+general/real/r1_01103.jpg,0,coco2017:train2017/000000294595.jpg,real_photo
+general/fake/r1_03624.jpg,1,midjourney-images[1424],Midjourney
+general/fake/02963.jpg,1,dalle-3-images[163],DALL-E 3
+general/fake/r1_03634.jpg,1,midjourney-images[1434],Midjourney
+general/real/00379.jpg,0,coco2017:train2017/000000291712.jpg,real_photo
+general/real/01028.jpg,0,coco2017:train2017/000000309434.jpg,real_photo
+general/fake/r1_04293.jpg,1,dalle-3-images[693],DALL-E 3
+general/fake/r1_02463.jpg,1,elsa_d3:2849197010266:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01126.jpg,0,coco2017:train2017/000000174423.jpg,real_photo
+general/fake/03181.jpg,1,dalle-3-images[381],DALL-E 3
+general/real/01400.jpg,0,coco2017:train2017/000000245313.jpg,real_photo
+general/fake/r1_03737.jpg,1,midjourney-images[1537],Midjourney
+general/real/01095.jpg,0,coco2017:train2017/000000102654.jpg,real_photo
+general/fake/r1_03239.jpg,1,elsa_d3:2849368002501:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00075.jpg,0,coco2017:train2017/000000364521.jpg,real_photo
+general/fake/r1_03187.jpg,1,elsa_d3:2849355003889:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02803.jpg,1,elsa_d3:2849269019546:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00406.jpg,0,coco2017:train2017/000000202656.jpg,real_photo
+general/fake/02169.jpg,1,elsa_d3:2849101003029:gen1,CompVis/stable-diffusion-v1-4
+general/real/00797.jpg,0,coco2017:train2017/000000527023.jpg,real_photo
+general/real/wm_19834201.jpg,0,https://commons.wikimedia.org/wiki/File:Nailsea_and_Backwell_railway_station_MMB_A0.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00605.jpg,0,coco2017:train2017/000000292140.jpg,real_photo
+general/fake/r1_02517.jpg,1,elsa_d3:2849197021246:gen1,CompVis/stable-diffusion-v1-4
+general/real/00004.jpg,0,coco2017:train2017/000000554625.jpg,real_photo
+general/fake/r1_03262.jpg,1,elsa_d3:2849368012951:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00535.jpg,0,coco2017:train2017/000000012827.jpg,real_photo
+general/real/r1_00543.jpg,0,coco2017:train2017/000000506723.jpg,real_photo
+general/real/01158.jpg,0,coco2017:train2017/000000440529.jpg,real_photo
+general/fake/02412.jpg,1,midjourney-images[1012],Midjourney
+general/real/r1_01698.jpg,0,coco2017:train2017/000000544216.jpg,real_photo
+general/real/r1_02326.jpg,0,coco2017:train2017/000000419344.jpg,real_photo
+general/real/r1_02096.jpg,0,coco2017:train2017/000000208169.jpg,real_photo
+general/fake/02059.jpg,1,elsa_d3:2849097015832:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_29908725.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Christina_Liebherr_et_L.B._Eagle_Eye.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_19834469.jpg,0,https://commons.wikimedia.org/wiki/File:Nailsea_and_Backwell_railway_station_MMB_B0_150233.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/01627.jpg,1,elsa_d3:2848900011833:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02048.jpg,1,elsa_d3:2849097015158:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_58880874.jpg,0,https://commons.wikimedia.org/wiki/File:Bronco_the_Beagle.JPG (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01133.jpg,0,coco2017:train2017/000000557135.jpg,real_photo
+general/real/r1_01314.jpg,0,coco2017:train2017/000000355777.jpg,real_photo
+general/real/01012.jpg,0,coco2017:train2017/000000052132.jpg,real_photo
+general/real/r1_01081.jpg,0,coco2017:train2017/000000016928.jpg,real_photo
+general/real/r1_02293.jpg,0,coco2017:train2017/000000435562.jpg,real_photo
+general/fake/01607.jpg,1,elsa_d3:2848878018329:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03205.jpg,1,elsa_d3:2849355011829:gen1,CompVis/stable-diffusion-v1-4
+general/real/00971.jpg,0,coco2017:train2017/000000279024.jpg,real_photo
+general/real/r1_01845.jpg,0,coco2017:train2017/000000499095.jpg,real_photo
+general/real/r1_00474.jpg,0,coco2017:train2017/000000493503.jpg,real_photo
+general/fake/02733.jpg,1,midjourney-images[1333],Midjourney
+general/fake/r1_03520.jpg,1,elsa_d3:2849427015195:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00417.jpg,0,coco2017:train2017/000000139530.jpg,real_photo
+general/real/00160.jpg,0,coco2017:train2017/000000006005.jpg,real_photo
+general/real/r1_02106.jpg,0,coco2017:train2017/000000043376.jpg,real_photo
+general/real/r1_01134.jpg,0,coco2017:train2017/000000106193.jpg,real_photo
+general/real/01440.jpg,0,coco2017:train2017/000000387375.jpg,real_photo
+general/fake/01946.jpg,1,elsa_d3:2849078010777:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02843.jpg,1,dalle-3-images[43],DALL-E 3
+general/real/00186.jpg,0,coco2017:train2017/000000127474.jpg,real_photo
+general/real/r1_00303.jpg,0,coco2017:train2017/000000184557.jpg,real_photo
+general/fake/01972.jpg,1,elsa_d3:2849078014407:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00202.jpg,0,coco2017:train2017/000000173574.jpg,real_photo
+general/fake/01823.jpg,1,elsa_d3:2849006015324:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01082.jpg,0,coco2017:train2017/000000194167.jpg,real_photo
+general/real/01470.jpg,0,coco2017:train2017/000000004275.jpg,real_photo
+general/real/00828.jpg,0,coco2017:train2017/000000534957.jpg,real_photo
+general/fake/03036.jpg,1,dalle-3-images[236],DALL-E 3
+general/real/01156.jpg,0,coco2017:train2017/000000150987.jpg,real_photo
+general/real/r1_01557.jpg,0,coco2017:train2017/000000315905.jpg,real_photo
+general/fake/r1_02899.jpg,1,elsa_d3:2849288006152:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00954.jpg,0,coco2017:train2017/000000216320.jpg,real_photo
+general/real/00837.jpg,0,coco2017:train2017/000000562870.jpg,real_photo
+general/fake/01698.jpg,1,elsa_d3:2848993002055:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_02192.jpg,0,coco2017:train2017/000000219897.jpg,real_photo
+general/fake/03090.jpg,1,dalle-3-images[290],DALL-E 3
+general/fake/r1_02476.jpg,1,elsa_d3:2849197013383:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01545.jpg,0,coco2017:train2017/000000090075.jpg,real_photo
+general/real/00640.jpg,0,coco2017:train2017/000000143541.jpg,real_photo
+general/real/r1_01012.jpg,0,coco2017:train2017/000000105786.jpg,real_photo
+general/fake/02927.jpg,1,dalle-3-images[127],DALL-E 3
+general/real/wm_25238201.jpg,0,https://commons.wikimedia.org/wiki/File:Seller_of_vegetables_and_fruits.jpg (CC0),real_photo_pro
+general/real/r1_00959.jpg,0,coco2017:train2017/000000574487.jpg,real_photo
+general/real/wm_67776805.jpg,0,"https://commons.wikimedia.org/wiki/File:2016_Rangun,_Ulica_Maha_Bandula_widziana_z_Pagody_Sule_(03).jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/01479.jpg,0,coco2017:train2017/000000542922.jpg,real_photo
+general/fake/r1_03213.jpg,1,elsa_d3:2849355014422:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03727.jpg,1,midjourney-images[1527],Midjourney
+general/fake/03165.jpg,1,dalle-3-images[365],DALL-E 3
+general/fake/03048.jpg,1,dalle-3-images[248],DALL-E 3
+general/fake/r1_03891.jpg,1,midjourney-images[1691],Midjourney
+general/real/r1_01571.jpg,0,coco2017:train2017/000000157886.jpg,real_photo
+general/fake/r1_03781.jpg,1,midjourney-images[1581],Midjourney
+general/real/r1_01238.jpg,0,coco2017:train2017/000000146805.jpg,real_photo
+general/real/wm_150095587.jpg,0,https://commons.wikimedia.org/wiki/File:At_Oxford_2024_050.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02509.jpg,1,midjourney-images[1109],Midjourney
+general/real/r1_00726.jpg,0,coco2017:train2017/000000510898.jpg,real_photo
+general/real/wm_81187748.jpg,0,https://commons.wikimedia.org/wiki/File:Food_Market_in_Bizerte_03.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_03591.jpg,1,elsa_d3:2849467006064:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00456.jpg,0,coco2017:train2017/000000284885.jpg,real_photo
+general/real/00623.jpg,0,coco2017:train2017/000000071171.jpg,real_photo
+general/real/r1_02131.jpg,0,coco2017:train2017/000000012268.jpg,real_photo
+general/fake/r1_03639.jpg,1,midjourney-images[1439],Midjourney
+general/fake/r1_02602.jpg,1,elsa_d3:2849235015412:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/01579.jpg,0,coco2017:train2017/000000266160.jpg,real_photo
+general/fake/02762.jpg,1,midjourney-images[1362],Midjourney
+general/fake/01957.jpg,1,elsa_d3:2849078012093:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02804.jpg,1,dalle-3-images[4],DALL-E 3
+general/real/r1_01253.jpg,0,coco2017:train2017/000000058254.jpg,real_photo
+general/fake/02996.jpg,1,dalle-3-images[196],DALL-E 3
+general/real/r1_00546.jpg,0,coco2017:train2017/000000240301.jpg,real_photo
+general/real/r1_02112.jpg,0,coco2017:train2017/000000035148.jpg,real_photo
+general/real/r1_02219.jpg,0,coco2017:train2017/000000500703.jpg,real_photo
+general/fake/r1_03328.jpg,1,elsa_d3:2849393018652:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00569.jpg,0,coco2017:train2017/000000420775.jpg,real_photo
+general/fake/r1_02435.jpg,1,elsa_d3:2849197001034:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01215.jpg,0,coco2017:train2017/000000483893.jpg,real_photo
+general/real/r1_01684.jpg,0,coco2017:train2017/000000328791.jpg,real_photo
+general/fake/01736.jpg,1,elsa_d3:2848993016283:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01534.jpg,0,coco2017:train2017/000000417455.jpg,real_photo
+general/real/00245.jpg,0,coco2017:train2017/000000098416.jpg,real_photo
+general/real/01571.jpg,0,coco2017:train2017/000000281582.jpg,real_photo
+general/real/wm_73974512.jpg,0,https://commons.wikimedia.org/wiki/File:Fish_hanging_in_the_sun_with_black_background.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_100150893.jpg,0,https://commons.wikimedia.org/wiki/File:Liver_yellow_dog_in_the_water_looking_at_viewer_at_golden_hour_in_Don_Det_Laos.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02864.jpg,1,dalle-3-images[64],DALL-E 3
+general/real/01585.jpg,0,coco2017:train2017/000000280363.jpg,real_photo
+general/fake/02396.jpg,1,elsa_d3:2849165009067:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00700.jpg,0,coco2017:train2017/000000413295.jpg,real_photo
+general/real/r1_01826.jpg,0,coco2017:train2017/000000033006.jpg,real_photo
+general/fake/02945.jpg,1,dalle-3-images[145],DALL-E 3
+general/fake/r1_02453.jpg,1,elsa_d3:2849197007703:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04108.jpg,1,dalle-3-images[508],DALL-E 3
+general/fake/02180.jpg,1,elsa_d3:2849101008615:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_02706.jpg,1,elsa_d3:2849252022988:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/01800.jpg,1,elsa_d3:2849006007493:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/03126.jpg,1,dalle-3-images[326],DALL-E 3
+general/real/wm_29727580.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Agathe_Vacher_et_Careena_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/03175.jpg,1,dalle-3-images[375],DALL-E 3
+general/fake/r1_03309.jpg,1,elsa_d3:2849393007364:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02606.jpg,1,midjourney-images[1206],Midjourney
+general/fake/02334.jpg,1,elsa_d3:2849164009272:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02550.jpg,1,elsa_d3:2849204015767:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03509.jpg,1,elsa_d3:2849427014097:gen1,CompVis/stable-diffusion-v1-4
+general/real/01069.jpg,0,coco2017:train2017/000000017267.jpg,real_photo
+general/fake/r1_04209.jpg,1,dalle-3-images[609],DALL-E 3
+general/real/00574.jpg,0,coco2017:train2017/000000234572.jpg,real_photo
+general/fake/r1_03027.jpg,1,elsa_d3:2849321002538:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01205.jpg,0,coco2017:train2017/000000145039.jpg,real_photo
+general/fake/r1_03416.jpg,1,elsa_d3:2849408020782:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/03189.jpg,1,dalle-3-images[389],DALL-E 3
+general/fake/02255.jpg,1,elsa_d3:2849125014369:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_04095.jpg,1,dalle-3-images[495],DALL-E 3
+general/real/00540.jpg,0,coco2017:train2017/000000210103.jpg,real_photo
+general/real/wm_182899974.jpg,0,https://commons.wikimedia.org/wiki/File:La_chapelle_armentieres_rue_arago.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_55038798.jpg,0,https://commons.wikimedia.org/wiki/File:Gedore_No._7_combination_wrenches_6%E2%80%9319_mm.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/01755.jpg,1,elsa_d3:2848993023661:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/01966.jpg,1,elsa_d3:2849078013561:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02749.jpg,1,elsa_d3:2849269007625:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_39520221.jpg,0,https://commons.wikimedia.org/wiki/File:Joukowsky-Pressure-Shock-01.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_04062.jpg,1,dalle-3-images[462],DALL-E 3
+general/real/wm_58232591.jpg,0,https://commons.wikimedia.org/wiki/File:Sara_-_Perro_Pastor_01.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_02409.jpg,1,elsa_d3:2849165016330:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01308.jpg,0,coco2017:train2017/000000492544.jpg,real_photo
+general/real/01282.jpg,0,coco2017:train2017/000000437049.jpg,real_photo
+general/real/00418.jpg,0,coco2017:train2017/000000504142.jpg,real_photo
+general/real/wm_30097098.jpg,0,"https://commons.wikimedia.org/wiki/File:Ben_Thanh,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_04.JPG (CC BY-SA 3.0)",real_photo_pro
+general/real/wm_29908898.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Maikel_van_der_Vleuten_et_VDL_Groep_Eureka_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/02545.jpg,1,midjourney-images[1145],Midjourney
+general/real/r1_01480.jpg,0,coco2017:train2017/000000489025.jpg,real_photo
+general/fake/r1_02528.jpg,1,elsa_d3:2849204010357:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00957.jpg,0,coco2017:train2017/000000431067.jpg,real_photo
+general/real/r1_02010.jpg,0,coco2017:train2017/000000174336.jpg,real_photo
+general/fake/r1_03146.jpg,1,elsa_d3:2849352020330:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00995.jpg,0,coco2017:train2017/000000176271.jpg,real_photo
+general/fake/r1_04093.jpg,1,dalle-3-images[493],DALL-E 3
+general/real/00035.jpg,0,coco2017:train2017/000000540186.jpg,real_photo
+general/real/wm_98256202.jpg,0,"https://commons.wikimedia.org/wiki/File:Pies_nierasowy,_20201225_1128_5278.jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/03170.jpg,1,dalle-3-images[370],DALL-E 3
+general/real/00830.jpg,0,coco2017:train2017/000000320039.jpg,real_photo
+general/fake/r1_03343.jpg,1,elsa_d3:2849408000351:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02132.jpg,1,elsa_d3:2849097038967:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00959.jpg,0,coco2017:train2017/000000538589.jpg,real_photo
+general/real/r1_00958.jpg,0,coco2017:train2017/000000362797.jpg,real_photo
+general/fake/r1_03221.jpg,1,elsa_d3:2849355016888:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_04297.jpg,1,dalle-3-images[697],DALL-E 3
+general/real/r1_02310.jpg,0,coco2017:train2017/000000107741.jpg,real_photo
+general/real/r1_00206.jpg,0,coco2017:train2017/000000321971.jpg,real_photo
+general/real/r1_02376.jpg,0,coco2017:train2017/000000499104.jpg,real_photo
+general/real/r1_02291.jpg,0,coco2017:train2017/000000154254.jpg,real_photo
+general/fake/r1_02856.jpg,1,elsa_d3:2849281010307:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00030.jpg,0,coco2017:train2017/000000385320.jpg,real_photo
+general/real/00728.jpg,0,coco2017:train2017/000000349737.jpg,real_photo
+general/fake/02528.jpg,1,midjourney-images[1128],Midjourney
+general/fake/r1_03324.jpg,1,elsa_d3:2849393013452:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01393.jpg,0,coco2017:train2017/000000443160.jpg,real_photo
+general/fake/r1_04000.jpg,1,dalle-3-images[400],DALL-E 3
+general/fake/03198.jpg,1,dalle-3-images[398],DALL-E 3
+general/fake/r1_02953.jpg,1,elsa_d3:2849288018716:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03767.jpg,1,midjourney-images[1567],Midjourney
+general/fake/r1_03518.jpg,1,elsa_d3:2849427015191:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_44439733.jpg,0,"https://commons.wikimedia.org/wiki/File:Ascensor_del_Monte_de_San_Pedro,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_113.JPG (CC BY-SA 4.0)",real_photo_pro
+general/real/wm_21594566.jpg,0,https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_-_03.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_46639998.jpg,0,https://commons.wikimedia.org/wiki/File:Cologne_Germany_Bundle-extractor-01.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01797.jpg,0,coco2017:train2017/000000538891.jpg,real_photo
+general/real/r1_00115.jpg,0,coco2017:train2017/000000414296.jpg,real_photo
+general/real/r1_02283.jpg,0,coco2017:train2017/000000565186.jpg,real_photo
+general/fake/02019.jpg,1,elsa_d3:2849097000754:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/01663.jpg,1,elsa_d3:2848987012366:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/01354.jpg,0,coco2017:train2017/000000291696.jpg,real_photo
+general/fake/r1_02438.jpg,1,elsa_d3:2849197002346:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01147.jpg,0,coco2017:train2017/000000191691.jpg,real_photo
+general/real/00766.jpg,0,coco2017:train2017/000000048636.jpg,real_photo
+general/real/wm_44833590.jpg,0,https://commons.wikimedia.org/wiki/File:2015_Uliczny_iluzjonista_w_Pradze.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00703.jpg,0,coco2017:train2017/000000371250.jpg,real_photo
+general/fake/r1_02765.jpg,1,elsa_d3:2849269011501:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03303.jpg,1,elsa_d3:2849393003325:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/wm_8281938.jpg,0,https://commons.wikimedia.org/wiki/File:Brazil_Bel%C3%A9m_Las_Docas_02.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/00975.jpg,0,coco2017:train2017/000000072843.jpg,real_photo
+general/fake/02443.jpg,1,midjourney-images[1043],Midjourney
+general/real/01150.jpg,0,coco2017:train2017/000000034089.jpg,real_photo
+general/fake/r1_03488.jpg,1,elsa_d3:2849427009767:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01360.jpg,0,coco2017:train2017/000000259683.jpg,real_photo
+general/fake/r1_04189.jpg,1,dalle-3-images[589],DALL-E 3
+general/real/r1_02244.jpg,0,coco2017:train2017/000000171695.jpg,real_photo
+general/fake/r1_02881.jpg,1,elsa_d3:2849281016723:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_02223.jpg,0,coco2017:train2017/000000174329.jpg,real_photo
+general/real/r1_01270.jpg,0,coco2017:train2017/000000502311.jpg,real_photo
+general/real/r1_01859.jpg,0,coco2017:train2017/000000188941.jpg,real_photo
+general/fake/r1_03670.jpg,1,midjourney-images[1470],Midjourney
+general/fake/02453.jpg,1,midjourney-images[1053],Midjourney
+general/fake/02068.jpg,1,elsa_d3:2849097018829:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03817.jpg,1,midjourney-images[1617],Midjourney
+general/real/r1_00025.jpg,0,coco2017:train2017/000000251395.jpg,real_photo
+general/fake/01653.jpg,1,elsa_d3:2848987009714:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03651.jpg,1,midjourney-images[1451],Midjourney
+general/real/r1_01237.jpg,0,coco2017:train2017/000000251344.jpg,real_photo
+general/real/wm_92290918.jpg,0,https://commons.wikimedia.org/wiki/File:Donsveertje_in_het_gras_26-04-2020._(actm.)_01.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/01267.jpg,0,coco2017:train2017/000000090778.jpg,real_photo
+general/fake/02401.jpg,1,midjourney-images[1001],Midjourney
+general/real/r1_00849.jpg,0,coco2017:train2017/000000372464.jpg,real_photo
+general/real/00684.jpg,0,coco2017:train2017/000000399839.jpg,real_photo
+general/real/r1_01288.jpg,0,coco2017:train2017/000000046316.jpg,real_photo
+general/real/r1_00701.jpg,0,coco2017:train2017/000000169858.jpg,real_photo
+general/fake/r1_02683.jpg,1,elsa_d3:2849252015714:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03096.jpg,1,elsa_d3:2849321022606:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00206.jpg,0,coco2017:train2017/000000267571.jpg,real_photo
+general/real/r1_00569.jpg,0,coco2017:train2017/000000046508.jpg,real_photo
+general/real/r1_01190.jpg,0,coco2017:train2017/000000245659.jpg,real_photo
+general/real/r1_02015.jpg,0,coco2017:train2017/000000221547.jpg,real_photo
+general/fake/03007.jpg,1,dalle-3-images[207],DALL-E 3
+general/fake/r1_03681.jpg,1,midjourney-images[1481],Midjourney
+general/real/01129.jpg,0,coco2017:train2017/000000044003.jpg,real_photo
+general/real/r1_00827.jpg,0,coco2017:train2017/000000184746.jpg,real_photo
+general/real/00980.jpg,0,coco2017:train2017/000000444672.jpg,real_photo
+general/real/r1_01642.jpg,0,coco2017:train2017/000000096473.jpg,real_photo
+general/real/00524.jpg,0,coco2017:train2017/000000169802.jpg,real_photo
+general/fake/02695.jpg,1,midjourney-images[1295],Midjourney
+general/fake/r1_03946.jpg,1,midjourney-images[1746],Midjourney
+general/real/wm_3749892.jpg,0,https://commons.wikimedia.org/wiki/File:CatWithOcularProsthetic.jpeg (CC BY-SA 3.0),real_photo_pro
+general/fake/03044.jpg,1,dalle-3-images[244],DALL-E 3
+general/fake/r1_04323.jpg,1,dalle-3-images[723],DALL-E 3
+general/real/r1_01694.jpg,0,coco2017:train2017/000000187475.jpg,real_photo
+general/real/01122.jpg,0,coco2017:train2017/000000147675.jpg,real_photo
+general/real/wm_13708990.jpg,0,https://commons.wikimedia.org/wiki/File:Chocolate_truffle_-_Delacre.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01643.jpg,0,coco2017:train2017/000000396224.jpg,real_photo
+general/real/r1_00098.jpg,0,coco2017:train2017/000000262242.jpg,real_photo
+general/real/00161.jpg,0,coco2017:train2017/000000219514.jpg,real_photo
+general/real/00403.jpg,0,coco2017:train2017/000000573349.jpg,real_photo
+general/fake/r1_03705.jpg,1,midjourney-images[1505],Midjourney
+general/real/wm_40309075.jpg,0,"https://commons.wikimedia.org/wiki/File:2014_Prowincja_Kotajk,_Stragany_z_jedzeniem_przed_klasztorem_Geghard_(04).jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_00290.jpg,0,coco2017:train2017/000000504948.jpg,real_photo
+general/real/01589.jpg,0,coco2017:train2017/000000330531.jpg,real_photo
+general/fake/01826.jpg,1,elsa_d3:2849006016559:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_18703692.jpg,0,"https://commons.wikimedia.org/wiki/File:A_touareg_at_the_Festival_au_Desert_near_Timbuktu,_Mali_2012.jpg (CC BY 2.0)",real_photo_pro
+general/real/r1_01263.jpg,0,coco2017:train2017/000000091667.jpg,real_photo
+general/real/r1_00078.jpg,0,coco2017:train2017/000000503569.jpg,real_photo
+general/fake/r1_02571.jpg,1,elsa_d3:2849235002035:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00048.jpg,0,coco2017:train2017/000000576253.jpg,real_photo
+general/fake/01863.jpg,1,elsa_d3:2849050019051:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_04056.jpg,1,dalle-3-images[456],DALL-E 3
+general/real/r1_00382.jpg,0,coco2017:train2017/000000469119.jpg,real_photo
+general/fake/r1_03350.jpg,1,elsa_d3:2849408001983:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_02373.jpg,0,coco2017:train2017/000000062540.jpg,real_photo
+general/real/r1_00085.jpg,0,coco2017:train2017/000000343642.jpg,real_photo
+general/real/00337.jpg,0,coco2017:train2017/000000278166.jpg,real_photo
+general/fake/02045.jpg,1,elsa_d3:2849097014972:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_02196.jpg,0,coco2017:train2017/000000070125.jpg,real_photo
+general/fake/02821.jpg,1,dalle-3-images[21],DALL-E 3
+general/real/r1_01405.jpg,0,coco2017:train2017/000000403104.jpg,real_photo
+general/fake/r1_02712.jpg,1,elsa_d3:2849252025486:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_04301.jpg,1,dalle-3-images[701],DALL-E 3
+general/fake/r1_02660.jpg,1,elsa_d3:2849252003962:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_79151816.jpg,0,https://commons.wikimedia.org/wiki/File:Digging_dog_Delaware_seashore_DE1.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01469.jpg,0,coco2017:train2017/000000287970.jpg,real_photo
+general/real/r1_02177.jpg,0,coco2017:train2017/000000384308.jpg,real_photo
+general/fake/01859.jpg,1,elsa_d3:2849050018727:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02115.jpg,1,elsa_d3:2849097035525:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03072.jpg,1,elsa_d3:2849321019340:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02312.jpg,1,elsa_d3:2849164002234:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/01867.jpg,1,elsa_d3:2849050019537:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01520.jpg,0,coco2017:train2017/000000302789.jpg,real_photo
+general/fake/r1_03411.jpg,1,elsa_d3:2849408018139:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_02386.jpg,0,coco2017:train2017/000000493067.jpg,real_photo
+general/fake/01973.jpg,1,elsa_d3:2849078014407:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02327.jpg,1,elsa_d3:2849164008425:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00850.jpg,0,coco2017:train2017/000000001856.jpg,real_photo
+general/real/wm_3244373.jpg,0,https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg (Public domain),real_photo_pro
+general/real/wm_103651060.jpg,0,https://commons.wikimedia.org/wiki/File:Persea_americana_from_Canadian_supermarket.jpg (CC0),real_photo_pro
+general/real/r1_00374.jpg,0,coco2017:train2017/000000109869.jpg,real_photo
+general/real/01008.jpg,0,coco2017:train2017/000000436174.jpg,real_photo
+general/real/wm_100150891.jpg,0,https://commons.wikimedia.org/wiki/File:White_dog_sleeping_on_the_floor_with_puppies_after_nursing_in_Don_Det_Laos.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00711.jpg,0,coco2017:train2017/000000353275.jpg,real_photo
+general/real/00656.jpg,0,coco2017:train2017/000000310227.jpg,real_photo
+general/fake/r1_02696.jpg,1,elsa_d3:2849252019551:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/01147.jpg,0,coco2017:train2017/000000578703.jpg,real_photo
+general/fake/02333.jpg,1,elsa_d3:2849164009272:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02611.jpg,1,midjourney-images[1211],Midjourney
+general/fake/r1_04044.jpg,1,dalle-3-images[444],DALL-E 3
+general/real/r1_02369.jpg,0,coco2017:train2017/000000011696.jpg,real_photo
+general/real/r1_01450.jpg,0,coco2017:train2017/000000197424.jpg,real_photo
+general/real/r1_01570.jpg,0,coco2017:train2017/000000434217.jpg,real_photo
+general/fake/02924.jpg,1,dalle-3-images[124],DALL-E 3
+general/fake/r1_02969.jpg,1,elsa_d3:2849288020405:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_02890.jpg,1,elsa_d3:2849288003000:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00892.jpg,0,coco2017:train2017/000000356660.jpg,real_photo
+general/real/r1_01487.jpg,0,coco2017:train2017/000000419051.jpg,real_photo
+general/fake/r1_04277.jpg,1,dalle-3-images[677],DALL-E 3
+general/real/wm_24634377.jpg,0,"https://commons.wikimedia.org/wiki/File:At_Lyngen_fjord,_Sp%C3%A5kenes_in_2012_June.jpg (CC BY-SA 3.0)",real_photo_pro
+general/fake/r1_03684.jpg,1,midjourney-images[1484],Midjourney
+general/fake/02326.jpg,1,elsa_d3:2849164008425:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_04057.jpg,1,dalle-3-images[457],DALL-E 3
+general/fake/r1_03811.jpg,1,midjourney-images[1611],Midjourney
+general/fake/r1_03395.jpg,1,elsa_d3:2849408013334:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02859.jpg,1,dalle-3-images[59],DALL-E 3
+general/fake/02527.jpg,1,midjourney-images[1127],Midjourney
+general/fake/02173.jpg,1,elsa_d3:2849101004271:gen1,CompVis/stable-diffusion-v1-4
+general/real/00702.jpg,0,coco2017:train2017/000000336182.jpg,real_photo
+general/real/00562.jpg,0,coco2017:train2017/000000406404.jpg,real_photo
+general/real/wm_147116415.jpg,0,"https://commons.wikimedia.org/wiki/File:Corso_Garibaldi,_Benevento_02.jpg (CC0)",real_photo_pro
+general/real/00880.jpg,0,coco2017:train2017/000000389335.jpg,real_photo
+general/fake/02605.jpg,1,midjourney-images[1205],Midjourney
+general/real/00870.jpg,0,coco2017:train2017/000000028377.jpg,real_photo
+general/real/r1_00939.jpg,0,coco2017:train2017/000000090365.jpg,real_photo
+general/fake/r1_03907.jpg,1,midjourney-images[1707],Midjourney
+general/real/r1_00768.jpg,0,coco2017:train2017/000000328374.jpg,real_photo
+general/fake/01620.jpg,1,elsa_d3:2848900009288:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02444.jpg,1,midjourney-images[1044],Midjourney
+general/real/r1_02162.jpg,0,coco2017:train2017/000000129592.jpg,real_photo
+general/real/01045.jpg,0,coco2017:train2017/000000455229.jpg,real_photo
+general/fake/01964.jpg,1,elsa_d3:2849078013561:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/01155.jpg,0,coco2017:train2017/000000293452.jpg,real_photo
+general/fake/r1_04006.jpg,1,dalle-3-images[406],DALL-E 3
+general/fake/r1_04171.jpg,1,dalle-3-images[571],DALL-E 3
+general/real/r1_00253.jpg,0,coco2017:train2017/000000107427.jpg,real_photo
+general/real/r1_01275.jpg,0,coco2017:train2017/000000518605.jpg,real_photo
+general/fake/01897.jpg,1,elsa_d3:2849078000900:gen1,CompVis/stable-diffusion-v1-4
+general/real/00098.jpg,0,coco2017:train2017/000000549399.jpg,real_photo
+general/fake/r1_04250.jpg,1,dalle-3-images[650],DALL-E 3
+general/real/r1_01667.jpg,0,coco2017:train2017/000000226197.jpg,real_photo
+general/real/01388.jpg,0,coco2017:train2017/000000572861.jpg,real_photo
+general/real/r1_01242.jpg,0,coco2017:train2017/000000011721.jpg,real_photo
+general/real/wm_61514461.jpg,0,"https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Nyhavn_--_2017_--_1707.jpg (CC BY-SA 4.0)",real_photo_pro
+general/fake/r1_04018.jpg,1,dalle-3-images[418],DALL-E 3
+general/fake/r1_02914.jpg,1,elsa_d3:2849288008681:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02414.jpg,1,elsa_d3:2849165016333:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01597.jpg,0,coco2017:train2017/000000397693.jpg,real_photo
+general/real/wm_29830072.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Jane_Richards_Philips_et_Pablo_de_Virton.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01490.jpg,0,coco2017:train2017/000000237558.jpg,real_photo
+general/real/01363.jpg,0,coco2017:train2017/000000519853.jpg,real_photo
+general/real/00991.jpg,0,coco2017:train2017/000000069577.jpg,real_photo
+general/real/r1_02297.jpg,0,coco2017:train2017/000000346642.jpg,real_photo
+general/real/01066.jpg,0,coco2017:train2017/000000064390.jpg,real_photo
+general/fake/r1_03150.jpg,1,elsa_d3:2849352020635:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01802.jpg,0,coco2017:train2017/000000037624.jpg,real_photo
+general/fake/r1_02885.jpg,1,elsa_d3:2849281018899:gen1,CompVis/stable-diffusion-v1-4
+general/real/00253.jpg,0,coco2017:train2017/000000476597.jpg,real_photo
+general/real/00876.jpg,0,coco2017:train2017/000000366630.jpg,real_photo
+general/fake/01682.jpg,1,elsa_d3:2848987024616:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01075.jpg,0,coco2017:train2017/000000498555.jpg,real_photo
+general/fake/r1_03372.jpg,1,elsa_d3:2849408006856:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01197.jpg,0,coco2017:train2017/000000110783.jpg,real_photo
+general/real/01597.jpg,0,coco2017:train2017/000000560756.jpg,real_photo
+general/fake/01654.jpg,1,elsa_d3:2848987009714:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02895.jpg,1,dalle-3-images[95],DALL-E 3
+general/fake/r1_04015.jpg,1,dalle-3-images[415],DALL-E 3
+general/real/r1_02039.jpg,0,coco2017:train2017/000000188146.jpg,real_photo
+general/real/r1_01754.jpg,0,coco2017:train2017/000000512416.jpg,real_photo
+general/real/wm_1248745.jpg,0,https://commons.wikimedia.org/wiki/File:Cocker_spaniel_angielski_zlotyy.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00227.jpg,0,coco2017:train2017/000000535506.jpg,real_photo
+general/real/r1_00501.jpg,0,coco2017:train2017/000000163012.jpg,real_photo
+general/fake/01817.jpg,1,elsa_d3:2849006011604:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03785.jpg,1,midjourney-images[1585],Midjourney
+general/fake/r1_03658.jpg,1,midjourney-images[1458],Midjourney
+general/fake/03029.jpg,1,dalle-3-images[229],DALL-E 3
+general/fake/r1_02489.jpg,1,elsa_d3:2849197015807:gen1,CompVis/stable-diffusion-v1-4
+general/real/01218.jpg,0,coco2017:train2017/000000416765.jpg,real_photo
+general/real/wm_29680269.jpg,0,"https://commons.wikimedia.org/wiki/File:Rome_(Italy),_Piazza_della_Rotonda,_Hub_of_a_Coach_--_2013_--_10.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/00391.jpg,0,coco2017:train2017/000000468604.jpg,real_photo
+general/fake/02261.jpg,1,elsa_d3:2849125020674:gen1,CompVis/stable-diffusion-v1-4
+general/real/00019.jpg,0,coco2017:train2017/000000086408.jpg,real_photo
+general/real/r1_00482.jpg,0,coco2017:train2017/000000047718.jpg,real_photo
+general/real/wm_29727979.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Faye_Schoch_et_Nouvelle_Europe_Z.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_194511868.jpg,0,https://commons.wikimedia.org/wiki/File:Lille_rue_d_alembert.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_02872.jpg,1,elsa_d3:2849281014549:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_45575603.jpg,0,https://commons.wikimedia.org/wiki/File:(Man)_Chest_tattoo._Monument_to_Yuri_Gagarin_(astronaut)_in_Moscow._Color.jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/r1_03014.jpg,1,elsa_d3:2849321001914:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03808.jpg,1,midjourney-images[1608],Midjourney
+general/fake/02496.jpg,1,midjourney-images[1096],Midjourney
+general/fake/r1_02751.jpg,1,elsa_d3:2849269007625:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02846.jpg,1,elsa_d3:2849281006631:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02738.jpg,1,elsa_d3:2849269001253:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02382.jpg,1,elsa_d3:2849164018275:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/01495.jpg,0,coco2017:train2017/000000499957.jpg,real_photo
+general/real/r1_02193.jpg,0,coco2017:train2017/000000490491.jpg,real_photo
+general/real/01369.jpg,0,coco2017:train2017/000000372161.jpg,real_photo
+general/fake/r1_02433.jpg,1,elsa_d3:2849197001034:gen1,CompVis/stable-diffusion-v1-4
+general/fake/03000.jpg,1,dalle-3-images[200],DALL-E 3
+general/real/r1_02304.jpg,0,coco2017:train2017/000000436871.jpg,real_photo
+general/real/wm_29908801.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Eduardo_Menezes_et_Caruschka_2_1.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/02992.jpg,1,dalle-3-images[192],DALL-E 3
+general/real/r1_01702.jpg,0,coco2017:train2017/000000184358.jpg,real_photo
+general/fake/r1_02702.jpg,1,elsa_d3:2849252021482:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03526.jpg,1,elsa_d3:2849427015975:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00855.jpg,0,coco2017:train2017/000000248300.jpg,real_photo
+general/fake/r1_02703.jpg,1,elsa_d3:2849252021482:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00488.jpg,0,coco2017:train2017/000000274233.jpg,real_photo
+general/real/wm_14989780.jpg,0,https://commons.wikimedia.org/wiki/File:Acer_platanoides_Marki_2.JPG (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_03499.jpg,1,elsa_d3:2849427011665:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02052.jpg,1,elsa_d3:2849097015695:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_59841198.jpg,0,https://commons.wikimedia.org/wiki/File:Hund_mit_Schutzbrille.jpg (CC BY-SA 2.0 de),real_photo_pro
+general/fake/01777.jpg,1,elsa_d3:2849006001758:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00210.jpg,0,coco2017:train2017/000000536027.jpg,real_photo
+general/real/01548.jpg,0,coco2017:train2017/000000401429.jpg,real_photo
+general/real/01324.jpg,0,coco2017:train2017/000000234349.jpg,real_photo
+general/fake/r1_03354.jpg,1,elsa_d3:2849408003284:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00001.jpg,0,coco2017:train2017/000000522418.jpg,real_photo
+general/fake/r1_02533.jpg,1,elsa_d3:2849204012284:gen1,CompVis/stable-diffusion-v1-4
+general/fake/01860.jpg,1,elsa_d3:2849050019051:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02214.jpg,0,coco2017:train2017/000000507950.jpg,real_photo
+general/fake/r1_03437.jpg,1,elsa_d3:2849408024014:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_02630.jpg,1,elsa_d3:2849235025917:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00878.jpg,0,coco2017:train2017/000000254277.jpg,real_photo
+general/fake/r1_04025.jpg,1,dalle-3-images[425],DALL-E 3
+general/real/wm_29893113.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Daniel_Deusser_et_Mouse.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_62317627.jpg,0,https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_July_2017_03.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_02243.jpg,0,coco2017:train2017/000000422432.jpg,real_photo
+general/real/00955.jpg,0,coco2017:train2017/000000123289.jpg,real_photo
+general/real/r1_01727.jpg,0,coco2017:train2017/000000398604.jpg,real_photo
+general/fake/01818.jpg,1,elsa_d3:2849006011604:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01825.jpg,0,coco2017:train2017/000000100726.jpg,real_photo
+general/real/01527.jpg,0,coco2017:train2017/000000462635.jpg,real_photo
+general/fake/r1_03810.jpg,1,midjourney-images[1610],Midjourney
+general/real/r1_00763.jpg,0,coco2017:train2017/000000528516.jpg,real_photo
+general/fake/r1_04187.jpg,1,dalle-3-images[587],DALL-E 3
+general/real/r1_00902.jpg,0,coco2017:train2017/000000167647.jpg,real_photo
+general/real/r1_00449.jpg,0,coco2017:train2017/000000136584.jpg,real_photo
+general/fake/r1_02804.jpg,1,elsa_d3:2849269022055:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01743.jpg,0,coco2017:train2017/000000489159.jpg,real_photo
+general/real/wm_74463225.jpg,0,https://commons.wikimedia.org/wiki/File:20181105_BR296_ZBAHalleNord_DSC09364-2_PtrQs.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_02081.jpg,0,coco2017:train2017/000000469134.jpg,real_photo
+general/real/01191.jpg,0,coco2017:train2017/000000495626.jpg,real_photo
+general/fake/02455.jpg,1,midjourney-images[1055],Midjourney
+general/fake/r1_04174.jpg,1,dalle-3-images[574],DALL-E 3
+general/real/r1_01199.jpg,0,coco2017:train2017/000000191301.jpg,real_photo
+general/real/00854.jpg,0,coco2017:train2017/000000300138.jpg,real_photo
+general/fake/r1_03139.jpg,1,elsa_d3:2849352014617:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02716.jpg,1,elsa_d3:2849252027641:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/01516.jpg,0,coco2017:train2017/000000378655.jpg,real_photo
+general/fake/02106.jpg,1,elsa_d3:2849097033601:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_00369.jpg,0,coco2017:train2017/000000054344.jpg,real_photo
+general/real/r1_02328.jpg,0,coco2017:train2017/000000232618.jpg,real_photo
+general/real/00180.jpg,0,coco2017:train2017/000000029913.jpg,real_photo
+general/fake/r1_04031.jpg,1,dalle-3-images[431],DALL-E 3
+general/real/r1_00476.jpg,0,coco2017:train2017/000000575428.jpg,real_photo
+general/real/r1_01827.jpg,0,coco2017:train2017/000000091304.jpg,real_photo
+general/real/wm_165857318.jpg,0,"https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D0%BA%D0%BE%D1%82_%D0%B2_%D1%82%D1%80%D0%B0%D0%B2%D0%B5_%D0%BD%D0%B0_%D0%AD%D0%BB%D0%B5%D0%B1%D0%B5%D1%81%D0%BE%D0%B2%D0%B0.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_00462.jpg,0,coco2017:train2017/000000216695.jpg,real_photo
+general/fake/r1_03734.jpg,1,midjourney-images[1534],Midjourney
+general/fake/02990.jpg,1,dalle-3-images[190],DALL-E 3
+general/real/00301.jpg,0,coco2017:train2017/000000190767.jpg,real_photo
+general/real/wm_39695506.jpg,0,https://commons.wikimedia.org/wiki/File:On_the_Sochi_Olympic_Park_Circuit.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01451.jpg,0,coco2017:train2017/000000580607.jpg,real_photo
+general/fake/r1_04358.jpg,1,dalle-3-images[758],DALL-E 3
+general/fake/02230.jpg,1,elsa_d3:2849125006383:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/01409.jpg,0,coco2017:train2017/000000555197.jpg,real_photo
+general/fake/r1_02898.jpg,1,elsa_d3:2849288006152:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_193570281.jpg,0,https://commons.wikimedia.org/wiki/File:Dipsacus_seedling.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_18287999.jpg,0,https://commons.wikimedia.org/wiki/File:AB_BDe_4-4_Jakobsbad_-_Urn%C3%A4sch.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_02905.jpg,1,elsa_d3:2849288008076:gen1,CompVis/stable-diffusion-v1-4
+general/real/wm_29893414.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Pius_Schwizer_et_Coolgirl.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00968.jpg,0,coco2017:train2017/000000384554.jpg,real_photo
+general/real/00036.jpg,0,coco2017:train2017/000000242611.jpg,real_photo
+general/fake/02958.jpg,1,dalle-3-images[158],DALL-E 3
+general/fake/r1_04028.jpg,1,dalle-3-images[428],DALL-E 3
+general/fake/r1_03961.jpg,1,midjourney-images[1761],Midjourney
+general/real/r1_01830.jpg,0,coco2017:train2017/000000437374.jpg,real_photo
+general/fake/02825.jpg,1,dalle-3-images[25],DALL-E 3
+general/fake/r1_04309.jpg,1,dalle-3-images[709],DALL-E 3
+general/real/r1_01216.jpg,0,coco2017:train2017/000000107960.jpg,real_photo
+general/fake/01811.jpg,1,elsa_d3:2849006010672:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03766.jpg,1,midjourney-images[1566],Midjourney
+general/fake/02513.jpg,1,midjourney-images[1113],Midjourney
+general/fake/01703.jpg,1,elsa_d3:2848993002219:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_02427.jpg,1,elsa_d3:2849165018528:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02121.jpg,1,elsa_d3:2849097036607:gen1,CompVis/stable-diffusion-v1-4
+general/real/00791.jpg,0,coco2017:train2017/000000280607.jpg,real_photo
+general/real/00775.jpg,0,coco2017:train2017/000000093725.jpg,real_photo
+general/fake/01768.jpg,1,elsa_d3:2849006000268:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00284.jpg,0,coco2017:train2017/000000542510.jpg,real_photo
+general/real/00957.jpg,0,coco2017:train2017/000000169598.jpg,real_photo
+general/fake/r1_02471.jpg,1,elsa_d3:2849197011715:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03101.jpg,1,elsa_d3:2849321023059:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01004.jpg,0,coco2017:train2017/000000372384.jpg,real_photo
+general/real/r1_00665.jpg,0,coco2017:train2017/000000372252.jpg,real_photo
+general/fake/02986.jpg,1,dalle-3-images[186],DALL-E 3
+general/real/r1_01105.jpg,0,coco2017:train2017/000000241645.jpg,real_photo
+general/fake/r1_03906.jpg,1,midjourney-images[1706],Midjourney
+general/real/r1_01383.jpg,0,coco2017:train2017/000000534128.jpg,real_photo
+general/fake/02902.jpg,1,dalle-3-images[102],DALL-E 3
+general/real/r1_01467.jpg,0,coco2017:train2017/000000125160.jpg,real_photo
+general/real/r1_02045.jpg,0,coco2017:train2017/000000448320.jpg,real_photo
+general/real/wm_40248562.jpg,0,"https://commons.wikimedia.org/wiki/File:Lucky_en_Panzerwiese,_M%C3%BAnich,_Alemania,_2014-12-24,_DD_07.JPG (CC BY-SA 4.0)",real_photo_pro
+general/fake/r1_04151.jpg,1,dalle-3-images[551],DALL-E 3
+general/fake/r1_03483.jpg,1,elsa_d3:2849427007786:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_02140.jpg,0,coco2017:train2017/000000436162.jpg,real_photo
+general/real/00713.jpg,0,coco2017:train2017/000000362373.jpg,real_photo
+general/fake/02678.jpg,1,midjourney-images[1278],Midjourney
+general/real/r1_01981.jpg,0,coco2017:train2017/000000065969.jpg,real_photo
+general/real/r1_00330.jpg,0,coco2017:train2017/000000231402.jpg,real_photo
+general/fake/01900.jpg,1,elsa_d3:2849078002175:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_02832.jpg,1,elsa_d3:2849281005112:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_01211.jpg,0,coco2017:train2017/000000132861.jpg,real_photo
+general/real/wm_124859918.jpg,0,https://commons.wikimedia.org/wiki/File:Chinese_crested_dog_on_the_beach_(13200).jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01824.jpg,0,coco2017:train2017/000000279524.jpg,real_photo
+general/fake/r1_03660.jpg,1,midjourney-images[1460],Midjourney
+general/fake/r1_03302.jpg,1,elsa_d3:2849393003325:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_01339.jpg,0,coco2017:train2017/000000279818.jpg,real_photo
+general/fake/r1_03482.jpg,1,elsa_d3:2849427007786:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02921.jpg,1,dalle-3-images[121],DALL-E 3
+general/real/r1_00677.jpg,0,coco2017:train2017/000000056714.jpg,real_photo
+general/real/01209.jpg,0,coco2017:train2017/000000346006.jpg,real_photo
+general/real/01529.jpg,0,coco2017:train2017/000000022690.jpg,real_photo
+general/fake/r1_04207.jpg,1,dalle-3-images[607],DALL-E 3
+general/real/r1_00216.jpg,0,coco2017:train2017/000000509807.jpg,real_photo
+general/real/wm_130955741.jpg,0,https://commons.wikimedia.org/wiki/File:Uitrollend_blad_van_een_Polystichum_setiferum._19-04-2023._(d.j.b)_01.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00427.jpg,0,coco2017:train2017/000000402027.jpg,real_photo
+general/real/r1_00879.jpg,0,coco2017:train2017/000000050099.jpg,real_photo
+general/fake/r1_03010.jpg,1,elsa_d3:2849321001505:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03986.jpg,1,midjourney-images[1786],Midjourney
+general/real/r1_01820.jpg,0,coco2017:train2017/000000405440.jpg,real_photo
+general/fake/r1_03854.jpg,1,midjourney-images[1654],Midjourney
+general/fake/01927.jpg,1,elsa_d3:2849078006527:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01547.jpg,0,coco2017:train2017/000000203292.jpg,real_photo
+general/fake/r1_04264.jpg,1,dalle-3-images[664],DALL-E 3
+general/real/01180.jpg,0,coco2017:train2017/000000451772.jpg,real_photo
+general/fake/r1_03807.jpg,1,midjourney-images[1607],Midjourney
+general/fake/r1_02537.jpg,1,elsa_d3:2849204013207:gen1,CompVis/stable-diffusion-v1-4
+general/real/01184.jpg,0,coco2017:train2017/000000495088.jpg,real_photo
+general/fake/02627.jpg,1,midjourney-images[1227],Midjourney
+general/real/r1_00791.jpg,0,coco2017:train2017/000000353295.jpg,real_photo
+general/fake/r1_03484.jpg,1,elsa_d3:2849427009665:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00652.jpg,0,coco2017:train2017/000000453757.jpg,real_photo
+general/real/wm_68608952.jpg,0,https://commons.wikimedia.org/wiki/File:Tabby_cat_with_blue_eyes-3336579.jpg (CC0),real_photo_pro
+general/real/00397.jpg,0,coco2017:train2017/000000227227.jpg,real_photo
+general/real/wm_42774508.jpg,0,https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Laohutan-Ocean-Park-02.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_04133.jpg,1,dalle-3-images[533],DALL-E 3
+general/fake/02672.jpg,1,midjourney-images[1272],Midjourney
+general/real/r1_01725.jpg,0,coco2017:train2017/000000081782.jpg,real_photo
+general/real/r1_01492.jpg,0,coco2017:train2017/000000179191.jpg,real_photo
+general/fake/r1_03336.jpg,1,elsa_d3:2849408000062:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/00356.jpg,0,coco2017:train2017/000000207264.jpg,real_photo
+general/fake/02160.jpg,1,elsa_d3:2849097049270:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_04219.jpg,1,dalle-3-images[619],DALL-E 3
+general/real/00268.jpg,0,coco2017:train2017/000000231163.jpg,real_photo
+general/real/wm_1651809.jpg,0,https://commons.wikimedia.org/wiki/File:4.FMC_-_Dullahan_-_Marek_Przew%C5%82ocki_-_01a.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/wm_37674141.jpg,0,https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China-Chinese-boy-eating-local-delicassy-01.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_01319.jpg,0,coco2017:train2017/000000548159.jpg,real_photo
+general/fake/r1_03053.jpg,1,elsa_d3:2849321017435:gen1,CompVis/stable-diffusion-v1-4
+general/fake/r1_03536.jpg,1,elsa_d3:2849427017792:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02525.jpg,1,midjourney-images[1125],Midjourney
+general/real/wm_133833394.jpg,0,https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_040.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_00158.jpg,0,coco2017:train2017/000000368367.jpg,real_photo
+general/real/wm_148133079.jpg,0,https://commons.wikimedia.org/wiki/File:Mini_Poodle_Pup_Belgian_Malinois_Mysore_Apr23_R16_07313.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00920.jpg,0,coco2017:train2017/000000399851.jpg,real_photo
+general/real/wm_199190079.jpg,0,https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow_(cropped2).jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/01625.jpg,1,elsa_d3:2848900011833:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01947.jpg,0,coco2017:train2017/000000390841.jpg,real_photo
+general/fake/02047.jpg,1,elsa_d3:2849097014972:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00600.jpg,0,coco2017:train2017/000000256630.jpg,real_photo
+general/real/wm_27450733.jpg,0,https://commons.wikimedia.org/wiki/File:Dorayaki_001_(2).jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00202.jpg,0,coco2017:train2017/000000045094.jpg,real_photo
+general/real/r1_02318.jpg,0,coco2017:train2017/000000204536.jpg,real_photo
+general/real/wm_39830045.jpg,0,https://commons.wikimedia.org/wiki/File:20150425_Oberhausen_Impericon_Festival_-_Andreas_D%C3%B6rner_of_Caliban_0077.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/r1_00785.jpg,0,coco2017:train2017/000000213455.jpg,real_photo
+general/fake/r1_02903.jpg,1,elsa_d3:2849288007441:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_01857.jpg,0,coco2017:train2017/000000248089.jpg,real_photo
+general/real/r1_02198.jpg,0,coco2017:train2017/000000023807.jpg,real_photo
+general/real/r1_01742.jpg,0,coco2017:train2017/000000066769.jpg,real_photo
+general/real/r1_00223.jpg,0,coco2017:train2017/000000096107.jpg,real_photo
+general/real/00146.jpg,0,coco2017:train2017/000000545959.jpg,real_photo
+general/real/r1_01311.jpg,0,coco2017:train2017/000000329494.jpg,real_photo
+general/real/r1_00295.jpg,0,coco2017:train2017/000000545735.jpg,real_photo
+general/fake/02467.jpg,1,midjourney-images[1067],Midjourney
+general/fake/r1_02592.jpg,1,elsa_d3:2849235013495:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_03879.jpg,1,midjourney-images[1679],Midjourney
+general/fake/r1_03092.jpg,1,elsa_d3:2849321022481:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_33676954.jpg,0,https://commons.wikimedia.org/wiki/File:Aircraft_spotters_at_Danish_Airshow_2014-06-22_cropped.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/00641.jpg,0,coco2017:train2017/000000284350.jpg,real_photo
+general/real/r1_01359.jpg,0,coco2017:train2017/000000035887.jpg,real_photo
+general/fake/r1_02752.jpg,1,elsa_d3:2849269008640:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_26833243.jpg,0,"https://commons.wikimedia.org/wiki/File:Oia_in_Santorini,_Greece_001.jpg (CC BY-SA 3.0)",real_photo_pro
+general/real/00663.jpg,0,coco2017:train2017/000000224757.jpg,real_photo
+general/real/wm_98123056.jpg,0,https://commons.wikimedia.org/wiki/File:20200222_FIS_NC_COC_Eisenerz_PRC_HS109_Women_Sana_Azegami_850_4080.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_134036624.jpg,0,https://commons.wikimedia.org/wiki/File:Cheroot_Smoking_(edited).jpg (CC BY-SA 4.0),real_photo_pro
+general/fake/02588.jpg,1,midjourney-images[1188],Midjourney
+general/fake/r1_03399.jpg,1,elsa_d3:2849408014787:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/00396.jpg,0,coco2017:train2017/000000261779.jpg,real_photo
+general/fake/03184.jpg,1,dalle-3-images[384],DALL-E 3
+general/real/r1_01138.jpg,0,coco2017:train2017/000000084540.jpg,real_photo
+general/fake/r1_04295.jpg,1,dalle-3-images[695],DALL-E 3
+general/real/00956.jpg,0,coco2017:train2017/000000209322.jpg,real_photo
+general/real/wm_25627988.jpg,0,https://commons.wikimedia.org/wiki/File:Clevedon_MMB_88_M5.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/00699.jpg,0,coco2017:train2017/000000183803.jpg,real_photo
+general/fake/r1_03070.jpg,1,elsa_d3:2849321019097:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02547.jpg,1,elsa_d3:2849204015257:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/02200.jpg,1,elsa_d3:2849101018542:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/wm_44107636.jpg,0,"https://commons.wikimedia.org/wiki/File:Infinity_Edge_Pool,_Mauritius.JPG (CC BY-SA 4.0)",real_photo_pro
+general/fake/02935.jpg,1,dalle-3-images[135],DALL-E 3
+general/real/r1_00284.jpg,0,coco2017:train2017/000000573962.jpg,real_photo
+general/fake/r1_03234.jpg,1,elsa_d3:2849368002238:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/wm_188834025.jpg,0,https://commons.wikimedia.org/wiki/File:At_Tenerife_2026_566_-_Musaceae_flower.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/00038.jpg,0,coco2017:train2017/000000269105.jpg,real_photo
+general/real/r1_01167.jpg,0,coco2017:train2017/000000068878.jpg,real_photo
+general/real/01346.jpg,0,coco2017:train2017/000000307209.jpg,real_photo
+general/fake/r1_03858.jpg,1,midjourney-images[1658],Midjourney
+general/real/r1_00972.jpg,0,coco2017:train2017/000000104841.jpg,real_photo
+general/fake/02470.jpg,1,midjourney-images[1070],Midjourney
+general/fake/01850.jpg,1,elsa_d3:2849050014770:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/00016.jpg,0,coco2017:train2017/000000328757.jpg,real_photo
+general/fake/r1_03068.jpg,1,elsa_d3:2849321019097:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_02171.jpg,0,coco2017:train2017/000000171464.jpg,real_photo
+general/real/00877.jpg,0,coco2017:train2017/000000501080.jpg,real_photo
+general/fake/02286.jpg,1,elsa_d3:2849149008346:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02939.jpg,1,elsa_d3:2849288014755:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_02038.jpg,0,coco2017:train2017/000000048185.jpg,real_photo
+general/fake/r1_04142.jpg,1,dalle-3-images[542],DALL-E 3
+general/real/wm_37416318.jpg,0,https://commons.wikimedia.org/wiki/File:Marennes_17_La_Cayenne_D%C3%A9part_bateau_passeur_2014.jpg (CC BY-SA 3.0),real_photo_pro
+general/fake/r1_02800.jpg,1,elsa_d3:2849269019546:gen0,DeepFloyd/IF-II-L-v1.0
+general/real/r1_00107.jpg,0,coco2017:train2017/000000350447.jpg,real_photo
+general/real/01365.jpg,0,coco2017:train2017/000000167696.jpg,real_photo
+general/real/r1_00786.jpg,0,coco2017:train2017/000000440093.jpg,real_photo
+general/fake/r1_04398.jpg,1,dalle-3-images[798],DALL-E 3
+general/real/r1_01510.jpg,0,coco2017:train2017/000000550051.jpg,real_photo
+general/real/r1_01583.jpg,0,coco2017:train2017/000000331329.jpg,real_photo
+general/fake/01846.jpg,1,elsa_d3:2849050014582:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_04201.jpg,1,dalle-3-images[601],DALL-E 3
+general/real/00732.jpg,0,coco2017:train2017/000000129739.jpg,real_photo
+general/fake/02694.jpg,1,midjourney-images[1294],Midjourney
+general/fake/r1_03720.jpg,1,midjourney-images[1520],Midjourney
+general/fake/r1_04262.jpg,1,dalle-3-images[662],DALL-E 3
+general/real/r1_02003.jpg,0,coco2017:train2017/000000292482.jpg,real_photo
+general/real/00512.jpg,0,coco2017:train2017/000000511117.jpg,real_photo
+general/real/r1_00064.jpg,0,coco2017:train2017/000000023200.jpg,real_photo
+general/real/r1_00509.jpg,0,coco2017:train2017/000000368905.jpg,real_photo
+general/fake/r1_04022.jpg,1,dalle-3-images[422],DALL-E 3
+general/real/r1_01399.jpg,0,coco2017:train2017/000000109361.jpg,real_photo
+general/real/01136.jpg,0,coco2017:train2017/000000576822.jpg,real_photo
+general/real/00658.jpg,0,coco2017:train2017/000000090935.jpg,real_photo
+general/real/r1_01651.jpg,0,coco2017:train2017/000000481115.jpg,real_photo
+general/real/00378.jpg,0,coco2017:train2017/000000077184.jpg,real_photo
+general/real/r1_02311.jpg,0,coco2017:train2017/000000205352.jpg,real_photo
+general/fake/r1_02869.jpg,1,elsa_d3:2849281014114:gen1,CompVis/stable-diffusion-v1-4
+general/real/01519.jpg,0,coco2017:train2017/000000337488.jpg,real_photo
+general/fake/r1_04223.jpg,1,dalle-3-images[623],DALL-E 3
+general/fake/01969.jpg,1,elsa_d3:2849078013959:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02211.jpg,1,elsa_d3:2849101019639:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/fake/r1_03410.jpg,1,elsa_d3:2849408018139:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_02858.jpg,1,elsa_d3:2849281010307:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/03180.jpg,1,dalle-3-images[380],DALL-E 3
+general/fake/r1_03297.jpg,1,elsa_d3:2849393002581:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_00173.jpg,0,coco2017:train2017/000000080834.jpg,real_photo
+general/real/r1_00061.jpg,0,coco2017:train2017/000000335132.jpg,real_photo
+general/fake/02529.jpg,1,midjourney-images[1129],Midjourney
+general/fake/r1_02452.jpg,1,elsa_d3:2849197007703:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_04103.jpg,1,dalle-3-images[503],DALL-E 3
+general/fake/r1_03625.jpg,1,midjourney-images[1425],Midjourney
+general/fake/01922.jpg,1,elsa_d3:2849078005945:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/02144.jpg,1,elsa_d3:2849097041349:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/02962.jpg,1,dalle-3-images[162],DALL-E 3
+general/fake/01666.jpg,1,elsa_d3:2848987014548:gen2,stabilityai/stable-diffusion-2-1-base
+general/fake/r1_03746.jpg,1,midjourney-images[1546],Midjourney
+general/real/r1_00655.jpg,0,coco2017:train2017/000000032082.jpg,real_photo
+general/real/wm_53784969.jpg,0,"https://commons.wikimedia.org/wiki/File:Accordion_player_on_Avenida_Paulista,_S%C3%A3o_Paulo.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/r1_02164.jpg,0,coco2017:train2017/000000155873.jpg,real_photo
+general/real/r1_00904.jpg,0,coco2017:train2017/000000075636.jpg,real_photo
+general/real/r1_02389.jpg,0,coco2017:train2017/000000561027.jpg,real_photo
+general/real/wm_49640230.jpg,0,https://commons.wikimedia.org/wiki/File:Alon_Ben_David.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_02025.jpg,0,coco2017:train2017/000000045195.jpg,real_photo
+general/real/00399.jpg,0,coco2017:train2017/000000122934.jpg,real_photo
+general/fake/r1_02769.jpg,1,elsa_d3:2849269013761:gen1,CompVis/stable-diffusion-v1-4
+general/fake/02504.jpg,1,midjourney-images[1104],Midjourney
+general/real/00773.jpg,0,coco2017:train2017/000000505099.jpg,real_photo
+general/fake/r1_02667.jpg,1,elsa_d3:2849252005083:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_00181.jpg,0,coco2017:train2017/000000468203.jpg,real_photo
+general/real/wm_40931056.jpg,0,https://commons.wikimedia.org/wiki/File:Caqui_chocolate_em_fundo_preto_01.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/wm_29727909.jpg,0,https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Emilie_Paillot_et_Robert_Le_Dyable.jpg (CC BY-SA 3.0),real_photo_pro
+general/real/00515.jpg,0,coco2017:train2017/000000180800.jpg,real_photo
+general/real/00850.jpg,0,coco2017:train2017/000000331807.jpg,real_photo
+general/fake/r1_02976.jpg,1,elsa_d3:2849288022366:gen0,DeepFloyd/IF-II-L-v1.0
+general/fake/r1_04053.jpg,1,dalle-3-images[453],DALL-E 3
+general/real/wm_19777170.jpg,0,"https://commons.wikimedia.org/wiki/File:L%27Umbracle,_Valencia,_Spain_-_Jan_2007.jpg (CC BY-SA 3.0)",real_photo_pro
+general/real/r1_01910.jpg,0,coco2017:train2017/000000287387.jpg,real_photo
+general/real/r1_02237.jpg,0,coco2017:train2017/000000258078.jpg,real_photo
+general/fake/02739.jpg,1,midjourney-images[1339],Midjourney
+general/fake/r1_02565.jpg,1,elsa_d3:2849235001585:gen1,CompVis/stable-diffusion-v1-4
+general/real/r1_01602.jpg,0,coco2017:train2017/000000296848.jpg,real_photo
+general/real/wm_179295056.jpg,0,"https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_dos_Barreiros_13_--_2025_--_0877.jpg (CC BY-SA 4.0)",real_photo_pro
+general/real/wm_94205008.jpg,0,https://commons.wikimedia.org/wiki/File:Buddhist_offering_table_with_fruits_meat_rice_confectionery_flowers_and_candles_at_Bangkok_City_Pillar_Shrine_Thailand.jpg (CC BY-SA 4.0),real_photo_pro
+general/real/r1_01987.jpg,0,coco2017:train2017/000000243189.jpg,real_photo
+general/real/r1_01095.jpg,0,coco2017:train2017/000000580555.jpg,real_photo
+general/fake/r1_03519.jpg,1,elsa_d3:2849427015191:gen3,stabilityai/stable-diffusion-xl-base-1.0
+general/real/r1_02215.jpg,0,coco2017:train2017/000000397121.jpg,real_photo
+general/real/00550.jpg,0,coco2017:train2017/000000016497.jpg,real_photo
+general/fake/02386.jpg,1,elsa_d3:2849164018433:gen2,stabilityai/stable-diffusion-2-1-base
+general/real/r1_02288.jpg,0,coco2017:train2017/000000081035.jpg,real_photo
+general/real/00753.jpg,0,coco2017:train2017/000000403065.jpg,real_photo

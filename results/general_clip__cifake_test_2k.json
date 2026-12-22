@@ -1,0 +1,8 @@
+{
+  "method": "general_clip",
+  "dataset": "cifake_test_2k",
+  "model_file": "general_clip.joblib",
+  "accuracy": 0.9285,
+  "roc_auc": 0.974188,
+  "num_samples": 2000
+}

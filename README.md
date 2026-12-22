@@ -32,7 +32,7 @@ Full metrics (accuracy, precision, recall, F1, confusion matrix, ROC-AUC, sample
 |---|---:|---:|---:|
 | `general_clip` | 95.50% (2,179 images, ROC-AUC 0.992) | 92.85% | 79.50% (not a new generator for this model, see below) |
 
-The held-out photos are de-duplicated: we removed 406 of the original 2,585 test photos that had a near-identical image in training (cosine similarity of their CLIP features 0.95 or more; mostly Midjourney and DALL-E 3 images that appear more than once in their source datasets). On all 2,585 the score was 96.09%, which overstates it. Accuracy on the clean held-out photos by source: everyday photos 97.8%, professional photos 96.0%, Midjourney 98.0%, DALL-E 3 97.8%, SDXL 97.2%, DeepFloyd IF 95.6%, SD 1.4 90.0%, SD 2.1 86.1%. A second training round with about 2,500 more professional photos and 2,600 more AI images raised accuracy on the same clean held-out photos from 93.3% to 95.5%, and cut missed AI images from 93 to 58. The model was trained on other Midjourney images, so its `extra_test` score does not measure an unseen generator. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. The model code is not on `main` yet.
+The held-out photos are de-duplicated: we removed 406 of the original 2,585 test photos that had a near-identical image in training (cosine similarity of their CLIP features 0.95 or more; mostly Midjourney and DALL-E 3 images that appear more than once in their source datasets). On all 2,585 the score was 96.09%, which overstates it. Accuracy on the clean held-out photos by source: everyday photos 97.8%, professional photos 96.0%, Midjourney 98.0%, DALL-E 3 97.8%, SDXL 97.2%, DeepFloyd IF 95.6%, SD 1.4 90.0%, SD 2.1 86.1%. A second training round with about 2,500 more professional photos and 2,600 more AI images raised accuracy on the same clean held-out photos from 93.3% to 95.5%, and cut missed AI images from 93 to 58. The model was trained on other Midjourney images, so its `extra_test` score does not measure an unseen generator. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. Code, data sources and commands: [`general/README.md`](general/README.md).
 
 **Key findings:**
 - **In-domain (CIFAKE):** the trained CNNs are best. `resnet50_noaug` reaches 97.31%, `resnet50_aug` 96.98% and the small `cnn` 96.48% (above the CIFAKE paper's ~93%). The CLIP linear probe reaches 93.21%, and the handcrafted LightGBM 90.35%.
@@ -53,8 +53,9 @@ The held-out photos are de-duplicated: we removed 406 of the original 2,585 test
 ├── handcrafted/              # HOG + LBP + DCT features, LightGBM and linear SVM (Person 2)
 ├── cnn/                      # Small CNN on CIFAKE (Person 3)
 ├── clip/                     # CLIP features, linear probe and k-NN (Person 4)
-├── gradcam/                  # Grad-CAM visualisations (Person 5, to be added)
-├── demo/                     # Gradio upload demo (Person 5, to be added)
+├── gradcam/                  # Grad-CAM on the CIFAKE CNN (Person 5)
+├── demo/                     # Gradio upload demo (Person 5)
+├── general/                  # general-photo detector: CLIP features + SVM on full-size photos (Person 5)
 ├── results/                  # committed <method>__<dataset>.json and _preds.csv, summary.csv
 ├── figures/                  # committed figures for the report
 ├── report/                   # report sections and claims-vs-results table
@@ -170,7 +171,7 @@ python wang_resnet/train.py --max-train-samples 5000 --max-val-samples 1000 --ep
 
 `--aug` enables Wang et al.'s training augmentation: random Gaussian blur (`p=0.5`, `sigma ~ U[0.1, 2.0]`) and random JPEG compression (`p=0.5`, `quality ~ U[30, 100]`). Augmentation is applied during training only, never at validation/evaluation. Training uses `splits/train.csv` and tunes on `splits/val.csv` only; `splits/test.csv` and `splits/extra_test.csv` are never used for training or model selection. For Google Colab, see `wang_resnet/train_colab.ipynb`; full details are in [`wang_resnet/README.md`](wang_resnet/README.md).
 
-The other method folders (`handcrafted/`, `cnn/`, `clip/`) each have a `README.md` with the exact train and evaluate commands. `gradcam/`, `demo/` and the general-photo detector will be added to `main` next.
+The other method folders (`handcrafted/`, `cnn/`, `clip/`) each have a `README.md` with the exact train and evaluate commands. Person 5's folders: [`gradcam/README.md`](gradcam/README.md) (Grad-CAM), [`demo/README.md`](demo/README.md) (upload demo) and [`general/README.md`](general/README.md) (general-photo detector, with the Drive link for its weights).
 
 ## Honest Notes on Deviations
 
@@ -189,4 +190,4 @@ The other method folders (`handcrafted/`, `cnn/`, `clip/`) each have a `README.m
 - [`report/claims_vs_results.md`](report/claims_vs_results.md) — paper claims vs. our results table.
 - `figures/robustness_plot.png` — accuracy vs. JPEG quality and blur strength.
 - `figures/speed_vs_accuracy.png` — inference time per image vs. `cifake_test` accuracy.
-- Person 5's report section (Grad-CAM), the poster, slides and demo will be added next.
+- `figures/gradcam_grid.png`, `figures/gradcam_errors.png`, `figures/gradcam_mean_maps.png` and `results/gradcam_stats.json` — Grad-CAM on the CIFAKE CNN (see [`gradcam/README.md`](gradcam/README.md)).

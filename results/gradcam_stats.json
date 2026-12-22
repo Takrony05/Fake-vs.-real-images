@@ -1,0 +1,45 @@
+{
+  "model_path": "models/cnn.pt",
+  "split": "D:\\CV project\\repo\\splits\\test.csv",
+  "n_images": 2000,
+  "seed": 42,
+  "target_layer": "conv3 (128 x 8 x 8)",
+  "explained_class": "predicted",
+  "accuracy_on_sample": 0.966,
+  "centre_fraction_uniform_baseline": 0.25,
+  "groups": {
+    "true REAL / pred REAL": {
+      "n": 970,
+      "n_empty_maps": 673,
+      "n_maps_in_centre_stats": 297,
+      "centre_fraction_mean": 0.5735512120901648,
+      "spread_mean": 0.009906572164948453,
+      "prob_fake_mean": 0.020628314729391098
+    },
+    "true REAL / pred FAKE": {
+      "n": 30,
+      "n_empty_maps": 0,
+      "n_maps_in_centre_stats": 30,
+      "centre_fraction_mean": 0.23130440736810368,
+      "spread_mean": 0.44479166666666664,
+      "prob_fake_mean": 0.774799523750941
+    },
+    "true FAKE / pred REAL": {
+      "n": 38,
+      "n_empty_maps": 33,
+      "n_maps_in_centre_stats": 5,
+      "centre_fraction_mean": 0.8092127799987793,
+      "spread_mean": 0.004523026315789474,
+      "prob_fake_mean": 0.1968024623592531
+    },
+    "true FAKE / pred FAKE": {
+      "n": 962,
+      "n_empty_maps": 0,
+      "n_maps_in_centre_stats": 962,
+      "centre_fraction_mean": 0.25060318184245894,
+      "spread_mean": 0.41956860706860705,
+      "prob_fake_mean": 0.9777585902481714
+    }
+  },
+  "notes": "centre_fraction = share of heatmap mass in the central 4x4 of the 8x8 map (0.25 if the heatmap were uniform). spread = share of cells >= half the peak. Empty maps (all zero after the ReLU) have no centre_fraction and are left out of its mean, so check n_maps_in_centre_stats before reading it: a mean over a handful of maps is not a finding."
+}

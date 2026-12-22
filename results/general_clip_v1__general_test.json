@@ -1,0 +1,17 @@
+{
+  "method": "general_clip",
+  "dataset": "general_test",
+  "accuracy": 0.9514903565166569,
+  "roc_auc": 0.9929378293530665,
+  "num_samples": 1711,
+  "per_generator": {
+    "real_photo": 0.9775280898876404,
+    "stabilityai/stable-diffusion-xl-base-1.0": 0.98,
+    "real_photo_pro": 0.9368421052631579,
+    "DALL-E 3": 0.975,
+    "CompVis/stable-diffusion-v1-4": 0.84,
+    "Midjourney": 0.9875,
+    "stabilityai/stable-diffusion-2-1-base": 0.79,
+    "DeepFloyd/IF-II-L-v1.0": 0.92
+  }
+}
