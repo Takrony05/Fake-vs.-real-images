@@ -30,15 +30,15 @@ Full metrics (accuracy, precision, recall, F1, confusion matrix, ROC-AUC, sample
 
 | Method | Held-out full-size photos | `cifake_test` (2,000-image balanced subset) | `extra_test` |
 |---|---:|---:|---:|
-| `general_clip` | 96.09% (2,585 images, ROC-AUC 0.994) | 92.85% | 79.50% |
+| `general_clip` | 95.50% (2,179 images, ROC-AUC 0.992) | 92.85% | 79.50% (not a new generator for this model, see below) |
 
-Accuracy on the held-out full-size photos by source: everyday photos 97.9%, professional photos 96.3%, Midjourney 99.5%, DALL-E 3 98.6%, SDXL 96.7%, DeepFloyd IF 95.6%, SD 1.4 90.0%, SD 2.1 86.1%. A second training round with about 2,500 more professional photos and 2,600 more AI images raised accuracy on the same held-out photos from 94.0% to 96.1%, and cut missed AI images from 100 to 61. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. The model code is not on `main` yet.
+The held-out photos are de-duplicated: we removed 406 of the original 2,585 test photos that had a near-identical image in training (cosine similarity of their CLIP features 0.95 or more; mostly Midjourney and DALL-E 3 images that appear more than once in their source datasets). On all 2,585 the score was 96.09%, which overstates it. Accuracy on the clean held-out photos by source: everyday photos 97.8%, professional photos 96.0%, Midjourney 98.0%, DALL-E 3 97.8%, SDXL 97.2%, DeepFloyd IF 95.6%, SD 1.4 90.0%, SD 2.1 86.1%. A second training round with about 2,500 more professional photos and 2,600 more AI images raised accuracy on the same clean held-out photos from 93.3% to 95.5%, and cut missed AI images from 93 to 58. The model was trained on other Midjourney images, so its `extra_test` score does not measure an unseen generator. Its `cifake_test` score is on a 2,000-image subset, not the full 20,000, so it is not directly comparable to the main table, and it has not been run on the distorted sets yet. The model code is not on `main` yet.
 
 **Key findings:**
 - **In-domain (CIFAKE):** the trained CNNs are best. `resnet50_noaug` reaches 97.31%, `resnet50_aug` 96.98% and the small `cnn` 96.48% (above the CIFAKE paper's ~93%). The CLIP linear probe reaches 93.21%, and the handcrafted LightGBM 90.35%.
 - **New generator (`extra_test`, Midjourney at 32×32):** every 32×32 model drops a lot. The best are `handcrafted_svm` (71.00%) and `clip_linear` (70.00%). The ResNets and the CNN fall to 60–62%, mostly by missing the fakes (fake recall 23–26%).
 - **Robustness:** blur/JPEG augmentation (`resnet50_aug`) keeps accuracy under Gaussian blur (92.94% at `σ=1.5`, vs 51.71% for `resnet50_noaug`). Every model without blur augmentation loses 10–46 points at `σ=1.5`. Under JPEG down to `Q=50`, every model stays within about 6 points of its clean accuracy.
-- **Full-size photos:** the 32×32 models are not built for normal photos. The general-photo detector, trained on full-size images from six generators, reaches 96.09% on held-out photos and 79.50% on `extra_test`.
+- **Full-size photos:** the 32×32 models are not built for normal photos. The general-photo detector, trained on full-size images from six generators, reaches 95.50% on de-duplicated held-out photos.
 
 ## Repository Layout
 
@@ -101,7 +101,7 @@ python common/verify_data.py
 Data facts:
 
 - **CIFAKE** (`data/cifake/`): official train/test split; `splits/train.csv` = 90,000 images (45k REAL / 45k FAKE), `splits/val.csv` = 10,000 (5k / 5k) carved from the official train set (10%, stratified, seed 42), `splits/test.csv` = 20,000 (10k / 10k) = official CIFAKE test set. Images are 32×32 RGB.
-- **Extra test set** (`splits/extra_test.csv`): 200 images (100 REAL from CIFAR-100, 100 FAKE from Midjourney via `ehristoforu/midjourney-images`), resized to 32×32 and saved as JPEG. Sources/licenses are in `splits/extra_test_sources.csv`.
+- **Extra test set** (`splits/extra_test.csv`): 200 images (100 REAL from CIFAR-100, 100 FAKE from Midjourney via `ehristoforu/midjourney-images`), resized to 32×32 and saved as JPEG. The 100 FAKE files are only 50 distinct pictures: they form 50 near-identical pairs (the source dataset holds each picture twice), so the set has 150 distinct images. Sources/licenses are in `splits/extra_test_sources.csv`.
 - **Distorted test sets** (`splits/jpeg_q{90,70,50}.csv`, `splits/blur_s{0.5,1.0,1.5}.csv`): 20,000 images each, generated from `splits/test.csv` by `common/distortions.py`.
 
 All image paths in split CSVs are relative to `DATA_DIR`.
