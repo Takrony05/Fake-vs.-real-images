@@ -183,6 +183,8 @@ The other method folders (`handcrafted/`, `cnn/`, `clip/`) each have a `README.m
 
 ## Report and Figures
 
+- [`report/final_report.pdf`](report/final_report.pdf) — the final report (all methods, results, Grad-CAM, demo).
+
 - [`report/person1_wang.md`](report/person1_wang.md) — Wang et al. review, data/split description, evaluation protocol, robustness/generalization results, deviations.
 - [`report/person2_handcrafted.md`](report/person2_handcrafted.md) — handcrafted features: review, parameter study, speed vs. accuracy.
 - [`report/person3_cifake_cnn.md`](report/person3_cifake_cnn.md) — CIFAKE CNN: architecture, training, accuracy reproduction.
