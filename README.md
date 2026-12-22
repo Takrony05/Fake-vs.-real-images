@@ -192,4 +192,4 @@ The other method folders (`handcrafted/`, `cnn/`, `clip/`) each have a `README.m
 - [`report/claims_vs_results.md`](report/claims_vs_results.md) — paper claims vs. our results table.
 - `figures/robustness_plot.png` — accuracy vs. JPEG quality and blur strength.
 - `figures/speed_vs_accuracy.png` — inference time per image vs. `cifake_test` accuracy.
-- `figures/gradcam_grid.png`, `figures/gradcam_errors.png`, `figures/gradcam_mean_maps.png` and `results/gradcam_stats.json` — Grad-CAM on the CIFAKE CNN (see [`gradcam/README.md`](gradcam/README.md)).
+- `figures/gradcam_grid.png`, `figures/gradcam_errors.png`, `figures/gradcam_mean_maps.png` and `results/gradcam_stats.json` — Grad-CAM on the CIFAKE CNN, maps taken after BatchNorm and ReLU (see [`gradcam/README.md`](gradcam/README.md)). `results/gradcam_layer_check.json` compares this with our first, incorrect target layer.

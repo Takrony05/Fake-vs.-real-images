@@ -1,0 +1,73 @@
+{
+  "n_images": 2000,
+  "seed": 42,
+  "versions": {
+    "conv3": {
+      "accuracy": 0.966,
+      "groups": {
+        "true REAL / pred REAL": {
+          "n": 970,
+          "n_empty_maps": 673,
+          "centre_fraction_mean": 0.5735512124037414,
+          "spread_mean": 0.009906572164948453,
+          "spread_mean_non_empty": 0.032354797979797977
+        },
+        "true REAL / pred FAKE": {
+          "n": 30,
+          "n_empty_maps": 0,
+          "centre_fraction_mean": 0.23130440910657246,
+          "spread_mean": 0.44479166666666664,
+          "spread_mean_non_empty": 0.44479166666666664
+        },
+        "true FAKE / pred REAL": {
+          "n": 38,
+          "n_empty_maps": 33,
+          "centre_fraction_mean": 0.8092127680778504,
+          "spread_mean": 0.004523026315789474,
+          "spread_mean_non_empty": 0.034375
+        },
+        "true FAKE / pred FAKE": {
+          "n": 962,
+          "n_empty_maps": 0,
+          "centre_fraction_mean": 0.2506031824078357,
+          "spread_mean": 0.41956860706860705,
+          "spread_mean_non_empty": 0.41956860706860705
+        }
+      }
+    },
+    "post_relu": {
+      "accuracy": 0.966,
+      "groups": {
+        "true REAL / pred REAL": {
+          "n": 970,
+          "n_empty_maps": 0,
+          "centre_fraction_mean": 0.4195407560421634,
+          "spread_mean": 0.2291881443298969,
+          "spread_mean_non_empty": 0.2291881443298969
+        },
+        "true REAL / pred FAKE": {
+          "n": 30,
+          "n_empty_maps": 0,
+          "centre_fraction_mean": 0.26913516682883104,
+          "spread_mean": 0.1140625,
+          "spread_mean_non_empty": 0.1140625
+        },
+        "true FAKE / pred REAL": {
+          "n": 38,
+          "n_empty_maps": 0,
+          "centre_fraction_mean": 0.38193894334529577,
+          "spread_mean": 0.18009868421052633,
+          "spread_mean_non_empty": 0.18009868421052633
+        },
+        "true FAKE / pred FAKE": {
+          "n": 962,
+          "n_empty_maps": 0,
+          "centre_fraction_mean": 0.25784027240354773,
+          "spread_mean": 0.1466670997920998,
+          "spread_mean_non_empty": 0.1466670997920998
+        }
+      }
+    }
+  },
+  "note": "conv3 = conv3 output before BatchNorm and ReLU (the submitted maps); post_relu = after bn3 + ReLU, before the max-pool. Empty map = all zero after Grad-CAM's own ReLU. spread = share of 8x8 cells >= half the peak."
+}

@@ -97,7 +97,8 @@ def load_methods(dummy: bool) -> list[dict[str, Any]]:
 def gradcam_overlay(cnn_model: dict, image: Image.Image) -> tuple[Image.Image, str]:
     from gradcam.cam import cnn_gradcam, overlay
 
-    res = cnn_gradcam(cnn_model, [image])[0]
+    # Maps from block 3 after BatchNorm + ReLU (what the classifier actually uses).
+    res = cnn_gradcam(cnn_model, [image], layer="post_relu")[0]
     small = image.convert("RGB").resize((32, 32), Image.Resampling.BILINEAR)
     return overlay(small, res.cam, alpha=0.45, size=256), res.explained_class
 
@@ -302,7 +303,7 @@ def build_app(methods: list[dict[str, Any]]):
         heat, label = None, "Grad-CAM heatmap (small CNN weights not loaded)"
         if cnn is not None:
             heat, cls = gradcam_overlay(cnn["model"], image)
-            label = f"Grad-CAM: where the small CNN looked for evidence of {'AI generation' if cls == 'FAKE' else 'a real photo'}"
+            label = f"Grad-CAM: regions that pushed the small CNN towards {'AI-generated' if cls == 'FAKE' else 'real photo'} (at 32×32)"
         return card, models_html(rows, weighted=cifake_like or general_p is None), small, gr.update(value=heat, label=label)
 
     examples_dir = Path(__file__).resolve().parent / "examples"

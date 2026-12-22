@@ -42,10 +42,10 @@ def load_images(df: pd.DataFrame, data_dir: Path) -> list[Image.Image]:
     return [Image.open(data_dir / p).convert("RGB") for p in df["path"]]
 
 
-def run_cams(bundle: dict, images: list[Image.Image], batch_size: int = 256):
+def run_cams(bundle: dict, images: list[Image.Image], batch_size: int = 256, layer: str = "post_relu"):
     out = []
     for i in range(0, len(images), batch_size):
-        out.extend(cnn_gradcam(bundle, images[i : i + batch_size]))
+        out.extend(cnn_gradcam(bundle, images[i : i + batch_size], layer=layer))
     return out
 
 
@@ -116,6 +116,8 @@ def main() -> None:
     parser.add_argument("--results-dir", default=str(REPO_ROOT / "results"))
     parser.add_argument("--prefix", default="gradcam", help="file name prefix, e.g. gradcam_extra for extra_test")
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--layer", default="post_relu", choices=["post_relu", "conv3"],
+                        help="post_relu = block 3 after BatchNorm + ReLU (default); conv3 = raw conv3 output, our first incorrect choice")
     args = parser.parse_args()
 
     from cnn.predict import load_model
@@ -134,7 +136,7 @@ def main() -> None:
     )
     images = load_images(sample, data_dir)
     labels = sample["label"].astype(int).tolist()
-    cams = run_cams(bundle, images)
+    cams = run_cams(bundle, images, layer=args.layer)
     preds = [int(r.prob_fake >= 0.5) for r in cams]
 
     # 1) Grid: first n correct-or-not images of each class, in sample order.
@@ -185,7 +187,7 @@ def main() -> None:
         "split": str(args.split),
         "n_images": len(labels),
         "seed": args.seed,
-        "target_layer": "conv3 (128 x 8 x 8)",
+        "target_layer": "conv3 (128 x 8 x 8)" if args.layer == "conv3" else "block 3 after BatchNorm + ReLU, before max-pool (128 x 8 x 8)",
         "explained_class": "predicted",
         "accuracy_on_sample": float(np.mean(np.array(preds) == np.array(labels))),
         "centre_fraction_uniform_baseline": 0.25,

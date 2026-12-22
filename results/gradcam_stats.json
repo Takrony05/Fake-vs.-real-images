@@ -1,43 +1,43 @@
 {
-  "model_path": "models/cnn.pt",
+  "model_path": "D:\\CV project\\repo\\models\\cnn.pt",
   "split": "D:\\CV project\\repo\\splits\\test.csv",
   "n_images": 2000,
   "seed": 42,
-  "target_layer": "conv3 (128 x 8 x 8)",
+  "target_layer": "block 3 after BatchNorm + ReLU, before max-pool (128 x 8 x 8)",
   "explained_class": "predicted",
   "accuracy_on_sample": 0.966,
   "centre_fraction_uniform_baseline": 0.25,
   "groups": {
     "true REAL / pred REAL": {
       "n": 970,
-      "n_empty_maps": 673,
-      "n_maps_in_centre_stats": 297,
-      "centre_fraction_mean": 0.5735512120901648,
-      "spread_mean": 0.009906572164948453,
+      "n_empty_maps": 0,
+      "n_maps_in_centre_stats": 970,
+      "centre_fraction_mean": 0.41954075472102953,
+      "spread_mean": 0.2291881443298969,
       "prob_fake_mean": 0.020628314729391098
     },
     "true REAL / pred FAKE": {
       "n": 30,
       "n_empty_maps": 0,
       "n_maps_in_centre_stats": 30,
-      "centre_fraction_mean": 0.23130440736810368,
-      "spread_mean": 0.44479166666666664,
+      "centre_fraction_mean": 0.26913516310354074,
+      "spread_mean": 0.1140625,
       "prob_fake_mean": 0.774799523750941
     },
     "true FAKE / pred REAL": {
       "n": 38,
-      "n_empty_maps": 33,
-      "n_maps_in_centre_stats": 5,
-      "centre_fraction_mean": 0.8092127799987793,
-      "spread_mean": 0.004523026315789474,
+      "n_empty_maps": 0,
+      "n_maps_in_centre_stats": 38,
+      "centre_fraction_mean": 0.38193894354136365,
+      "spread_mean": 0.18009868421052633,
       "prob_fake_mean": 0.1968024623592531
     },
     "true FAKE / pred FAKE": {
       "n": 962,
       "n_empty_maps": 0,
       "n_maps_in_centre_stats": 962,
-      "centre_fraction_mean": 0.25060318184245894,
-      "spread_mean": 0.41956860706860705,
+      "centre_fraction_mean": 0.25784027234594514,
+      "spread_mean": 0.1466670997920998,
       "prob_fake_mean": 0.9777585902481714
     }
   },

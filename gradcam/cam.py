@@ -35,18 +35,29 @@ class CamResult:
 class GradCAM:
     """Grad-CAM with forward/backward hooks on one convolutional layer."""
 
-    def __init__(self, model: nn.Module, target_layer: nn.Module) -> None:
+    def __init__(self, model: nn.Module, target_layer: nn.Module, spatial: int | None = None) -> None:
+        """``spatial``: for a module used several times in forward (the CNN's shared ReLU),
+        keep only the call whose output is ``spatial`` x ``spatial``."""
         self.model = model
         self.target_layer = target_layer
+        self.spatial = spatial
         self._acts: torch.Tensor | None = None
         self._grads: torch.Tensor | None = None
-        self._handles = [
-            target_layer.register_forward_hook(self._save_acts),
-            target_layer.register_full_backward_hook(self._save_grads),
-        ]
+        if spatial is None:
+            self._handles = [
+                target_layer.register_forward_hook(self._save_acts),
+                target_layer.register_full_backward_hook(self._save_grads),
+            ]
+        else:
+            self._handles = [target_layer.register_forward_hook(self._save_acts_filtered)]
 
     def _save_acts(self, _module, _inp, out) -> None:
         self._acts = out.detach()
+
+    def _save_acts_filtered(self, _module, _inp, out) -> None:
+        if out.shape[-1] == self.spatial and out.requires_grad:
+            self._acts = out.detach().clone()
+            out.register_hook(lambda g: setattr(self, "_grads", g.detach()))
 
     def _save_grads(self, _module, _grad_in, grad_out) -> None:
         self._grads = grad_out[0].detach()
@@ -133,8 +144,13 @@ def overlay(image: Image.Image, cam: np.ndarray, alpha: float = 0.45, size: int 
     return Image.blend(img, heat, alpha)
 
 
-def cnn_gradcam(bundle: dict, images: list[Image.Image], target: str = "predicted") -> list[CamResult]:
-    """Grad-CAM on the CIFAKE CNN loaded with ``cnn.predict.load_model``."""
+def cnn_gradcam(bundle: dict, images: list[Image.Image], target: str = "predicted", layer: str = "post_relu") -> list[CamResult]:
+    """Grad-CAM on the CIFAKE CNN loaded with ``cnn.predict.load_model``.
+
+    ``layer``: "post_relu" (default) = block 3 after BatchNorm + ReLU, before the max-pool:
+    the activations the classifier actually uses, the standard Grad-CAM choice.
+    "conv3" = raw conv3 output before BatchNorm and ReLU, kept only to reproduce our first
+    (incorrect) figures, see gradcam/README.md."""
     from cnn.dataset import preprocess_pil_image
 
     net = bundle["net"]
@@ -142,5 +158,14 @@ def cnn_gradcam(bundle: dict, images: list[Image.Image], target: str = "predicte
     img_size = bundle["img_size"]
     batch = np.stack([preprocess_pil_image(im, img_size=img_size) for im in images], axis=0)
     x = torch.from_numpy(batch).to(device)
-    with GradCAM(net, net.get_target_layer()) as gc:
-        return gc(x, target=target)
+    if layer == "conv3":
+        with GradCAM(net, net.get_target_layer()) as gc:
+            return gc(x, target=target)
+    if layer != "post_relu":
+        raise ValueError(f"layer must be conv3|post_relu, got {layer!r}")
+    inplace, net.relu.inplace = net.relu.inplace, False  # so the hooked output is not overwritten
+    try:
+        with GradCAM(net, net.relu, spatial=8) as gc:
+            return gc(x, target=target)
+    finally:
+        net.relu.inplace = inplace
